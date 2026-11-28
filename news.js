@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.11.28 (토) 16:54",
+  "updatedAt": "2026.11.29 (일) 01:55",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
+          "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의...",
+          "desc": "내년 초 열리는 가전·정보기술 전시회 CES 2027에서 로봇 비중이 늘어나고, 삼성전자가 최초로 휴머노이드 로봇을 공개할 것이라는 관측이 나오면서 레인보우로보틱스와의 협력도 더욱 강화될 전망이다. 양승윤...",
+          "src": "매일경제",
+          "date": "11/28",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770290?sid=101",
+          "img": "https://pimg.mk.co.kr/news/cms/202611/28/rcv.YNA.20260908.PYH2026090812160001300_R.jpg"
+        },
+        {
           "title": "미국 주방·청소가전주 강세…쿠쿠홀딩스·신성델타테크도 눈여겨 봐라",
-          "desc": "국내에서는 LG전자와 삼성전자뿐 아니라 가전용 부품을 공급하는 업체들의 수주 흐름과 고객사 생산 계획이 중요한 변수다. 부품업체의 경우 최종 제품 판매 증가가 실제 공급 물량과 이익 개선으로 연결되는지...",
+          "desc": "국내 증시에서는 미국 생활가전 업체들의 주가 흐름이 삼성전자와 LG전자 등 종합 가전기업의 투자심리에 영향을 미칠 수 있다. 글로벌 소비자들의 가전 구매가 살아나면 TV와 냉장고, 세탁기 등 내구재 수요 회복에 대한...",
           "src": "핀포인트뉴스",
           "date": "11/28",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509160",
           "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/509160_493717_3542_v150.jpg"
-        },
-        {
-          "title": "거세지는 中 추격·원가 압박…삼성·LG, '빌딩·AI 데이터센터' B2B로 돌...",
-          "desc": "삼성전자, 생활가전·공조 사업 분리…빌딩 솔루션 강화 28일 업계에 따르면 삼성전자는 지난 26일 디바이스경험(DX)부문 조직개편을 통해 생활가전(DA)사업부를 생활가전(HA)사업팀과 냉난방공조(HVAC)사업팀 체제로...",
-          "src": "뉴시스",
-          "date": "11/28",
-          "url": "https://n.news.naver.com/mnews/article/003/0014350576?sid=101",
-          "img": "https://img1.newsis.com/2026/06/22/NISI20260622_0002166387_web.jpg"
         },
         {
           "title": "로봇청소기 경쟁 2라운드…성능 넘어 AS로",
@@ -74,7 +74,7 @@ window.NEWS_DATA = {
           "src": "그린포스트",
           "date": "11/26",
           "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
-          "img": "https://cdn.greened.kr/news/photo/202611/355693_407881_3710.png"
+          "img": "https://www.greened.kr/news/photo/202611/355693_407881_3710.png"
         },
         {
           "title": "美 관세 압박 속 조선업은 기회?…HD현대중공업·한화오션 협력 기대",
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "'아시아 최대 규모' 동해 GS AI데이터센터 첫 삽",
+          "title": "아시아 최대 규모 'AI데이터센터' 동해서 떠올랐다…최대 120조원",
           "desc": "동해안의 풍부한 전력 생산 기반과 해수를 활용한 냉각 방식의 도입 가능성 등을 고려해 북평제2일반산업단지를 사업 부지로 선정했다. 우 지사는 취임 직후 제1호 결재로 AI 데이터센터 추진단 구성을 지시하고...",
-          "src": "goodnews1",
-          "date": "11/28",
-          "url": "https://www.goodnews1.com/news/articleView.html?idxno=466769",
-          "img": "https://cdn.goodnews1.com/news/thumbnail/202611/466769_6079620_4850_v150.jpg"
+          "src": "tfmedia",
+          "date": "11/29",
+          "url": "https://www.tfmedia.co.kr/news/article.html?no=209309",
+          "img": "https://www.tfmedia.co.kr/data/photos/20261148/art_17958824668951_0189d4.jpg"
         },
         {
-          "title": "AI 투자, 반도체에서 소프트웨어로 확산…솔트룩스·코난테크놀로지 주...",
-          "desc": "기업과 정부기관을 대상으로 데이터 통합·분석 플랫폼을 제공하는 사업 모델이 AI 도입 확산과 맞물려 성장... 앱러빈은 모바일 앱 광고와 마케팅 기술을 기반으로 성장한 기업으로, AI를 활용한 광고 최적화 기술이 사업...",
-          "src": "핀포인트뉴스",
-          "date": "11/28",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509171",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/509171_493727_358_v150.jpg"
+          "title": "우크라 드론 공세에 러 정유시설·데이터센터 '몸살'…'AI 강국' 야심에...",
+          "desc": "있다\"라며 AI 도입을 경제와 국민 생활 전 영역으로 확대하겠다고 선언했다. 올해 러시아 인구가 약 82만 명... 쏠리고 기술 인재마저 대거 해외로 빠져나갔다. 러시아 기업가 스테판 게르슈니는 NYT에 \"경쟁력 있는 모델을...",
+          "src": "파이낸셜뉴스",
+          "date": "11/29",
+          "url": "https://n.news.naver.com/mnews/article/014/0005611056?sid=104",
+          "img": "https://image.fnnews.com/resource/media/image/2026/10/09/202610091704201926_e.jpg"
         },
         {
-          "title": "AI가 시험 치르고 기밀까지 노린다…기업 채용도 검증 딜레마",
-          "desc": "온라인 시험 감독 업체들도 AI를 활용한 응시자 행동 분석과 기기 확인 기능을 도입하고 있다. 하지만 보안... 인재, AI 기술을 비즈니스 모델과 연결해 수익을 만들 수 있는 프로젝트매니저(PM)·전략기획 인력에 대한...",
-          "src": "한국경제",
-          "date": "11/28",
-          "url": "https://n.news.naver.com/mnews/article/050/0000113893?sid=101",
-          "img": "https://img.hankyung.com/photo/202611/AD.46540741.1.jpg"
+          "title": "네이버, 실시간 예약·데이터 기반 금융 확대…공공 AI 서비스 고도화",
+          "desc": "네이버그룹이 검색·예약 서비스와 데이터 기반 금융, 공공부문 인공지능(AI) 사업을 확대하고 있다. 28일 정보기술(IT), 핀테크 등 관련 업계에 따르면 네이버는 전국 273개 골프장의 실시간 예약 기능을 도입했으며...",
+          "src": "webeconomy",
+          "date": "11/29",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2394048",
+          "img": "https://cdn.webeconomy.co.kr/news/photo/202611/2394048_1205503_5357.png"
         },
         {
-          "title": "[ESG경영 사례분석] 포스코홀딩스, 장인화 회장의 '안전 경영' 지속...사...",
-          "desc": "장 회장은 협력사를 포함한 공급망의 안전 역량을 높이고 인공지능(AI)과 디지털 기술을 활용해 현장... [자료=한국ESG기준원 / 표=뉴스투데이] ■ 환경(E) = 광양 전기로 도입…포항서 수소환원제철 실증 추진...",
-          "src": "news2day",
-          "date": "11/28",
-          "url": "https://www.news2day.co.kr/article/20261124500270",
-          "img": "https://cdn.news2day.co.kr/data2/content/image/2026/11/24/.cache/512/20261124500260.png"
+          "title": "강미애 세종교육감, 충청권 교육, AI 미래교육의 새 지평을 열다",
+          "desc": "좌측사진(좌측부터) 오석진 대전광역시교육감, 강미애 세종특별자치시교육감, 이병도 충청남도교육감, 윤건영 충청북도교육감 단순한 기술 도입과 활용을 넘어, 학생들의 안전한 배움을 보장하는 'AI 윤리'와 지역 간...",
+          "src": "ccnnews",
+          "date": "11/29",
+          "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418592",
+          "img": "http://www.ccnnews.co.kr/news/thumbnail/202611/418592_524842_4344_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
+      "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770290?sid=101",
+      "img": "https://pimg.mk.co.kr/news/cms/202611/28/rcv.YNA.20260908.PYH2026090812160001300_R.jpg"
+    },
+    {
       "title": "미국 주방·청소가전주 강세…쿠쿠홀딩스·신성델타테크도 눈여겨 봐라",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509160",
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/509160_493717_3542_v150.jpg"
-    },
-    {
-      "title": "거세지는 中 추격·원가 압박…삼성·LG, '빌딩·AI 데이터센터' B2B로 돌...",
-      "url": "https://n.news.naver.com/mnews/article/003/0014350576?sid=101",
-      "img": "https://img1.newsis.com/2026/06/22/NISI20260622_0002166387_web.jpg"
     },
     {
       "title": "로봇청소기 경쟁 2라운드…성능 넘어 AS로",
@@ -279,7 +279,7 @@ window.NEWS_DATA = {
     {
       "title": "현대차그룹 사장단 인사 발표, '성과·전문성' 중심…미래 먹거리 '로보...",
       "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
-      "img": "https://cdn.greened.kr/news/photo/202611/355693_407881_3710.png"
+      "img": "https://www.greened.kr/news/photo/202611/355693_407881_3710.png"
     },
     {
       "title": "美 관세 압박 속 조선업은 기회?…HD현대중공업·한화오션 협력 기대",
