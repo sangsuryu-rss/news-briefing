@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.11.29 (일) 01:55",
+  "updatedAt": "2026.11.29 (일) 08:42",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,12 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의...",
-          "desc": "내년 초 열리는 가전·정보기술 전시회 CES 2027에서 로봇 비중이 늘어나고, 삼성전자가 최초로 휴머노이드 로봇을 공개할 것이라는 관측이 나오면서 레인보우로보틱스와의 협력도 더욱 강화될 전망이다. 양승윤...",
-          "src": "매일경제",
-          "date": "11/28",
-          "url": "https://n.news.naver.com/mnews/article/009/0005770290?sid=101",
-          "img": "https://pimg.mk.co.kr/news/cms/202611/28/rcv.YNA.20260908.PYH2026090812160001300_R.jpg"
+          "title": "부회장 승진 '0명'···삼성·SK·현대차, 칼바람 대신 '방패' 들어",
+          "desc": "삼성그룹은 반도체를 총괄하는 전영현 DS부문장(부회장)과 스마트폰·가전·통신장비 등 완제품을 이끄는 노태문 DX부문장(사장)의 삼성전자 2인 대표이사 체제를 유지했다. 삼성전기, 삼성디스플레이, 삼성SDI 등 주요...",
+          "src": "newsfreezone",
+          "date": "11/29",
+          "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721858",
+          "img": "https://cdn.newsfreezone.co.kr/news/thumbnail/202611/721858_771622_1022_v150.jpg"
+        },
+        {
+          "title": "[체험기] 테이블 밑도 파고들고, 물걸레는 구석까지… 로봇청소기 드리...",
+          "desc": "프리미엄 로봇청소기 가격대지만 로보락 S10 MaxV Ultra(189만원), 삼성전자 비스포크 AI 스팀 울트라(약 186만원) 등 경쟁사 플래그십 제품보다는 상대적으로 낮게 책정됐다. 가장 먼저 눈에 들어온 것은 좁은 공간을 찾아...",
+          "src": "조선일보",
+          "date": "11/29",
+          "url": "https://n.news.naver.com/mnews/article/366/0001207940?sid=105",
+          "img": "https://biz.chosun.com/resizer/v2/54JTLCPNHNHGJDWST7XDEALRDI.jpg?auth=11c10ea8f92a9fbcf860b00f8c050b409b9355a2b7374ec62504b2c42ffc1216&width=1200&height=630&smart=true"
         },
         {
           "title": "미국 주방·청소가전주 강세…쿠쿠홀딩스·신성델타테크도 눈여겨 봐라",
@@ -35,14 +43,6 @@ window.NEWS_DATA = {
           "date": "11/28",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509160",
           "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/509160_493717_3542_v150.jpg"
-        },
-        {
-          "title": "로봇청소기 경쟁 2라운드…성능 넘어 AS로",
-          "desc": "삼성전자는 전국 169개 서비스센터 가운데 117곳에 로봇청소기 전담 서비스 인력을 배치했다. 구독 고객에게 계약 기간 무상수리를 제공한다. 방문케어를 선택한 고객에게는 전문 엔지니어가 제품 진단과 내·외부 세척...",
-          "src": "조선일보",
-          "date": "11/28",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001994",
-          "img": "https://cdn.it.chosun.com/news/photo/202611/3000000001994_502270_3622.png"
         },
         {
           "title": "“겉만 말랐어요”…겨울 이불은 눅눅한 면을 건조기 문 쪽으로",
@@ -61,6 +61,14 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
+          "title": "[현장] 이규복 현대글로비스 대표 \"車 해상운송 판도 쉽게 안 바뀌어…...",
+          "desc": "그는 \"결국은 완성차의 가격 경쟁력에 보탬이 된다고 생각한다\"며 \"중국 OEM(완성차 제조사)보다 현대차·기아의 자동차를 낮은 가격에 해상운송할 수 있는 원천이 되기 때문\"이라고 강조했다. 현대글로비스는 선대...",
+          "src": "뉴시스",
+          "date": "11/29",
+          "url": "https://n.news.naver.com/mnews/article/003/0014351073?sid=101",
+          "img": "https://img1.newsis.com/2026/11/27/NISI20261127_0002303778_web.jpg"
+        },
+        {
           "title": "韓 서진산업, 현대자동차에 조작된 불량 부품 납품 의혹…안전 우려",
           "desc": "현대·기아는 그런 줄로 안다”고 주장했다. 이런 식으로 불량 캠샤프트가 장기간 현대차·기아차 중국... 한편 중국 내에서 생산되는 현대·기아 자동차에 해당 제품이 사용되는지를 묻자 “중국에서 생산되는 자동차에...",
           "src": "kr",
@@ -74,7 +82,7 @@ window.NEWS_DATA = {
           "src": "그린포스트",
           "date": "11/26",
           "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
-          "img": "https://www.greened.kr/news/photo/202611/355693_407881_3710.png"
+          "img": "https://cdn.greened.kr/news/photo/202611/355693_407881_3710.png"
         },
         {
           "title": "美 관세 압박 속 조선업은 기회?…HD현대중공업·한화오션 협력 기대",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "11/26",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508160",
           "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/508160_492775_510_v150.jpg"
-        },
-        {
-          "title": "미국서 기아 상대 소비자 소송 잇따라…국내서도 품질 논란·집단소송 ...",
-          "desc": "ABC뉴스=이경 기자 / 기아자동차를 상대로 한 소비자 소송이 미국에서 잇따라 제기되면서 글로벌... 현대차와 기아차는 2019년 미국에서 진행된 세타2 GDi 엔진 집단소송 합의와 관련해 국내 고객에게도 엔진 평생...",
-          "src": "abcn",
-          "date": "11/25",
-          "url": "https://www.abcn.kr/news/articleView.html?idxno=94966",
-          "img": "https://cdn.abcn.kr/news/thumbnail/202611/94966_54711_4443_v150.jpg"
         }
       ]
     },
@@ -221,45 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "아시아 최대 규모 'AI데이터센터' 동해서 떠올랐다…최대 120조원",
-          "desc": "동해안의 풍부한 전력 생산 기반과 해수를 활용한 냉각 방식의 도입 가능성 등을 고려해 북평제2일반산업단지를 사업 부지로 선정했다. 우 지사는 취임 직후 제1호 결재로 AI 데이터센터 추진단 구성을 지시하고...",
-          "src": "tfmedia",
+          "title": "“AI가 단 몇 초 만에 답 척척 내놓는데”…시험은 여전히 정답만을 묻...",
+          "desc": "기술은 빠르게 바뀌었지만 평가 방식은 과거의 틀에 머물러 있는 셈이다. 실제 학생들의 AI 활용도 빠르게... 대교협이 2026년 실시한 대학총장 설문조사에 따르면 응답 대학 140곳 중 AI 활용 정책을 도입한 대학은 56곳으로...",
+          "src": "서울경제",
           "date": "11/29",
-          "url": "https://www.tfmedia.co.kr/news/article.html?no=209309",
-          "img": "https://www.tfmedia.co.kr/data/photos/20261148/art_17958824668951_0189d4.jpg"
+          "url": "https://n.news.naver.com/mnews/article/011/0004687218?sid=102",
+          "img": "https://wimg.sedaily.com/news/cms/2026/11/29/rcv.YNA.20261111.PYH2026111119070001302_Z1.jpg"
         },
         {
-          "title": "우크라 드론 공세에 러 정유시설·데이터센터 '몸살'…'AI 강국' 야심에...",
-          "desc": "있다\"라며 AI 도입을 경제와 국민 생활 전 영역으로 확대하겠다고 선언했다. 올해 러시아 인구가 약 82만 명... 쏠리고 기술 인재마저 대거 해외로 빠져나갔다. 러시아 기업가 스테판 게르슈니는 NYT에 \"경쟁력 있는 모델을...",
-          "src": "파이낸셜뉴스",
+          "title": "상수가 된 변수…2026 법률 시장 키워드 5[2026 대한민국 베스트로펌&로...",
+          "desc": "AI 활용이 일상화하면서 로펌의 전통적인 수익모델도 시험대에 올랐다. 로펌은 변호사가 업무에 투입한... 78년 역사의 검찰청이 폐지되고 법원의 확정판결을 헌법재판소에서 다툴 수 있는 재판소원제가 도입되면서...",
+          "src": "한국경제",
           "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/014/0005611056?sid=104",
-          "img": "https://image.fnnews.com/resource/media/image/2026/10/09/202610091704201926_e.jpg"
+          "url": "https://n.news.naver.com/mnews/article/050/0000113900?sid=101",
+          "img": "https://img.hankyung.com/photo/202611/AD.46576566.1.jpg"
         },
         {
-          "title": "네이버, 실시간 예약·데이터 기반 금융 확대…공공 AI 서비스 고도화",
-          "desc": "네이버그룹이 검색·예약 서비스와 데이터 기반 금융, 공공부문 인공지능(AI) 사업을 확대하고 있다. 28일 정보기술(IT), 핀테크 등 관련 업계에 따르면 네이버는 전국 273개 골프장의 실시간 예약 기능을 도입했으며...",
-          "src": "webeconomy",
+          "title": "[르포] 자동차 1만800대 싣는 '글로비스 나비스'호 타보니",
+          "desc": "한정된 적재 공간을 최대한 활용하면서 항구에 머무는 시간을 줄이는 것도 중요하다. 기존에는 사람이 직접 적재 계획을 짰지만, 현대글로비스는 올해부터 AI 시스템을 도입해 두 방식을 병행하고 있다. 회사는 데이터를...",
+          "src": "sidae",
           "date": "11/29",
-          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2394048",
-          "img": "https://cdn.webeconomy.co.kr/news/photo/202611/2394048_1205503_5357.png"
+          "url": "https://n.news.naver.com/mnews/article/417/0001165994?sid=103",
+          "img": "https://menu.sidae.com/moneyweek/thumb/2026/11/27/00/2026112711125631245_1.jpg"
         },
         {
-          "title": "강미애 세종교육감, 충청권 교육, AI 미래교육의 새 지평을 열다",
-          "desc": "좌측사진(좌측부터) 오석진 대전광역시교육감, 강미애 세종특별자치시교육감, 이병도 충청남도교육감, 윤건영 충청북도교육감 단순한 기술 도입과 활용을 넘어, 학생들의 안전한 배움을 보장하는 'AI 윤리'와 지역 간...",
-          "src": "ccnnews",
+          "title": "[바이오맥짚기]에이비엘바이오는 '기술료', 지씨지놈은 '美 상용화'로 급...",
+          "desc": "기술을 도입한 미국 컴패스 테라퓨틱스의 임상 2·3상(COMPANION-002)에서 토베시미그 병용군의 객관적반응률... 현지 검체 처리는 관계사 지씨랩텍이 확보한 미국 임상검사실(CLIA) 인증 시설을 활용할 계획이다....",
+          "src": "이데일리",
           "date": "11/29",
-          "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418592",
-          "img": "http://www.ccnnews.co.kr/news/thumbnail/202611/418592_524842_4344_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/018/0006416929?sid=105",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/11/PS26112900038.999x.0.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의...",
-      "url": "https://n.news.naver.com/mnews/article/009/0005770290?sid=101",
-      "img": "https://pimg.mk.co.kr/news/cms/202611/28/rcv.YNA.20260908.PYH2026090812160001300_R.jpg"
+      "title": "부회장 승진 '0명'···삼성·SK·현대차, 칼바람 대신 '방패' 들어",
+      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721858",
+      "img": "https://cdn.newsfreezone.co.kr/news/thumbnail/202611/721858_771622_1022_v150.jpg"
+    },
+    {
+      "title": "[체험기] 테이블 밑도 파고들고, 물걸레는 구석까지… 로봇청소기 드리...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001207940?sid=105",
+      "img": "https://biz.chosun.com/resizer/v2/54JTLCPNHNHGJDWST7XDEALRDI.jpg?auth=11c10ea8f92a9fbcf860b00f8c050b409b9355a2b7374ec62504b2c42ffc1216&width=1200&height=630&smart=true"
     },
     {
       "title": "미국 주방·청소가전주 강세…쿠쿠홀딩스·신성델타테크도 눈여겨 봐라",
@@ -267,24 +272,19 @@ window.NEWS_DATA = {
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/509160_493717_3542_v150.jpg"
     },
     {
-      "title": "로봇청소기 경쟁 2라운드…성능 넘어 AS로",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001994",
-      "img": "https://cdn.it.chosun.com/news/photo/202611/3000000001994_502270_3622.png"
-    },
-    {
       "title": "“겉만 말랐어요”…겨울 이불은 눅눅한 면을 건조기 문 쪽으로",
       "url": "https://www.vegannews.co.kr/news/article.html?no=412285",
       "img": "https://www.vegannews.co.kr/data/photos/20261148/art_17957762813771.jpg"
     },
     {
-      "title": "현대차그룹 사장단 인사 발표, '성과·전문성' 중심…미래 먹거리 '로보...",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
-      "img": "https://www.greened.kr/news/photo/202611/355693_407881_3710.png"
+      "title": "[현장] 이규복 현대글로비스 대표 \"車 해상운송 판도 쉽게 안 바뀌어…...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014351073?sid=101",
+      "img": "https://img1.newsis.com/2026/11/27/NISI20261127_0002303778_web.jpg"
     },
     {
-      "title": "美 관세 압박 속 조선업은 기회?…HD현대중공업·한화오션 협력 기대",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508160",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/508160_492775_510_v150.jpg"
+      "title": "현대차그룹 사장단 인사 발표, '성과·전문성' 중심…미래 먹거리 '로보...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
+      "img": "https://cdn.greened.kr/news/photo/202611/355693_407881_3710.png"
     }
   ]
 };
