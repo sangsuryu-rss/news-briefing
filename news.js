@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.11.29 (일) 16:32",
+  "updatedAt": "2026.11.30 (월) 01:57",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,12 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성, 1월 CES에서 휴머노이드 첫 공개… 이르면 내년 가전 공정에 투입",
-          "desc": "이르면 내년 가전 생산 라인에 먼저 투입된다는 전망이다. 삼성전자는 휴머노이드의 '손'에 역량을 집중하고 있다. 한 손에 손가락 5개와 모터 20개를 갖출 것으로 알려졌다. 갤럭시 폴더블폰 힌지를 양산하며 쌓은...",
-          "src": "한국일보",
-          "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/469/0000968398?sid=105",
-          "img": "https://newsimg.hankookilbo.com/2026/11/29/5446d618-80e2-49f0-83db-3dc025a4ce83.jpg"
+          "title": "K휴머노이드 첫 일터는 휴대폰·車·가전 공장",
+          "desc": "삼성·현대차·LG 로봇 경쟁 지난 26일 서울 서초구 삼성전자 서울R&D 캠퍼스. 신제윤 의장과 노태문 대표이사, 윤장현 최고기술책임자(CTO) 등 삼성전자 이사진 앞에 회사의 첫 휴머노이드(인간형 로봇)가 모습을 드러냈다....",
+          "src": "조선일보",
+          "date": "11/30",
+          "url": "https://n.news.naver.com/mnews/article/023/0004012398?sid=105",
+          "img": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&smart=true"
+        },
+        {
+          "title": "삼성전자, 자체 휴머노이드 이사회에 시연… 춤-텀블링 동작보다 ‘일하...",
+          "desc": "이사회 검증을 마친 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 정보기술(IT)·가전 전시회 ‘CES 2027’에서 첫 휴머노이드를 공개하기로 최종 확정했다. 29일 재계에 따르면 삼성전자 이사회는 26일 서울 서초구...",
+          "src": "동아일보",
+          "date": "11/30",
+          "url": "https://n.news.naver.com/mnews/article/020/0003766032?sid=101",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112056.1.jpg"
         },
         {
           "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
@@ -35,14 +43,6 @@ window.NEWS_DATA = {
           "date": "11/29",
           "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011123",
           "img": "https://img.asiatoday.co.kr/file/2026y/11m/29d/2026112901002071300111231.jpg"
-        },
-        {
-          "title": "삼성전자, 가전 한파에 '체질 개선'…수익성·성장 투트랙",
-          "desc": "가전 쪽에서는 방은숙 DA사업부 세탁기플랫폼랩장이 상무로 승진했다. 인수합병(M&A)와 AI 전환 조직도 정비한다. 삼성전자는 경영지원담당 직속으로 M&A를 맡는 코퍼레이트 디벨롭먼트 조직을 개편하고, D2C(소비자...",
-          "src": "g-enews",
-          "date": "11/29",
-          "url": "https://www.g-enews.com/view.php?ud=202611271346455630139bf6e4b2_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026112713470804878139bf6e4b2115951671.jpg"
         },
         {
           "title": "스펙 경쟁에서 구독·AI 경험으로…수익 모델 전환 나선 가전 '양강'",
@@ -82,7 +82,7 @@ window.NEWS_DATA = {
           "src": "그린포스트",
           "date": "11/26",
           "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
-          "img": "https://cdn.greened.kr/news/photo/202611/355693_407881_3710.png"
+          "img": "https://www.greened.kr/news/photo/202611/355693_407881_3710.png"
         },
         {
           "title": "美 관세 압박 속 조선업은 기회?…HD현대중공업·한화오션 협력 기대",
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "울산 자율주행 정부 평가 한 단계 상승…1150억 규모 실증사업 도전",
-          "desc": "인공지능(AI) 학습을 거친 기술을 울산의 실제 도로환경에서 검증하고 이를 미래차 부품개발로 연결한다는 전략이다. 자동차 생산기반과 부품산업이 집적된 울산의 산업적 강점을 활용해 자율주행 실증 성과를 지역...",
-          "src": "iusm",
-          "date": "11/29",
-          "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071148",
-          "img": "https://cdn.iusm.co.kr/news/thumbnail/202611/1071148_633079_3006_v150.jpg"
+          "title": "선전징왕전자, 주하이 mSAP 생산 프로젝트에 26억8000만위안 투자",
+          "desc": "주하이징훙전자기술유한공사다. 사업지는 주하이시 더우먼구 첸우진 푸산산업단지로, 공시상 건설 기간은 24개월이다. 계획에는 고청정 생산동 신축과 전 공정 생산설비 도입, 공용·환경 설비 구축, 지능형 생산관리...",
+          "src": "vegannews",
+          "date": "11/30",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=413532",
+          "img": "https://www.vegannews.co.kr/data/photos/aimaker/20261130463e42.gif"
         },
         {
-          "title": "광주 자율주행 실증도시 본격 가동…2027년 전국 3천대 확대",
-          "desc": "국토부는 차량별 자율주행 기술 수준과 도로 환경, 안전성 등을 고려해 운행 구역을 단계적으로 확대할... 도로 환경과 교통 흐름 등 실제 주행 과정에서 축적한 데이터를 자율주행 AI의 학습과 성능 개선에 활용할...",
-          "src": "4th",
-          "date": "11/29",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2122932",
-          "img": "https://cdn.4th.kr/news/thumbnail/202611/2122932_225918_1420_v150.jpg"
+          "title": "NH농협은행, 경영·고객 서비스에 AI 활용 확대...올원뱅크 슈퍼플랫폼...",
+          "desc": "농협은행은 12월 NH올원뱅크에 이들 서비스를 1차 도입하고, 2027년 2월에는 영업점 대면 자산관리로 확대할 계획이다. 자산관리 AI가 앱과 영업점 상담에 모두 활용하는 시스템이다. 농협은행은 지난해 금융 특화...",
+          "src": "job-post",
+          "date": "11/30",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241673",
+          "img": "https://cdn.job-post.co.kr/news/photo/202611/241673_346174_4214.png"
         },
         {
-          "title": "배움이 작품이 되고 공연이 됐다…칠곡 장애인복지관 성과 나눔",
-          "desc": "올해 처음 도입한 참여자 운영 체험부스를 비롯해 공연과 작품 전시 등 다채로운 프로그램이 진행됐다.... 수업에서 익힌 AI 활용 기능을 실제 창작활동에 적용한 결과물로, 디지털 기술을 활용한 새로운 자기표현의...",
-          "src": "kyongbuk",
-          "date": "11/29",
-          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092408",
-          "img": "https://cdn.kyongbuk.co.kr/news/photo/202611/4092408_832566_1403.jpg"
+          "title": "[뉴스이슈&비즈] SK, 반도체부터 AI서비스까지…AI 기업들 모아 '100조 연...",
+          "desc": "현대차그룹의 새만금 'HMG AI 팩토리'에는 2조2,041억원이 배정됐다. 직접투자 4,408억원과 대출 1조7,633억원으로 구성됐으며, GPU 약 2만장을 도입해 GPU 서비스 사업에 활용할 계획이다. 두산에는 고성능 동박적층판(CCL)...",
+          "src": "issuenbiz",
+          "date": "11/30",
+          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82115",
+          "img": "https://cdn.issuenbiz.com/news/thumbnail/202611/82115_82768_5127_v150.jpg"
         },
         {
-          "title": "日 조선업 부활에 '피지컬 AI'..美와 로봇 개발",
-          "desc": "당시 양국은 AI 등을 활용한 첨단 선박 건조 기술의 개발과 도입을 추진하기로 했다. 일본 기업들도 기술 개발에 속도를 내고 있다. 가와사키중공업은 선체 외벽을 타고 오르며 용접 등을 수행하는 사족보행 로봇을...",
-          "src": "파이낸셜뉴스",
-          "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/014/0005611222?sid=104",
-          "img": "https://image.fnnews.com/resource/media/image/2026/10/22/202610221054194006_e.jpg"
+          "title": "[독자위원회] \"지역 산업 경쟁력·의료격차…현장 체감하는 변화 짚어야...",
+          "desc": "빗발'은 AI와 초소형 기기를 활용한 시험 부정행위 문제를 연속 보도하며 시험 공정성에 대한 사회적 우려를 짚었다. 기술 발전 속도를 따라가지 못하는 제도적 한계와 시험 현장의 혼란을 전달한 점이 돋보였다....",
+          "src": "imaeil",
+          "date": "11/30",
+          "url": "https://n.news.naver.com/mnews/article/088/0001042992?sid=103",
+          "img": "https://www.imaeil.com/photos/2026/11/26/2026112610432200107_l.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성, 1월 CES에서 휴머노이드 첫 공개… 이르면 내년 가전 공정에 투입",
-      "url": "https://n.news.naver.com/mnews/article/469/0000968398?sid=105",
-      "img": "https://newsimg.hankookilbo.com/2026/11/29/5446d618-80e2-49f0-83db-3dc025a4ce83.jpg"
+      "title": "K휴머노이드 첫 일터는 휴대폰·車·가전 공장",
+      "url": "https://n.news.naver.com/mnews/article/023/0004012398?sid=105",
+      "img": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&smart=true"
+    },
+    {
+      "title": "삼성전자, 자체 휴머노이드 이사회에 시연… 춤-텀블링 동작보다 ‘일하...",
+      "url": "https://n.news.naver.com/mnews/article/020/0003766032?sid=101",
+      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112056.1.jpg"
     },
     {
       "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
       "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011123",
       "img": "https://img.asiatoday.co.kr/file/2026y/11m/29d/2026112901002071300111231.jpg"
-    },
-    {
-      "title": "삼성전자, 가전 한파에 '체질 개선'…수익성·성장 투트랙",
-      "url": "https://www.g-enews.com/view.php?ud=202611271346455630139bf6e4b2_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026112713470804878139bf6e4b2115951671.jpg"
     },
     {
       "title": "스펙 경쟁에서 구독·AI 경험으로…수익 모델 전환 나선 가전 '양강'",
@@ -284,7 +284,7 @@ window.NEWS_DATA = {
     {
       "title": "현대차그룹 사장단 인사 발표, '성과·전문성' 중심…미래 먹거리 '로보...",
       "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
-      "img": "https://cdn.greened.kr/news/photo/202611/355693_407881_3710.png"
+      "img": "https://www.greened.kr/news/photo/202611/355693_407881_3710.png"
     }
   ]
 };
