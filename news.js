@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.11.29 (일) 08:42",
+  "updatedAt": "2026.11.29 (일) 16:32",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "부회장 승진 '0명'···삼성·SK·현대차, 칼바람 대신 '방패' 들어",
-          "desc": "삼성그룹은 반도체를 총괄하는 전영현 DS부문장(부회장)과 스마트폰·가전·통신장비 등 완제품을 이끄는 노태문 DX부문장(사장)의 삼성전자 2인 대표이사 체제를 유지했다. 삼성전기, 삼성디스플레이, 삼성SDI 등 주요...",
-          "src": "newsfreezone",
+          "title": "삼성, 1월 CES에서 휴머노이드 첫 공개… 이르면 내년 가전 공정에 투입",
+          "desc": "이르면 내년 가전 생산 라인에 먼저 투입된다는 전망이다. 삼성전자는 휴머노이드의 '손'에 역량을 집중하고 있다. 한 손에 손가락 5개와 모터 20개를 갖출 것으로 알려졌다. 갤럭시 폴더블폰 힌지를 양산하며 쌓은...",
+          "src": "한국일보",
           "date": "11/29",
-          "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721858",
-          "img": "https://cdn.newsfreezone.co.kr/news/thumbnail/202611/721858_771622_1022_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/469/0000968398?sid=105",
+          "img": "https://newsimg.hankookilbo.com/2026/11/29/5446d618-80e2-49f0-83db-3dc025a4ce83.jpg"
         },
         {
-          "title": "[체험기] 테이블 밑도 파고들고, 물걸레는 구석까지… 로봇청소기 드리...",
-          "desc": "프리미엄 로봇청소기 가격대지만 로보락 S10 MaxV Ultra(189만원), 삼성전자 비스포크 AI 스팀 울트라(약 186만원) 등 경쟁사 플래그십 제품보다는 상대적으로 낮게 책정됐다. 가장 먼저 눈에 들어온 것은 좁은 공간을 찾아...",
-          "src": "조선일보",
+          "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
+          "desc": "세탁·건조기 등 다양한 제품에 할인 혜택을 제공하고 있다. 연말 쇼핑 시즌을 활용해 주력 제품의 판매를 확대하고 소비자들의 구매 수요를 확보한다는 전략이다.삼성전자의 미국 판매법인은 글로벌 주요 시장 가운데...",
+          "src": "asiatoday",
           "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/366/0001207940?sid=105",
-          "img": "https://biz.chosun.com/resizer/v2/54JTLCPNHNHGJDWST7XDEALRDI.jpg?auth=11c10ea8f92a9fbcf860b00f8c050b409b9355a2b7374ec62504b2c42ffc1216&width=1200&height=630&smart=true"
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011123",
+          "img": "https://img.asiatoday.co.kr/file/2026y/11m/29d/2026112901002071300111231.jpg"
         },
         {
-          "title": "미국 주방·청소가전주 강세…쿠쿠홀딩스·신성델타테크도 눈여겨 봐라",
-          "desc": "국내 증시에서는 미국 생활가전 업체들의 주가 흐름이 삼성전자와 LG전자 등 종합 가전기업의 투자심리에 영향을 미칠 수 있다. 글로벌 소비자들의 가전 구매가 살아나면 TV와 냉장고, 세탁기 등 내구재 수요 회복에 대한...",
-          "src": "핀포인트뉴스",
-          "date": "11/28",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509160",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/509160_493717_3542_v150.jpg"
+          "title": "삼성전자, 가전 한파에 '체질 개선'…수익성·성장 투트랙",
+          "desc": "가전 쪽에서는 방은숙 DA사업부 세탁기플랫폼랩장이 상무로 승진했다. 인수합병(M&A)와 AI 전환 조직도 정비한다. 삼성전자는 경영지원담당 직속으로 M&A를 맡는 코퍼레이트 디벨롭먼트 조직을 개편하고, D2C(소비자...",
+          "src": "g-enews",
+          "date": "11/29",
+          "url": "https://www.g-enews.com/view.php?ud=202611271346455630139bf6e4b2_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026112713470804878139bf6e4b2115951671.jpg"
         },
         {
-          "title": "“겉만 말랐어요”…겨울 이불은 눅눅한 면을 건조기 문 쪽으로",
-          "desc": "추가 건조는 제품에 이불 코스나 시간 건조 기능이 있는지 확인한 뒤 선택한다. 삼성전자서비스는 모델에 따라 코스 기능이 다르다고 밝히며, 센서 건조 뒤 덜 마른 부분에는 시간 건조를 이용할 수 있다고 설명한다. 모든...",
-          "src": "vegannews",
-          "date": "11/27",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=412285",
-          "img": "https://www.vegannews.co.kr/data/photos/20261148/art_17957762813771.jpg"
+          "title": "스펙 경쟁에서 구독·AI 경험으로…수익 모델 전환 나선 가전 '양강'",
+          "desc": "삼성전자의 '스마트싱스(SmartThings)'와 LG전자의 '씽큐(ThinQ)'는 단순한 원격 제어 앱을 넘어 집안 내 모든 기기를 하나로 연결하는 AI 홈 허브로 진화하고 있다. 양사는 세탁기, 건조기, 냉장고, 로봇청소기 등 주요 가전에...",
+          "src": "mediapen",
+          "date": "11/29",
+          "url": "https://www.mediapen.com/news/view/1140837",
+          "img": "https://image.mediapen.com/news/202611/news_1140837_1795912523_m.jpg"
         }
       ]
     },
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "협력사 채용까지 지원…삼성전자, 국내첫 '동반성장 15년 최우수'",
+          "desc": "삼성전자는 협력사의 설비투자와 기술 개발을 돕는 금융 지원부터 임직원 교육과 채용까지 지원해왔다.... 협력사가 새 부품을 개발하려면 양산에 앞서 시험 장비를 마련하고 시제품을 검증해야 한다. 이 과정에서...",
+          "src": "매일경제",
+          "date": "11/29",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770462?sid=101",
+          "img": "https://pimg.mk.co.kr/news/cms/202611/30/20261130_01110202000002_L00.jpg"
+        },
+        {
+          "title": "[비즈 인사이트] 삼성은 M&A·반도체 조직 재편, SK하이닉스는 AI 메모리...",
+          "desc": "\"세간에는 삼성전자와 SK 하이닉스 직원들이 상여금 돈벼락을 맞는다는 말이 돌아 아주 곤혹스러워 한다.... 반도체 기업들이 조직개편과 함께 국내 협력사 지원을 강화하는 배경이다. ◇미국, 호남 반도체 클러스터까지...",
+          "src": "moneystorm",
+          "date": "11/29",
+          "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8956",
+          "img": "https://cdn.moneystorm.kr/news/photo/202611/8956_9146_5459.jpg"
+        },
+        {
           "title": "Scope 3 공시 3년 유예에도…대기업은 협력사 탄소 감축까지 평가",
           "desc": "삼성전자, 협력사 탄소 감축에 평가 가산점…현대글로비스도 선정 기준에 반영 추진 실제 삼성전자는... 큰 협력사부터 산정의 정확도를 높여 나가는 것이 중요하다\"고 강조했다. 다만 원재료와 부품의 종류가 많은...",
           "src": "impacton",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "11/28",
           "url": "https://www.seoulfn.com/news/articleView.html?idxno=644117",
           "img": "https://cdn.seoulfn.com/news/photo/202611/644117_448878_546.jpg"
-        },
-        {
-          "title": "[집중분석] 美·中 휴머노이드 패권 경쟁에 출사표 던지는 '삼성'",
-          "desc": "다르게 삼성그룹 차원에서 휴머노이드 개발 과정에서 협력할 수 있는 기존 벤더(협력사)가 없다는 점이... 기업들이 삼성전자 휴머노이드 부품 공급망 후보로 거론되고 있다. 여기에 삼성전자 자회사인...",
-          "src": "thepublic",
-          "date": "11/28",
-          "url": "https://www.thepublic.kr/news/articleView.html?idxno=328904",
-          "img": "https://cdn.thepublic.kr/news/photo/202611/328904_333046_4213.png"
-        },
-        {
-          "title": "삼성 전영현·노태문 첫 승부수…DS는 '무인 팹', DX는 'M&A·로봇'",
-          "desc": "삼성전자 투톱 대표이사인 전영현 디바이스솔루션(DS)부문장(부회장)과 노태문 디바이스경험(DX)부문장... 로보틱스팀은 연내 외부 로봇 협력사를 선정해 내년 기술 평가를 거쳐 2028년부터 생산 현장에 투입한다는...",
-          "src": "insightkorea",
-          "date": "11/27",
-          "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259955",
-          "img": "https://cdn.insightkorea.co.kr/news/thumbnail/202611/259955_273113_2135_v150.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "“AI가 단 몇 초 만에 답 척척 내놓는데”…시험은 여전히 정답만을 묻...",
-          "desc": "기술은 빠르게 바뀌었지만 평가 방식은 과거의 틀에 머물러 있는 셈이다. 실제 학생들의 AI 활용도 빠르게... 대교협이 2026년 실시한 대학총장 설문조사에 따르면 응답 대학 140곳 중 AI 활용 정책을 도입한 대학은 56곳으로...",
-          "src": "서울경제",
+          "title": "울산 자율주행 정부 평가 한 단계 상승…1150억 규모 실증사업 도전",
+          "desc": "인공지능(AI) 학습을 거친 기술을 울산의 실제 도로환경에서 검증하고 이를 미래차 부품개발로 연결한다는 전략이다. 자동차 생산기반과 부품산업이 집적된 울산의 산업적 강점을 활용해 자율주행 실증 성과를 지역...",
+          "src": "iusm",
           "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/011/0004687218?sid=102",
-          "img": "https://wimg.sedaily.com/news/cms/2026/11/29/rcv.YNA.20261111.PYH2026111119070001302_Z1.jpg"
+          "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071148",
+          "img": "https://cdn.iusm.co.kr/news/thumbnail/202611/1071148_633079_3006_v150.jpg"
         },
         {
-          "title": "상수가 된 변수…2026 법률 시장 키워드 5[2026 대한민국 베스트로펌&로...",
-          "desc": "AI 활용이 일상화하면서 로펌의 전통적인 수익모델도 시험대에 올랐다. 로펌은 변호사가 업무에 투입한... 78년 역사의 검찰청이 폐지되고 법원의 확정판결을 헌법재판소에서 다툴 수 있는 재판소원제가 도입되면서...",
-          "src": "한국경제",
+          "title": "광주 자율주행 실증도시 본격 가동…2027년 전국 3천대 확대",
+          "desc": "국토부는 차량별 자율주행 기술 수준과 도로 환경, 안전성 등을 고려해 운행 구역을 단계적으로 확대할... 도로 환경과 교통 흐름 등 실제 주행 과정에서 축적한 데이터를 자율주행 AI의 학습과 성능 개선에 활용할...",
+          "src": "4th",
           "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/050/0000113900?sid=101",
-          "img": "https://img.hankyung.com/photo/202611/AD.46576566.1.jpg"
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2122932",
+          "img": "https://cdn.4th.kr/news/thumbnail/202611/2122932_225918_1420_v150.jpg"
         },
         {
-          "title": "[르포] 자동차 1만800대 싣는 '글로비스 나비스'호 타보니",
-          "desc": "한정된 적재 공간을 최대한 활용하면서 항구에 머무는 시간을 줄이는 것도 중요하다. 기존에는 사람이 직접 적재 계획을 짰지만, 현대글로비스는 올해부터 AI 시스템을 도입해 두 방식을 병행하고 있다. 회사는 데이터를...",
-          "src": "sidae",
+          "title": "배움이 작품이 되고 공연이 됐다…칠곡 장애인복지관 성과 나눔",
+          "desc": "올해 처음 도입한 참여자 운영 체험부스를 비롯해 공연과 작품 전시 등 다채로운 프로그램이 진행됐다.... 수업에서 익힌 AI 활용 기능을 실제 창작활동에 적용한 결과물로, 디지털 기술을 활용한 새로운 자기표현의...",
+          "src": "kyongbuk",
           "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/417/0001165994?sid=103",
-          "img": "https://menu.sidae.com/moneyweek/thumb/2026/11/27/00/2026112711125631245_1.jpg"
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092408",
+          "img": "https://cdn.kyongbuk.co.kr/news/photo/202611/4092408_832566_1403.jpg"
         },
         {
-          "title": "[바이오맥짚기]에이비엘바이오는 '기술료', 지씨지놈은 '美 상용화'로 급...",
-          "desc": "기술을 도입한 미국 컴패스 테라퓨틱스의 임상 2·3상(COMPANION-002)에서 토베시미그 병용군의 객관적반응률... 현지 검체 처리는 관계사 지씨랩텍이 확보한 미국 임상검사실(CLIA) 인증 시설을 활용할 계획이다....",
-          "src": "이데일리",
+          "title": "日 조선업 부활에 '피지컬 AI'..美와 로봇 개발",
+          "desc": "당시 양국은 AI 등을 활용한 첨단 선박 건조 기술의 개발과 도입을 추진하기로 했다. 일본 기업들도 기술 개발에 속도를 내고 있다. 가와사키중공업은 선체 외벽을 타고 오르며 용접 등을 수행하는 사족보행 로봇을...",
+          "src": "파이낸셜뉴스",
           "date": "11/29",
-          "url": "https://n.news.naver.com/mnews/article/018/0006416929?sid=105",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/11/PS26112900038.999x.0.png"
+          "url": "https://n.news.naver.com/mnews/article/014/0005611222?sid=104",
+          "img": "https://image.fnnews.com/resource/media/image/2026/10/22/202610221054194006_e.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "부회장 승진 '0명'···삼성·SK·현대차, 칼바람 대신 '방패' 들어",
-      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721858",
-      "img": "https://cdn.newsfreezone.co.kr/news/thumbnail/202611/721858_771622_1022_v150.jpg"
+      "title": "삼성, 1월 CES에서 휴머노이드 첫 공개… 이르면 내년 가전 공정에 투입",
+      "url": "https://n.news.naver.com/mnews/article/469/0000968398?sid=105",
+      "img": "https://newsimg.hankookilbo.com/2026/11/29/5446d618-80e2-49f0-83db-3dc025a4ce83.jpg"
     },
     {
-      "title": "[체험기] 테이블 밑도 파고들고, 물걸레는 구석까지… 로봇청소기 드리...",
-      "url": "https://n.news.naver.com/mnews/article/366/0001207940?sid=105",
-      "img": "https://biz.chosun.com/resizer/v2/54JTLCPNHNHGJDWST7XDEALRDI.jpg?auth=11c10ea8f92a9fbcf860b00f8c050b409b9355a2b7374ec62504b2c42ffc1216&width=1200&height=630&smart=true"
+      "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011123",
+      "img": "https://img.asiatoday.co.kr/file/2026y/11m/29d/2026112901002071300111231.jpg"
     },
     {
-      "title": "미국 주방·청소가전주 강세…쿠쿠홀딩스·신성델타테크도 눈여겨 봐라",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509160",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/509160_493717_3542_v150.jpg"
+      "title": "삼성전자, 가전 한파에 '체질 개선'…수익성·성장 투트랙",
+      "url": "https://www.g-enews.com/view.php?ud=202611271346455630139bf6e4b2_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026112713470804878139bf6e4b2115951671.jpg"
     },
     {
-      "title": "“겉만 말랐어요”…겨울 이불은 눅눅한 면을 건조기 문 쪽으로",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=412285",
-      "img": "https://www.vegannews.co.kr/data/photos/20261148/art_17957762813771.jpg"
+      "title": "스펙 경쟁에서 구독·AI 경험으로…수익 모델 전환 나선 가전 '양강'",
+      "url": "https://www.mediapen.com/news/view/1140837",
+      "img": "https://image.mediapen.com/news/202611/news_1140837_1795912523_m.jpg"
     },
     {
       "title": "[현장] 이규복 현대글로비스 대표 \"車 해상운송 판도 쉽게 안 바뀌어…...",
