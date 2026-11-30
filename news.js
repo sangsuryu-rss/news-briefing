@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.11.30 (월) 01:57",
+  "updatedAt": "2026.11.30 (월) 09:21",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "K휴머노이드 첫 일터는 휴대폰·車·가전 공장",
-          "desc": "삼성·현대차·LG 로봇 경쟁 지난 26일 서울 서초구 삼성전자 서울R&D 캠퍼스. 신제윤 의장과 노태문 대표이사, 윤장현 최고기술책임자(CTO) 등 삼성전자 이사진 앞에 회사의 첫 휴머노이드(인간형 로봇)가 모습을 드러냈다....",
-          "src": "조선일보",
+          "title": "[디지털포스트 모닝픽] 우체국 개인정보 얼마나 뚫린거야? … \"오늘 윤곽...",
+          "desc": "삼성전자 이사회는 지난 26일 로봇의 전신 제어 성능과 팔·손의 정밀 조작 기능을 점검했습니다. 업계에선 이르면 내년 가전 생산라인에 투입될 것으로 봅니다. ■ 젠슨 황 엔비디아 최고경영자(CEO)가 미국 의회에서...",
+          "src": "ilovepc",
           "date": "11/30",
-          "url": "https://n.news.naver.com/mnews/article/023/0004012398?sid=105",
-          "img": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&smart=true"
+          "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61480",
+          "img": "https://www.ilovepc.co.kr/news/thumbnail/202611/61480_171048_310_v150.jpg"
         },
         {
-          "title": "삼성전자, 자체 휴머노이드 이사회에 시연… 춤-텀블링 동작보다 ‘일하...",
-          "desc": "이사회 검증을 마친 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 정보기술(IT)·가전 전시회 ‘CES 2027’에서 첫 휴머노이드를 공개하기로 최종 확정했다. 29일 재계에 따르면 삼성전자 이사회는 26일 서울 서초구...",
-          "src": "동아일보",
+          "title": "美·中은 휴머노이드, 日은 초정밀… 한국은 ‘투트랙’으로 피지컬 AI ...",
+          "desc": "LG전자는 미국 테네시주 세탁기 공장에 ‘클로이드’를 투입해 세탁기 상판 운반과 배수펌프 정렬·적재 등 성능을 검증하고 있다. 내년 1월 첫 휴머노이드 로봇 공개를 앞둔 삼성전자도 경북 구미에 로봇 훈련용...",
+          "src": "kmib",
           "date": "11/30",
-          "url": "https://n.news.naver.com/mnews/article/020/0003766032?sid=101",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112056.1.jpg"
+          "url": "https://n.news.naver.com/mnews/article/005/0001888183?sid=101",
+          "img": ""
         },
         {
           "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "[투데이 Pick] 삼성 R&D 거점·SK 공급망 협력…K-반도체 ‘日 소부장 동...",
+          "desc": "삼성, 현지 연구거점 강화…SK, 협력사 소통 확대 미세공정·고순도 소재 분야 일본 기술 경쟁력 여전 위... 삼성전자가 보유한 반도체 설계·제조 기술과 일본의 소재·부품·장비 분야 기술력을 연계해 연구 역량을...",
+          "src": "news2day",
+          "date": "11/30",
+          "url": "https://www.news2day.co.kr/article/20261127500234",
+          "img": "https://cdn.news2day.co.kr/data2/content/image/2026/11/27/.cache/512/20261127500215.png"
+        },
+        {
+          "title": "세계 최초 필름 안테나 상용화… 폴더블-로봇-ESS 3축 완성",
+          "desc": "완제품 기업들은 부품의 성능과 가격을 넘어 제조 과정의 탄소 배출까지 따져 협력사를 고른다. 전자부품... 2022년 기술특례로 코스닥에 상장한 데 이어 올해는 삼성전자의 1차 협력업체 벤더코드를 획득했다. 기술력이...",
+          "src": "동아일보",
+          "date": "11/30",
+          "url": "https://n.news.naver.com/mnews/article/020/0003766059?sid=101",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/28/135104228.3.jpg"
+        },
+        {
           "title": "협력사 채용까지 지원…삼성전자, 국내첫 '동반성장 15년 최우수'",
           "desc": "삼성전자는 협력사의 설비투자와 기술 개발을 돕는 금융 지원부터 임직원 교육과 채용까지 지원해왔다.... 협력사가 새 부품을 개발하려면 양산에 앞서 시험 장비를 마련하고 시제품을 검증해야 한다. 이 과정에서...",
           "src": "매일경제",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "11/29",
           "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8956",
           "img": "https://cdn.moneystorm.kr/news/photo/202611/8956_9146_5459.jpg"
-        },
-        {
-          "title": "Scope 3 공시 3년 유예에도…대기업은 협력사 탄소 감축까지 평가",
-          "desc": "삼성전자, 협력사 탄소 감축에 평가 가산점…현대글로비스도 선정 기준에 반영 추진 실제 삼성전자는... 큰 협력사부터 산정의 정확도를 높여 나가는 것이 중요하다\"고 강조했다. 다만 원재료와 부품의 종류가 많은...",
-          "src": "impacton",
-          "date": "11/28",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30862",
-          "img": "https://cdn.impacton.net/news/photo/202611/30862_40980_2054.jpeg"
-        },
-        {
-          "title": "美, 중국차 이어 부품까지 막는다···현대차에 기회될까",
-          "desc": "미국은 물론 유럽, 일본 완성차 업체 모두 중국산 소프트웨어와 전장부품 대체 공급처를 확보해야 하기 때문이다. 현대모비스와 HL만도는 자율주행 및 차량 제어 시스템에서, LG전자와 삼성전자 자회사 하만은 차량용...",
-          "src": "seoulfn",
-          "date": "11/28",
-          "url": "https://www.seoulfn.com/news/articleView.html?idxno=644117",
-          "img": "https://cdn.seoulfn.com/news/photo/202611/644117_448878_546.jpg"
         }
       ]
     },
@@ -221,50 +221,45 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "선전징왕전자, 주하이 mSAP 생산 프로젝트에 26억8000만위안 투자",
-          "desc": "주하이징훙전자기술유한공사다. 사업지는 주하이시 더우먼구 첸우진 푸산산업단지로, 공시상 건설 기간은 24개월이다. 계획에는 고청정 생산동 신축과 전 공정 생산설비 도입, 공용·환경 설비 구축, 지능형 생산관리...",
-          "src": "vegannews",
+          "title": "SKB, 와이파이 자가 진단·조치 기능 제공…내년 전체 단말 확대",
+          "desc": "SK브로드밴드는 이번 기능 도입으로 고객 문의 부담과 장애 대응 시간을 줄일 수 있을 것으로 기대했다. SK브로드밴드는 향후 인공지능(AI) 기반 예측 진단 기술을 고도화하고 단말기가 자체적으로 해결할 수 있는 장애...",
+          "src": "전자신문",
           "date": "11/30",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=413532",
-          "img": "https://www.vegannews.co.kr/data/photos/aimaker/20261130463e42.gif"
+          "url": "https://n.news.naver.com/mnews/article/030/0003491122?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.fba5dc9e0913495297ae45ba38fa629d_P1.jpg"
         },
         {
-          "title": "NH농협은행, 경영·고객 서비스에 AI 활용 확대...올원뱅크 슈퍼플랫폼...",
-          "desc": "농협은행은 12월 NH올원뱅크에 이들 서비스를 1차 도입하고, 2027년 2월에는 영업점 대면 자산관리로 확대할 계획이다. 자산관리 AI가 앱과 영업점 상담에 모두 활용하는 시스템이다. 농협은행은 지난해 금융 특화...",
-          "src": "job-post",
+          "title": "JP모간, 뉴욕 한복판에 초부유층 전용 클럽 만든다…260억원 투입",
+          "desc": "이 공간은 JP모간의 프라이빗뱅킹(PB) 고객을 접대하는 데 활용될 전망이다. JP모간의 PB 서비스를... 급등과 AI 투자 열풍에 힘입어 미국 상위 0.1%의 자산이 크게 불어났다. 스페이스X와 앤트로픽 등 대형 기술기업의...",
+          "src": "한국경제",
           "date": "11/30",
-          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241673",
-          "img": "https://cdn.job-post.co.kr/news/photo/202611/241673_346174_4214.png"
+          "url": "https://n.news.naver.com/mnews/article/015/0005359736?sid=104",
+          "img": "https://img.hankyung.com/photo/202611/01.46586349.1.png"
         },
         {
-          "title": "[뉴스이슈&비즈] SK, 반도체부터 AI서비스까지…AI 기업들 모아 '100조 연...",
-          "desc": "현대차그룹의 새만금 'HMG AI 팩토리'에는 2조2,041억원이 배정됐다. 직접투자 4,408억원과 대출 1조7,633억원으로 구성됐으며, GPU 약 2만장을 도입해 GPU 서비스 사업에 활용할 계획이다. 두산에는 고성능 동박적층판(CCL)...",
-          "src": "issuenbiz",
+          "title": "충남도, 기업 맞춤형 AI 인재 직접 키운다…채용까지 연계",
+          "desc": "이번 계획은 도가 직접 양성한 전문인력이 지역 기업에 취업해 AI 기술 도입과 활용을 뒷받침하는 선순환 구조를 구축하는 데 초점을 맞췄다. 도는 전문인력 확보에 어려움을 겪는 중소기업을 위해 기업 현장 과제 수행과...",
+          "src": "연합뉴스",
           "date": "11/30",
-          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82115",
-          "img": "https://cdn.issuenbiz.com/news/thumbnail/202611/82115_82768_5127_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/001/0016470304?sid=102",
+          "img": "https://img7.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130034500063_01_i_P4.jpg"
         },
         {
-          "title": "[독자위원회] \"지역 산업 경쟁력·의료격차…현장 체감하는 변화 짚어야...",
-          "desc": "빗발'은 AI와 초소형 기기를 활용한 시험 부정행위 문제를 연속 보도하며 시험 공정성에 대한 사회적 우려를 짚었다. 기술 발전 속도를 따라가지 못하는 제도적 한계와 시험 현장의 혼란을 전달한 점이 돋보였다....",
-          "src": "imaeil",
+          "title": "롯데월드타워에 '로봇 주차 안내원' 등장…내달 18일까지 현장 실증",
+          "desc": "이번 실증에는 롯데이노베이트가 개발한 영상 인식 AI 기술인 '비전 AI'가 활용된다. 개인정보 보호를 위해 차량번호와 운전자·보행자의 얼굴 등 영상에 포함된 개인정보는 별도로 저장하지 않는다. AI 학습에도 차량과...",
+          "src": "파이낸셜뉴스",
           "date": "11/30",
-          "url": "https://n.news.naver.com/mnews/article/088/0001042992?sid=103",
-          "img": "https://www.imaeil.com/photos/2026/11/26/2026112610432200107_l.png"
+          "url": "https://n.news.naver.com/mnews/article/014/0005611418?sid=101",
+          "img": "https://image.fnnews.com/resource/media/image/2026/11/30/202611300914069610_e.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "K휴머노이드 첫 일터는 휴대폰·車·가전 공장",
-      "url": "https://n.news.naver.com/mnews/article/023/0004012398?sid=105",
-      "img": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&smart=true"
-    },
-    {
-      "title": "삼성전자, 자체 휴머노이드 이사회에 시연… 춤-텀블링 동작보다 ‘일하...",
-      "url": "https://n.news.naver.com/mnews/article/020/0003766032?sid=101",
-      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112056.1.jpg"
+      "title": "[디지털포스트 모닝픽] 우체국 개인정보 얼마나 뚫린거야? … \"오늘 윤곽...",
+      "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61480",
+      "img": "https://www.ilovepc.co.kr/news/thumbnail/202611/61480_171048_310_v150.jpg"
     },
     {
       "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
@@ -285,6 +280,11 @@ window.NEWS_DATA = {
       "title": "현대차그룹 사장단 인사 발표, '성과·전문성' 중심…미래 먹거리 '로보...",
       "url": "https://www.greened.kr/news/articleView.html?idxno=355693",
       "img": "https://www.greened.kr/news/photo/202611/355693_407881_3710.png"
+    },
+    {
+      "title": "美 관세 압박 속 조선업은 기회?…HD현대중공업·한화오션 협력 기대",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508160",
+      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/508160_492775_510_v150.jpg"
     }
   ]
 };
