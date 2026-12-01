@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.11.30 (월) 20:41",
+  "updatedAt": "2026.12.01 (화) 11:15",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테...",
-          "desc": "주요 사업은 IT 디바이스, 가전제품, 자동차 부품, 금형 및 유통 서비스 등으로 구성돼 있다. 특히 휴대폰 ASS'Y는 금형 설계부터 검사까지 전 과정을 수행해 삼성전자에 납품하고 있다. 베트남과 중국에 생산 거점을...",
-          "src": "ggilbo",
-          "date": "11/30",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196509",
-          "img": "https://cdn.ggilbo.com/news/photo/202611/1196509_1049940_2832.jpg"
+          "title": "바퀴 뗀 '클로이드' 두 발로 걷는다…LG전자, 내년 CES서 휴머노이드 승...",
+          "desc": "LG전자가 내년 초 세계 최대 IT·가전 전시회 'CES 2027'에서 이족보행 휴머노이드(인간형 로봇)를 선보이며... 한편, 삼성전자 또한 CES 2027에서 자체 개발한 휴머노이드 2종을 공개할 예정이다. 삼성전자는 로봇의 손에 공을...",
+          "src": "뉴시스",
+          "date": "12/01",
+          "url": "https://n.news.naver.com/mnews/article/003/0014355496?sid=101",
+          "img": "https://img1.newsis.com/2026/12/01/NISI20261201_0002306885_web.jpg"
         },
         {
-          "title": "세탁기 유연제함에서 유연제가 바로 빠지면 MAX선 확인",
-          "desc": "삼성전자 생활가전 담당자는 삼성 멤버스 답변에서 해당 세탁기의 유연제함이 사이펀 구조라 기준선을 넘겨 넣으면 바로 빠질 수 있다고 설명했다. 유연제는 투입구에 표시된 MAX선 아래까지만 넣는다. 삼성전자 담당자...",
-          "src": "vegannews",
-          "date": "11/30",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=413958",
-          "img": "https://www.vegannews.co.kr/data/photos/20261149/art_17960279950962.jpg"
+          "title": "삼성전자 자회사 플랙트그룹, 美 MS 우수 협력사상…\"AI 데이터센터 공...",
+          "desc": "임성택 삼성전자 생활가전(DA)사업부 HVAC사업팀장(부사장)은 \"앞으로도 플랙트그룹과 함께 긴밀히 협력해 새로운 비즈니스 요구에 부합하는 HVAC 솔루션을 더욱 발전시키고, 하이퍼스케일 고객사들과의...",
+          "src": "뉴시스",
+          "date": "12/01",
+          "url": "https://n.news.naver.com/mnews/article/003/0014355458?sid=101",
+          "img": "https://img1.newsis.com/2025/11/06/NISI20251106_0001985425_web.jpg"
         },
         {
-          "title": "삼성·현대차·LG 휴머노이드 삼국지…공장 투입이 승부처",
-          "desc": "삼성전자가 자체 개발 휴머노이드 로봇을 내년 CES에서 처음 공개한다. 폴더블폰 힌지 기술을 적용한 정밀한... 어깨·팔꿈치·손목 등을 포함해 각 팔을 7개 축으로 움직일 수 있고 냉장고에서 우유를 꺼내 오븐에 빵을...",
-          "src": "newsway",
-          "date": "11/30",
-          "url": "https://www.newsway.co.kr/news/view?ud=2026113015542335349",
-          "img": "https://nimage.newsway.co.kr/photo/2026/11/29/20261129008044_1200.png"
+          "title": "LG전자, CES 2027서 이족보행 휴머노이드 공개",
+          "desc": "세탁기와 청소기 등 기존 가전사업에서 축적한 모터 기술을 기반으로 로봇의 관절 역할을 하는 액추에이터(구동장치) 사업을 육성하고 있다. 삼성전자와 현대차그룹 등 국내 주요 기업들이 휴머노이드 시장 선점에...",
+          "src": "서울경제뉴스",
+          "date": "12/01",
+          "url": "http://www.seouleconews.com/news/articleView.html?idxno=95365",
+          "img": "http://www.seouleconews.com/news/thumbnail/202612/95365_102979_329_v150.jpg"
         },
         {
-          "title": "폴더블폰 기술 꺼낸 삼성, 모터 기술 앞세운 LG…로봇 시장 격돌",
-          "desc": "삼성전자 로봇 자회사 레인보우로보틱스가 개발한 이동형 양팔로봇 플랫폼 RB-Y1. 사진=레인보우로보틱스... 세탁기와 건조기 등에 탑재되는 모터부터 분당 회전수가 15만회에 달하는 청소기용 모터까지 연간 4000만개...",
-          "src": "pointdaily",
-          "date": "11/30",
-          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328030",
-          "img": "https://cdn.pointdaily.co.kr/news/thumbnail/202611/328030_325301_83_v150.jpg"
+          "title": "고쳐 쓸 권리마저 국내외 격차…李 약속한 ‘수리권 보장’ 언제쯤",
+          "desc": "삼성전자는 자가수리 프로그램을 도입, 국내 소비자들이 온라인으로 필요한 부품을 구입해 직접 수리할 수 있도록 했지만 국가별 지원 품목에는 차이가 있다. 실제로 국내 홈페이지에서 제공하는 건조기 자가수리...",
+          "src": "kukinews",
+          "date": "12/01",
+          "url": "https://www.kukinews.com/article/view/kuk202611300227",
+          "img": ""
         }
       ]
     },
@@ -60,6 +60,14 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "현대차·기아 로봇 '모베드' 1호, 방사성폐기물 시설 누빈다",
+          "desc": "사진제공=현대차·기아 현대자동차·기아가 차세대 모바일 로봇 플랫폼 '모베드'의 첫 양산 제품을 고객사에 인도하며 로봇 사업 상용화에 속도를 내고 있다. 방사성폐기물 관리시설을 시작으로 이차전지 제조 현장과...",
+          "src": "ujeil",
+          "date": "11/30",
+          "url": "http://www.ujeil.com/news/articleView.html?idxno=396145",
+          "img": "http://cdn.ujeil.com/news/thumbnail/202611/396145_203787_86_v150.jpg"
+        },
         {
           "title": "현대차·기아, 모바일 로봇 '모베드' 첫 인도",
           "desc": "(왼쪽부터 현대차·기아 RH로봇사업기획분과 송호득 상무, 모바일로봇솔루션개발실 고훈건 실장, 한국로봇산업진흥원 조영훈 원장, 한국원자력환경공단 이진호 이사장) 사진=현대차 기아  현대자동차·기아가 모바일...",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "11/30",
           "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=363468",
           "img": "http://www.biztribune.co.kr/news/thumbnail/202611/363468_269741_3158_v150.jpg"
-        },
-        {
-          "title": "첫 고객 맞은 현대차·기아 '모베드', 산업 현장으로 무대 확장",
-          "desc": "현대차·기아가 자동차를 넘어 산업용 로봇 시장으로 모빌리티 기술의 외연을 넓힌다. 자체 개발한 모바일 로봇 플랫폼 '모베드(MobED)'를 실제 고객에게 공급하면서 로봇 기술의 상용화와 사업 영역 확대에 나섰다. 특히...",
-          "src": "블로터",
-          "date": "11/30",
-          "url": "https://n.news.naver.com/mnews/article/293/0000094013?sid=101",
-          "img": "https://cdn.bloter.net/news/thumbnail/202611/679978_295243_25_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "'국민배당' 꺼낸 김민석, 장동혁 향해 \"고민에 참여해주면 좋은 거 아닌...",
-          "desc": "반도체 호황의 과실이 협력사에도 돌아갈 방안을 논의했듯, 초과세수가 발생하면 국민과 성과를 나눌 방안도... 김 의원은 \"삼성전자와 SK하이닉스 등 대기업도 이들의 사업 전환을 돕는 데 적극적\"이라며 \"국회가 반도체...",
-          "src": "한국경제",
-          "date": "11/30",
-          "url": "https://n.news.naver.com/mnews/article/015/0005360141?sid=100",
-          "img": "https://img.hankyung.com/photo/202611/01.46591935.1.jpg"
+          "title": "[특징주] 코스모로보틱스, 로봇 테마 수급 집중에 급등...웨어러블 로봇...",
+          "desc": "이병근 LS증권 연구원 역시 지난달 30일 보고서에서 삼성전자가 로봇 손을 휴머노이드 상용화의 핵심 부품... 삼성전자의 휴머노이드 구동장치 조달 방식과 협력사 윤곽이 아직 구체화되지 않아 향후 공급망 편입...",
+          "src": "widedaily",
+          "date": "12/01",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305177",
+          "img": "https://cdn.widedaily.com/news/thumbnail/202612/305177_312574_4725_v150.jpg"
         },
         {
-          "title": "계약서 검토 단 5초…포스코, 제철소부터 사무실까지 AI로 바꾼다",
-          "desc": "90%↓ 삼성전자, 2030년 AI 자율공장 추진…LG전자 공정 자동화율 70% 계약서의 위험 조항을 파악하는 데 평균 5초가 걸린다. 고객 리뷰를 읽고 답변을 작성하는 시간은 35분에서 5분으로 줄었다. 자동차 부품 공급 과정에서...",
-          "src": "segye",
-          "date": "11/30",
-          "url": "https://n.news.naver.com/mnews/article/022/0004179270?sid=101",
-          "img": "https://www.segye.com/content/image/2026/11/30/20261130517632.jpg"
+          "title": "커지는 공조시장…전남광주 글로벌 생산거점 '주목'",
+          "desc": "공조 설비 제조뿐 아니라 냉각장치 부품과 제어시스템, 열관리 기술, 설치·유지보수 등 연관 산업으로... 플랙트 광주공장 신설 착공식 당시 김철기 삼성전자 부사장은 \"이번 투자를 계기로 지역 협력사와의 상생을...",
+          "src": "뉴시스",
+          "date": "12/01",
+          "url": "https://n.news.naver.com/mnews/article/003/0014355130?sid=102",
+          "img": "https://img1.newsis.com/2026/09/10/NISI20260910_0002235267_web.jpg"
         },
         {
-          "title": "레인보우로보틱스, 로봇주 약진에 코스닥 시총 2위로 껑충",
-          "desc": "최건 한국투자증권 연구원은 \"CES 2027을 기점으로 삼성전자의 로보틱스 사업이 본격화하며 관련 밸류 체인 기업의 수혜를 예상한다\"며 \"특히 양산형 휴머노이드인 HR향으로 부품 공급 가능성이 있는 기업에...",
-          "src": "tjb",
-          "date": "11/30",
-          "url": "https://www.tjb.co.kr/news05/bodo/view/id/106692",
-          "img": "https://www.tjb.co.kr/html1/images/noimg.png"
+          "title": "[엔비디아發 투자 파장] 젠슨 황 돌아왔지만…엔비디아 변수 커진 韓 전...",
+          "desc": "삼성전기는 엔비디아와 AI 반도체용 패키지기판 및 적층세라믹커패시터(MLCC) 협력을 확대하는 상황이다. AI 인프라 투자 둔화시 메모리 추가 수요뿐 아니라 전자부품 공급과 신규 설비투자에도 영향을 미칠 수 있는...",
+          "src": "dealsite",
+          "date": "12/01",
+          "url": "https://dealsite.co.kr/articles/173775",
+          "img": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/11/30/ce5c45fde394411e99183e54d37a5a0b/thumb.png"
         },
         {
-          "title": "삼성전자, 내년 스마트폰 생산 목표 '2억5000만대' 설정",
-          "desc": "삼성전자가 협력사에 알린 계획에 따르면 내년에는 이보다 약 10% 많은 물량을 출하한다는 것이다. 다만... 하지만 업계는 글로벌 스마트폰 시장 성장 둔화, 메모리 반도체 같은 부품 가격 상승 등 대외 불확실성에도...",
-          "src": "전자신문",
-          "date": "11/30",
-          "url": "https://n.news.naver.com/mnews/article/030/0003491516?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/07/07/news-p.v1.20260707.2603ee0474c24d8fbcd047312d1d9c2a_P1.jpg"
+          "title": "AI 서버용 CPU 시장에 새 경쟁자…누바코어, 2억 달러 이상 투자 유치",
+          "desc": "사진=누바코어 CI 인공지능(AI) 데이터센터의 핵심 부품으로 중앙처리장치(CPU)가 다시 주목받는 가운데... 생산 협력사로는 삼성전자와 인텔, 대만 TSMC 등을 검토하고 있다. 누바코어가 집중하는 분야는 순차적으로...",
+          "src": "jemin",
+          "date": "12/01",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=849063",
+          "img": "https://cdn.jemin.com/news/thumbnail/202612/849063_436661_2022_v150.jpg"
         }
       ]
     },
@@ -205,12 +205,12 @@ window.NEWS_DATA = {
           "img": "http://www.opinionnews.co.kr/news/thumbnail/202611/146925_108629_5649_v150.jpg"
         },
         {
-          "title": "전기화재 예방 기준 강화…제일일렉트릭 신제품 수혜 기대",
-          "desc": "와이어링 하네스는 자동차 내부의 각종 전장부품과 전기장치를 연결해 전력과 신호를 전달하는 배선 시스템이다. 자동차에 탑재되는 전자장치가 늘어나면서 관련 부품의 적용 범위와 중요성도 커지고 있다....",
-          "src": "핀포인트뉴스",
-          "date": "11/08",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502162",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202611/502162_487238_176_v150.jpg"
+          "title": "'K-배터리쇼 2026' “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
+          "desc": "원천 재료 배합과 세라믹 칩 제조 역량을 바탕으로 ▲온도 센서 ▲전장용 와이어링 하네스 ▲전압·온도 복합 감지 모듈 ▲박막형 필름히터(Film Heater) 등으로 제품군을 단계적으로 확장해 왔다. 이러한 소자 제조...",
+          "src": "digitalchosun",
+          "date": "09/11",
+          "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/09/11/2026091180166.html",
+          "img": "https://digitalchosun.dizzo.com/site/data/img_dir/2026/09/11/2026091180162_0.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "네이버클라우드, 해군 해양정보 AI로 연결…작전 판단·수색구조 지원",
-          "desc": "연계와 AI 분석 기술의 활용 가능성을 검증하는 계기가 될 수 있다. 다만 현재는 업무협약에 따른 기술 개발·실증 단계다. 구체적인 사업비와 시스템 구축 일정은 공개되지 않았다. 실제 도입을 위해서는 데이터의...",
-          "src": "sateconomy",
-          "date": "11/30",
-          "url": "https://sateconomy.co.kr/news/view/1065611975248201",
-          "img": "http://sateconomy.co.kr/news/data/20261130/p1065611975248201_239_thum.png"
+          "title": "관악구, 피지컬 AI 로봇 행정·복지 현장 도입…스마트 공공서비스 확대",
+          "desc": "AI 기술을 활용한 도로 안전관리 사업도 추진 중이다. 관악구는 국토교통부 주관 '2026년 AI시티 혁신기술 발굴사업'에 실증 수요처로 참여해 도로 파손을 자동으로 탐지하는 시스템을 시험 운영하고 있다. 도로관리...",
+          "src": "job-post",
+          "date": "12/01",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242046",
+          "img": "https://cdn.job-post.co.kr/news/photo/202612/242046_346564_1216.jpg"
         },
         {
-          "title": "제민일보, AI 시대 맞춰 뉴스 제작 시스템 혁신",
-          "desc": "업무에 도입해 디지털 중심의 콘텐츠 생산 체계를 구축했다는데 의미가 있다\"며 \"앞으로도 AI와 디지털 기술을 적극 활용해 뉴스 제작의 효율성과 콘텐츠 경쟁력을 높이고, 도민에게 더욱 신속하고 정확하며 다양한...",
-          "src": "jemin",
-          "date": "11/30",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=849037",
-          "img": "https://cdn.jemin.com/news/thumbnail/202611/849037_436635_3922_v150.jpg"
+          "title": "코세스 영업이익 410% 급증…첨단 패키징 장비주 매수 '덩실덩실'",
+          "desc": "특히 미세공정 전환과 첨단 패키징 기술 발전으로 기존 장비의 고도화와 신규 설비 도입 수요가 동시에... 펨트론은 3차원 검사 기술을 활용해 반도체 패키지와 전자부품 검사 장비를 공급하며, 테크윙은 메모리 테스트...",
+          "src": "핀포인트뉴스",
+          "date": "12/01",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509944",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/509944_494420_1228_v150.jpg"
         },
         {
-          "title": "그라비티, '라그나로크 몬스터 마블' 개발…AI 자동 대전 지원 추진",
-          "desc": "이용자가 AI의 제안을 확인하고 실행 여부를 결정하는 방식으로 통제권을 유지하도록 설계했다. 이번 프로젝트에는 루미웨이브의 IP 기반 웹3 사업 역량도 활용된다. 다만 블록체인 등 구체적인 기술 적용 방식은...",
-          "src": "sateconomy",
-          "date": "11/30",
-          "url": "https://sateconomy.co.kr/news/view/1065612028986603",
-          "img": "http://sateconomy.co.kr/news/data/20261130/p1065612028986603_667_thum.png"
+          "title": "LSK아이로봇, AI 주방 설계 플랫폼 개발…기구 추천·배치까지 자동화",
+          "desc": "LSK아이로봇은 앞서 제조 현장에 AI를 도입했다. 지난 10월 원터치에이아이의 비전 AI 기술을 활용해 베트남 현지 생산법인 나노캠텍베트남의 ESD 캐리어 트레이 생산라인에 품질 검사 시스템을 구축했다. 돔형 광학...",
+          "src": "파이낸셜뉴스",
+          "date": "12/01",
+          "url": "https://n.news.naver.com/mnews/article/014/0005612283?sid=101",
+          "img": "https://image.fnnews.com/resource/media/image/2026/12/01/202612011110597610_e.jpg"
         },
         {
-          "title": "신한은행, '신한 의료기기 구매자금대출' 출시 外",
-          "desc": "활용할 수 있는지를 영국 금융감독청(FCA) 등록 기관과 함께 기술적으로 미리 확인했다는 점에서 의미가 있다. 아푸르브 수리(Apurv Suri) SC벤처스 파트너십 총괄은 \"SC벤처스는 기관의 디지털자산 및 스테이블코인 도입을...",
-          "src": "rcast",
-          "date": "11/30",
-          "url": "https://www.rcast.co.kr/news/articleView.html?idxno=32207",
-          "img": "https://cdn.rcast.co.kr/news/thumbnail/202611/32207_62673_847_v150.jpg"
+          "title": "의료 AI 개발에 병원 데이터 활용 확대…정부, 임상 실증까지 지원",
+          "desc": "병원별 AI 거버넌스 구축과 AI 학습용 특화 데이터셋 구축 등을 통해 의료 AI 기술의 개발부터 검증까지 지원하는 것이 핵심이다. 지난해 하반기 처음 도입한 의료 AI 데이터 활용 바우처 지원사업은 지난해 8개...",
+          "src": "헤럴드경제",
+          "date": "12/01",
+          "url": "https://n.news.naver.com/mnews/article/016/0002730882?sid=101",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/01/news-p.v1.20261201.3d5ab2b696c249f098edde6e85464933_P1.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테...",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196509",
-      "img": "https://cdn.ggilbo.com/news/photo/202611/1196509_1049940_2832.jpg"
+      "title": "바퀴 뗀 '클로이드' 두 발로 걷는다…LG전자, 내년 CES서 휴머노이드 승...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014355496?sid=101",
+      "img": "https://img1.newsis.com/2026/12/01/NISI20261201_0002306885_web.jpg"
     },
     {
-      "title": "세탁기 유연제함에서 유연제가 바로 빠지면 MAX선 확인",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=413958",
-      "img": "https://www.vegannews.co.kr/data/photos/20261149/art_17960279950962.jpg"
+      "title": "삼성전자 자회사 플랙트그룹, 美 MS 우수 협력사상…\"AI 데이터센터 공...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014355458?sid=101",
+      "img": "https://img1.newsis.com/2025/11/06/NISI20251106_0001985425_web.jpg"
     },
     {
-      "title": "삼성·현대차·LG 휴머노이드 삼국지…공장 투입이 승부처",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026113015542335349",
-      "img": "https://nimage.newsway.co.kr/photo/2026/11/29/20261129008044_1200.png"
+      "title": "LG전자, CES 2027서 이족보행 휴머노이드 공개",
+      "url": "http://www.seouleconews.com/news/articleView.html?idxno=95365",
+      "img": "http://www.seouleconews.com/news/thumbnail/202612/95365_102979_329_v150.jpg"
     },
     {
-      "title": "폴더블폰 기술 꺼낸 삼성, 모터 기술 앞세운 LG…로봇 시장 격돌",
-      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328030",
-      "img": "https://cdn.pointdaily.co.kr/news/thumbnail/202611/328030_325301_83_v150.jpg"
+      "title": "현대차·기아 로봇 '모베드' 1호, 방사성폐기물 시설 누빈다",
+      "url": "http://www.ujeil.com/news/articleView.html?idxno=396145",
+      "img": "http://cdn.ujeil.com/news/thumbnail/202611/396145_203787_86_v150.jpg"
     },
     {
       "title": "현대차·기아, 모바일 로봇 '모베드' 첫 인도",
