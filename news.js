@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.02 (수) 04:31",
+  "updatedAt": "2026.12.03 (목) 01:12",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, 동남아 결제망 확대…상업용 세탁설비 시장도 공략",
-          "desc": "인도네시아에서는 기업간거래(B2B) 가전사업 확대에 나섰다. 삼성전자 인도네시아법인은 지난달 25일 반텐주 탕그랑에서 열린 ‘엑스포 클린·엑스포 런드리 2026’에 참가해 18㎏ 상업용 세탁기와 14㎏ 건조기를...",
-          "src": "sateconomy",
+          "title": "엔비디아 베라 루빈 '폭풍 출하'…한국산 HBM4도 '불티'",
+          "desc": "베라 루빈에 탑재되는 6세대 고대역폭메모리(HBM4) 수요도 늘면서 삼성전자와 SK하이닉스의 내년 실적에... 대표 제품인 베라 루빈 NVL72는 대형 냉장고처럼 생긴 장비인 랙(Rack) 하나에 GPU 72개와 중앙처리장치(CPU)...",
+          "src": "아이뉴스24",
           "date": "12/02",
-          "url": "https://sateconomy.co.kr/news/view/1065541495573491",
-          "img": "http://sateconomy.co.kr/news/data/20261202/p1065541495573491_257_thum.png"
+          "url": "https://n.news.naver.com/mnews/article/031/0001080663?sid=105",
+          "img": "https://image.inews24.com/v1/896524d6e973b7.jpg"
         },
         {
-          "title": "두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁",
-          "desc": "삼성전자와 LG전자가 내년 초에 열리는 세계 최대 가전·IT(정보기술) 전시회 'CES 2027'을 무대로 휴머노이드(인간형) 로봇 기술경쟁에 나섰다. 삼성전자는 로봇손의 정밀제어 기술을 앞세운 휴머노이드를 처음...",
-          "src": "머니투데이",
+          "title": "삼성·LG, 내년 ‘휴머노이드 진검승부’",
+          "desc": "과제도 삼성전자와 LG전자가 내년 세계 최대 가전·정보기술(IT) 박람회 ‘CES 2027’에서 나란히 휴머노이드 공개를 예고하면서 피지컬 인공지능(AI) 주도권을 둘러싼 경쟁이 치열해지고 있다. 기술 경쟁력과 산업 현장...",
+          "src": "khan",
           "date": "12/02",
-          "url": "https://n.news.naver.com/mnews/article/008/0005449270?sid=101",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120119561134645_1.jpg"
+          "url": "https://n.news.naver.com/mnews/article/032/0003486627?sid=105",
+          "img": "https://img.khan.co.kr/news/2026/12/02/l_2026120301000117700008201.jpg"
         },
         {
-          "title": "두 발로 선 LG ‘클로이드’…CES서 삼성과 휴머노이드 맞대결(종합)",
-          "desc": "삼성전자도 정밀 작업이 가능한 ‘로봇 손’을 앞세운 자체 휴머노이드를 CES에서 공개할 예정이어서... 당시 클로이드는 바퀴로 주방을 오가며 냉장고에서 우유를 꺼내고 오븐에 빵을 넣어 식사를 준비했다. 세탁이...",
-          "src": "이데일리",
-          "date": "12/01",
-          "url": "https://n.news.naver.com/mnews/article/018/0006418401?sid=101",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26120101643.jpg"
+          "title": "삼성전자 휴머노이드에 '2개의 심장'…쉴새없이 일한다",
+          "desc": "삼성SDI가 생산하는 배터리 셀은 전동공구, 무선청소기 등에 적합하도록 설계된 제품이다. 모델명은 '50S... 삼성전자 로봇 전담 조직인 RX(Robotics eXperience)사업추진실은 현대차그룹의 로봇 전문 계열사 보스턴...",
+          "src": "thelec",
+          "date": "12/02",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66253",
+          "img": "https://cdn.thelec.kr/news/photo/202612/66253_52182_5049.png"
         },
         {
-          "title": "LG전자, CES 2027서 이족보행 휴머노이드 공개",
-          "desc": "세탁기와 청소기 등 기존 가전사업에서 축적한 모터 기술을 기반으로 로봇의 관절 역할을 하는 액추에이터(구동장치) 사업을 육성하고 있다. 삼성전자와 현대차그룹 등 국내 주요 기업들이 휴머노이드 시장 선점에...",
-          "src": "서울경제뉴스",
-          "date": "12/01",
-          "url": "http://www.seouleconews.com/news/articleView.html?idxno=95365",
-          "img": "http://www.seouleconews.com/news/thumbnail/202612/95365_102979_329_v150.jpg"
+          "title": "삼성전자서비스 \"서비스 경쟁력 우리가 최고\"",
+          "desc": "삼성전자서비스는 1일 '현금 없는 서비스센터'를 전국으로 확대했다/사진=삼성전자서비스 제공... 수리 경진은 ▲키친(냉장고/식기세척기/시스템에어컨) ▲리빙(세탁건조기/로봇청소기/시스템에어컨) ▲에어(에어컨...",
+          "src": "테크M",
+          "date": "12/02",
+          "url": "https://www.techm.kr/news/articleView.html?idxno=157991",
+          "img": "https://cdn.techm.kr/news/thumbnail/202612/157991_227028_2922_v150.jpg"
         }
       ]
     },
@@ -60,6 +60,22 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "[빈 수레 전기차 지원책] 소비자·부품사 혜택 '찔끔'…中 6년 전 상용화...",
+          "desc": "[사진=기아] 자동차업계 숙원인 전기차 국내생산세액공제 도입이 가시화됐지만 업계에선 볼멘소리가... 현대차·기아의 지난해 국내 전기차 판매량(약 11만5000대)을 기준으로 단순 계산하면 연간 세금 감면 규모는 약...",
+          "src": "아주경제",
+          "date": "12/02",
+          "url": "https://www.ajunews.com/view/20261202155943808",
+          "img": "https://image.ajunews.com/content/image/2026/12/02/20261202161928520949.jpg"
+        },
+        {
+          "title": "현대차, 12월 국산차 브랜드평판 1위 수성…KGM 홀로 지수 상승",
+          "desc": "2일 한국기업평판연구소가 발표한 '올해 12월 국산 자동차 기업 브랜드평판' 빅데이터 분석 결과에 따르면, 1위는 현대자동차, 2위는 기아자동차, 3위는 KG모빌리티로 집계됐다. 이어 4위 르노코리아, 5위...",
+          "src": "팝콘뉴스",
+          "date": "12/02",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=142383",
+          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/142383_169399_5113_v150.jpg"
+        },
         {
           "title": "현대차·기아 11월 글로벌 판매 엇갈린 성적표",
           "desc": "사진=현대자동차 현대자동차와 기아의 2026년 11월 글로벌 판매 실적이 엇갈린 흐름을 보였다고 1일 밝혔습니다. 현대차는 11월 전 세계 시장에서 전년 동월 대비 5.9% 감소한 총 33만 1494대를 판매했습니다. 국내...",
@@ -74,23 +90,7 @@ window.NEWS_DATA = {
           "src": "비즈니스포스트",
           "date": "12/01",
           "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453373",
-          "img": "https://www.businesspost.co.kr/news/photo/202612/20261201142418_220389.png"
-        },
-        {
-          "title": "현대차·기아 로봇 '모베드' 1호, 방사성폐기물 시설 누빈다",
-          "desc": "사진제공=현대차·기아 현대자동차·기아가 차세대 모바일 로봇 플랫폼 '모베드'의 첫 양산 제품을 고객사에 인도하며 로봇 사업 상용화에 속도를 내고 있다. 방사성폐기물 관리시설을 시작으로 이차전지 제조 현장과...",
-          "src": "ujeil",
-          "date": "11/30",
-          "url": "http://www.ujeil.com/news/articleView.html?idxno=396145",
-          "img": "http://cdn.ujeil.com/news/thumbnail/202611/396145_203787_86_v150.jpg"
-        },
-        {
-          "title": "현대차·기아, 모바일 로봇 '모베드' 첫 인도",
-          "desc": "(왼쪽부터 현대차·기아 RH로봇사업기획분과 송호득 상무, 모바일로봇솔루션개발실 고훈건 실장, 한국로봇산업진흥원 조영훈 원장, 한국원자력환경공단 이진호 이사장) 사진=현대차 기아  현대자동차·기아가 모바일...",
-          "src": "weekly",
-          "date": "11/30",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7196453",
-          "img": "https://cdn.weekly.hankooki.com/news/thumbnail/202611/7196453_257088_944_v150.jpg"
+          "img": ""
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "12월 1주 주요 제조업 전망",
-          "desc": "프랑스 정부는 원활한 인수와 기존 노동자 약 900명의 고용 승계, 현지 부품 협력사 활용 등을 핵심... SK하이닉스와 삼성전자의 현금 보유액이 2015~2025년 평균의 2배를 웃돈다고 밝힘. 한국은행은 \"2015~2016년엔 기업...",
-          "src": "laborplus",
-          "date": "12/01",
-          "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41935",
-          "img": "https://cdn.laborplus.co.kr/news/photo/202611/41935_75422_2145.jpg"
+          "title": "삼성 반도체 호황, 협력사 '온도차'…\"공동연구 등 온기 나눠야\"",
+          "desc": "대표적인 삼성전자의 협력사 중 한 곳으로, 올해 들어 3분기까지 연결기준 매출이 전년대비 13.3% 증가한... 참여하는 테스트베드에서 장비와 부품의 성능을 검증할 수 있도록 정부가 지원해야 한다\"고 제언했다.",
+          "src": "asiatoday",
+          "date": "12/02",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001106",
+          "img": "https://img.asiatoday.co.kr/file/2026y/12m/03d/2026120301000212900011061.jpg"
         },
         {
-          "title": "반도체 호황 속 소부장 ‘찬바람’⋯ K-공급망 비중 ‘뒷걸음질’",
-          "desc": "소재·부품·장비(소부장) 산업으로까지 확산하지 못하고 있다. 삼성전자와 SK하이닉스 등 국내 반도체... 업체의 이익 급증이 협력사와의 성과 공유로 이어지면서 일률적인 단가 인하 압력도 약해질 것”이라고 분석했다.",
+          "title": "반도체 협력사 노동환경 개선 목소리⋯ 원청·협력사 책임론엔 온도차",
+          "desc": "국내 반도체 산업이 삼성전자와 SK하이닉스 등 주요 칩 제조사를 중심으로 성장세를 이어가는 가운데 산업... 전유섭 한국노동연구원 연구원은 “반도체 생태계의 핵심 구성원인 소재·부품·장비 협력업체와 하청업체 등...",
           "src": "브릿지경제",
-          "date": "12/01",
-          "url": "https://www.viva100.com/article/20261201500923",
-          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/01/.cache/512/20261201500890.png?v=20261202043143"
+          "date": "12/02",
+          "url": "https://www.viva100.com/article/20261202501480",
+          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/02/.cache/512/20261202501173.jpg?v=20261203011239"
         },
         {
-          "title": "반도체 수출 260% 뛴 경기도, 낙수효과는 아직... 한은 \"파급 제한적\"",
-          "desc": "2%, 부품 36.7%, 장비 9.3%에 그쳤다. 같은 기간 SK하이닉스 매출이 230.8%, 삼성전자 DS부문이 294.7% 늘어난 것과... 기업·협력사 간 성과 공유 강화 ▲신규 생산시설 투자·가동 일정과 연계한 전문인력 양성·채용 체계...",
-          "src": "news-s",
-          "date": "12/01",
-          "url": "https://news-s.kr/view.html?id=L261201153320e8e3",
-          "img": "https://www.suwonilbo.kr/img/write/p847a787b262d7ca2b36d17c0e4619994cfe8f408.jpg"
+          "title": "[4th-AI] \"반도체 초격차 이면 '사람 갈아 넣는 구조' 해소해야\"",
+          "desc": "김학진 화섬식품노조 정책실장은 삼성전자와 SK하이닉스의 성과급을 중심으로 형성된 '고임금 반도체 노동자'라는 인식이 소부장·협력업체 노동자를 보호 대상에서 밀어낸다고 말했다. 김 실장은 양사가 협력사...",
+          "src": "4th",
+          "date": "12/02",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2123246",
+          "img": "https://cdn.4th.kr/news/thumbnail/202612/2123246_226351_014_v150.jpg"
         },
         {
-          "title": "[단독] LG전자, HVAC 신기술 R&D조직 신설…AIDC 냉각 시장 선점한다",
-          "desc": "인증한 협력사 부품 목록이다. 대용량인 2.5㎽급 CDU로 이 인증을 받은 업체는 국내에서는 LG전자가 유일하고 전 세계를 통틀어서도 3곳뿐이다. 삼성전자도 HVAC 시장에 본격 진출하며 양사 간 주도권 경쟁이...",
-          "src": "서울경제",
-          "date": "12/01",
-          "url": "https://n.news.naver.com/mnews/article/011/0004688119?sid=101",
-          "img": "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261118.5a99eee9452643e19f482c3348843246_Z1.jpg"
+          "title": "엔비디아 \"메모리 더 필요, 기판은 장기 확보\"…韓 반도체 공급망 주목",
+          "desc": "엔비디아가 메모리 반도체에 이어 반도체 기판 등 핵심 부품의 장기 공급망 확보에 힘을 쏟고 있다. 일부 품목은 향후 5년까지 내다보고 공급업체들과 생산능력 확대를 추진하는 가운데 삼성전자와 SK하이닉스...",
+          "src": "뉴시스",
+          "date": "12/02",
+          "url": "https://n.news.naver.com/mnews/article/003/0014359643?sid=101",
+          "img": "https://img1.newsis.com/2026/12/02/NISI20261202_0001790260_web.jpg"
         }
       ]
     },
@@ -221,70 +221,70 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI 에이전트가 일하는 클라우드…AWS, 데이터 분석·운영 체계 강화",
-          "desc": "그는 덕DB의 개발 배경과 AI 에이전트 시대에 따른 데이터 분석 기술의 변화 방향을 소개했다. 덕DB 개발진은 AI 에이전트의 데이터 처리 특성에 맞춰 출력 형식을 변경하고 토큰 사용량을 줄이는 기능도 도입했다....",
-          "src": "ZDNet코리아",
-          "date": "12/02",
-          "url": "https://n.news.naver.com/mnews/article/092/0002447773?sid=105",
-          "img": "https://image.zdnet.co.kr/2026/12/02/4be3178588218d542a5430383ae12b14.jpg"
+          "title": "기술창업 혁신 이끈 기보, 대통령 표창 넘어 AI 성장 생태계 확장",
+          "desc": "기보는 AI 기반 기업지원 서비스 도입과 전문기관 협력을 통해 기술금융을 넘어 미래 혁신기업의 성장... K-BIGx는 기존 신용·재무정보에 기술정보를 결합한 서비스로, AI를 활용해 기업 보유 특허를 분석하고 △경쟁기업...",
+          "src": "인더스트리뉴스",
+          "date": "12/03",
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90692",
+          "img": "https://cdn.industrynews.co.kr/news/photo/202612/90692_112764_1940.jpg"
         },
         {
-          "title": "\"더 이상 인간 심판 없는 게 꿈이다\" 세계 체조계 지각변동 예고! 이르면...",
-          "desc": "국제체조연맹(FIG)이 인공지능(AI)을 활용한 판정 시스템 도입에 속도를 내고 있다. 궁극적으로 인간 심판을... 그러나 미국 대표팀 코치가 차일스가 구사한 점프 기술 가운데 하나에 난도 점수가 온전히 반영되지 않은...",
-          "src": "spotvnews",
-          "date": "12/02",
-          "url": "https://m.sports.naver.com/general/article/477/0000641851",
-          "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1022949_2049059_5004.jpg"
+          "title": "중기부 내년 예산 18.3조원…‘K자형 양극화’ 해소에 방점",
+          "desc": "위해 기술보증기금 출연 예산을 올해 600억원에서 내년 2500억원으로 확대한다. 정부안보다 2000억원... 주조·용접 등 위험·유해 공정에 피지컬 AI 도입을 지원하고 로봇과 장비, AI 모델을 공장 단위로 통합하는 사업도...",
+          "src": "헤럴드경제",
+          "date": "12/03",
+          "url": "https://n.news.naver.com/mnews/article/016/0002731800?sid=101",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/03/rcv.YNA.20261202.PYH2026120215290001300_P1.jpg"
         },
         {
-          "title": "한국지능정보사회진흥원(NIA), 'AI 시대에 꼭 알아야 할 핵심용어 2026' ...",
-          "desc": "사례, 도입 시 점검해야 할 사항까지 폭넓게 담아내어 보고서 작성이나 사업 기획 등 실제 업무에 곧바로 활용할 수 있도록 구성한 것이 특징이다. 용어집은 크게 두 개의 장으로 나뉘어 2026년 기술·제도·산업...",
-          "src": "cstimes",
-          "date": "12/02",
-          "url": "https://www.cstimes.com/news/articleView.html?idxno=730221",
-          "img": "https://www.cstimes.com/news/photo/202612/730221_652017_1229.jpg"
+          "title": "“AI의 진짜 가치, 인력 감축보다 새로운 일 창출”",
+          "desc": "● AI 효과 가른 ‘일의 흐름 재구성’ 카펠리 교수는 기업들이 AI 도입에 따른 비용 절감 효과를... 광학문자인식(OCR) 기술과 무료 AI, 고성능 AI 모델을 단계적으로 활용하면서 업무 처리량이 3배 늘었지만 인력은 20...",
+          "src": "동아일보",
+          "date": "12/03",
+          "url": "https://n.news.naver.com/mnews/article/020/0003767027?sid=101",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135132492.4.jpg"
         },
         {
-          "title": "[AWS 리인벤트 2026] 中 3D 프린터 기업 크리얼리티, AI 에이전트로 연구...",
-          "desc": "에이전트코어'를 활용해 시스템 개발 기간을 몇 주에서 며칠로 줄였으며 코드 결함도 30% 줄였다고... AI 기술 덕분에 개발 효율을 3배로 높이고 회사 전반의 AI 도입을 앞당겼으며 'AI와 생태계' 중심의 사업 모델로...",
-          "src": "econovill",
-          "date": "12/02",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=759150",
-          "img": "https://cdn.econovill.com/news/thumbnail/202612/759150_737627_1632_v150.jpg"
+          "title": "설비 고장엔 AI 비서, 화재엔 1초 경보… 경남 공장의 실험",
+          "desc": "● AI 도입 검토에서 공정 적용으로… 기술 확산이 관건 실증 참여 기업들의 AI 활용 수준도 높아졌다. 중소벤처기업진흥공단의 자가 진단에서 진양에너지유틸리티, 대영산전, 사이언스는 사업 전 1단계 ‘탐색’에서...",
+          "src": "동아일보",
+          "date": "12/03",
+          "url": "https://n.news.naver.com/mnews/article/020/0003767034?sid=101",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135131699.3.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, 동남아 결제망 확대…상업용 세탁설비 시장도 공략",
-      "url": "https://sateconomy.co.kr/news/view/1065541495573491",
-      "img": "http://sateconomy.co.kr/news/data/20261202/p1065541495573491_257_thum.png"
+      "title": "엔비디아 베라 루빈 '폭풍 출하'…한국산 HBM4도 '불티'",
+      "url": "https://n.news.naver.com/mnews/article/031/0001080663?sid=105",
+      "img": "https://image.inews24.com/v1/896524d6e973b7.jpg"
     },
     {
-      "title": "두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁",
-      "url": "https://n.news.naver.com/mnews/article/008/0005449270?sid=101",
-      "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120119561134645_1.jpg"
+      "title": "삼성·LG, 내년 ‘휴머노이드 진검승부’",
+      "url": "https://n.news.naver.com/mnews/article/032/0003486627?sid=105",
+      "img": "https://img.khan.co.kr/news/2026/12/02/l_2026120301000117700008201.jpg"
     },
     {
-      "title": "두 발로 선 LG ‘클로이드’…CES서 삼성과 휴머노이드 맞대결(종합)",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418401?sid=101",
-      "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26120101643.jpg"
+      "title": "삼성전자 휴머노이드에 '2개의 심장'…쉴새없이 일한다",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66253",
+      "img": "https://cdn.thelec.kr/news/photo/202612/66253_52182_5049.png"
     },
     {
-      "title": "LG전자, CES 2027서 이족보행 휴머노이드 공개",
-      "url": "http://www.seouleconews.com/news/articleView.html?idxno=95365",
-      "img": "http://www.seouleconews.com/news/thumbnail/202612/95365_102979_329_v150.jpg"
+      "title": "삼성전자서비스 \"서비스 경쟁력 우리가 최고\"",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=157991",
+      "img": "https://cdn.techm.kr/news/thumbnail/202612/157991_227028_2922_v150.jpg"
     },
     {
-      "title": "현대차·기아 11월 글로벌 판매 엇갈린 성적표",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085020",
-      "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3085020_127641_333_v150.jpg"
+      "title": "[빈 수레 전기차 지원책] 소비자·부품사 혜택 '찔끔'…中 6년 전 상용화...",
+      "url": "https://www.ajunews.com/view/20261202155943808",
+      "img": "https://image.ajunews.com/content/image/2026/12/02/20261202161928520949.jpg"
     },
     {
-      "title": "급발진 사고 '피해자 입증책임 완화' 입법 진전, 현대차·기아 등 자동차...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453373",
-      "img": "https://www.businesspost.co.kr/news/photo/202612/20261201142418_220389.png"
+      "title": "현대차, 12월 국산차 브랜드평판 1위 수성…KGM 홀로 지수 상승",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=142383",
+      "img": "https://cdn.popcornnews.net/news/thumbnail/202612/142383_169399_5113_v150.jpg"
     }
   ]
 };
