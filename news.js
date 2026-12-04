@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.04 (금) 18:43",
+  "updatedAt": "2026.12.05 (토) 04:08",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,12 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[Insights] 반도체 초호황을 넘어…한국 경제, 산업 다변화에 미래를 건...",
-          "desc": "삼성전자는 반도체 제조 역량과 소비자 가전, 로봇 기술을 결합할 수 있다. LG전자는 가전제품과 모터, 지능형 홈 시스템 분야에서 풍부한 기술력을 갖추고 있다. 현대자동차그룹은 자동차 제조 경험과...",
-          "src": "businesskorea",
+          "title": "베트남은 한국이 될 수 있을까 : ‘한국+싱가포르’ 국가를 만드려는 사...",
+          "desc": "삼성전자는 베트남에서 스마트폰과 TV·생활가전을 주력으로 생산한다. 삼성전자 전체 스마트폰 생산량 중 50% 정도를 베트남에서 생산하고 있다. 엄청난 생산량이다. 현재는 반도체 후공정(패키징·테스트) 공장도 추가로...",
+          "src": "ddanzi",
+          "date": "12/05",
+          "url": "http://www.ddanzi.com/901057299",
+          "img": ""
+        },
+        {
+          "title": "“세탁망 하나인데 왜 흔들릴까”…플렉스워시 탈수 진동 원인",
+          "desc": "삼성전자서비스의 ‘플렉스워시, 상부 세탁기에 세탁망 사용이 가능한가요?’ 안내는 세탁망 사용은 가능하지만 단독 세탁은 피하고 다른 세탁물과 함께 세탁하도록 권한다. 세탁망 하나에 담긴 빨래만 돌리면 세탁조...",
+          "src": "vegannews",
           "date": "12/04",
-          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282983",
-          "img": "https://www.businesskorea.co.kr/news/thumbnail/202612/282983_291013_309_v150.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=416372",
+          "img": "https://www.vegannews.co.kr/data/photos/20261249/art_17963909763237.jpg"
         },
         {
           "title": "KB금융, 2026년 ‘KB스타터스’ 11개사 수시선발...11월 '스타트업' 관심...",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "12/04",
           "url": "https://n.news.naver.com/mnews/article/030/0003493440?sid=105",
           "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.9509f205456b47e6b5d6acb9cd4b9392_P1.jpg"
-        },
-        {
-          "title": "김장김치와 물김치, 김치냉장고 온도를 달리하는 이유",
-          "desc": "다만 김치냉장고마다 모드 이름과 온도가 다를 수 있다. 삼성전자서비스가 제시한 스탠드형 표준 모델 예시에서는 일반 김치의 강냉·표준·약냉이 각각 영하 1.8도, 영하 1.3도, 영하 0.8도다. 저염 김치 모드의 해당 설정은...",
-          "src": "vegannews",
-          "date": "12/04",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=416232",
-          "img": "https://www.vegannews.co.kr/data/photos/20261249/art_17963676406724.jpg"
         }
       ]
     },
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "반도체 '소부장' 노동자들의 그늘…넷 중 한 명은 \"거의 매일\" 초과근무...",
+          "desc": "반도체 산업이 삼성전자와 SK하이닉스 같은 칩 제조사를 정점으로 수직적 공급망이 짜여 있어, 이들의... 하늘색(협력사·장비업체), 파란색(사내하청)으로 소속 업체와 고용 형태에 따라 다르다는 점을 지적했다. 팹을...",
+          "src": "pressian",
+          "date": "12/04",
+          "url": "https://n.news.naver.com/mnews/article/002/0002469063?sid=102",
+          "img": ""
+        },
+        {
           "title": "[화성 골드러시] ⑤ 화성에 세워질 제국이 지구의 산업 지도를 다시 그...",
           "desc": "우주 데이터센터에 들어갈 HBM은 SK하이닉스와 삼성전자가 세계 시장의 83%를 차지한다. 배터리 3사, 원전... 기술을 넘긴 계열사와 협력사가 보상받고, 엔지니어와 데이터가 회사 사이를 오가야 한다. 넷째로 생태계의...",
           "src": "동아일보",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/04",
           "url": "https://n.news.naver.com/mnews/article/011/0004689381?sid=101",
           "img": ""
-        },
-        {
-          "title": "젠슨 황 청문회 여진…백악관·의회 충돌에 엔비디아 신용등급·회계 리...",
-          "desc": "핵심 부품인 고대역폭메모리(HBM) 및 첨단 패키징 기판의 생산·배분 일정에 단기 변동성을 유발할 수... 확대되면서 삼성전자와 SK하이닉스 등 국내 메모리·파운드리 협력사들 역시 한층 까다로워진 공급망...",
-          "src": "디지털데일리",
-          "date": "12/04",
-          "url": "https://n.news.naver.com/mnews/article/138/0002250944?sid=105",
-          "img": "https://www.ddaily.co.kr/photos/2026/12/02/2026120207114173522_l.jpg"
         }
       ]
     },
@@ -221,45 +221,45 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "에버블랙, CES 2027서 촬영 데이터 정리·편집 준비 자동화 AI 솔루션 '인...",
-          "desc": "2025년 울산에서 설립된 에버블랙은 영화·드라마·광고 제작 현장 출신 전문가와 AI 기술 전문가가... 체험판 도입으로 이어갈 계획이다. 한편, 지난 21년간 CES 현장을 누벼온 글로벌 미디어 에이빙뉴스(AVING...",
-          "src": "kr",
-          "date": "12/04",
-          "url": "https://kr.aving.net/news/articleView.html?idxno=1817658",
-          "img": "https://cdn.kr.aving.net/news/photo/202612/1817658_788776_5933.jpg"
+          "title": "방한객 2000만 명 시대 열린 K-관광, 양적 성장 넘어 가치 대전환으로 가...",
+          "desc": "초개인화 여행 설계 부문에서는 AI 이용자의 45.4%가 추천 장소를 실제 방문했고 32.8%가 추천 동선을 그대로 따랐다. 결제 장벽 완화 측면에서는 지난 3월 도입된 서울 지하철 해외 카드 결제가 9월 한 달에만 18만 건에...",
+          "src": "gukjenews",
+          "date": "12/05",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773007",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3773007_3958825_5524.jpg"
         },
         {
-          "title": "지오로봇, CES 2027서 결합·분리형 모듈형 자율이동로봇 '모바일 워커'...",
-          "desc": "운반에 활용하는 방안을 제시하고, 현장별 실증과 도입 방안을 논의할 계획이다. 한편, 지난 21년간 CES 현장을 누벼온 글로벌 미디어 에이빙뉴스(AVING NEWS)는 AI 시대 혁신 뉴스의 효과적인 확산을 위해...",
-          "src": "kr",
-          "date": "12/04",
-          "url": "https://kr.aving.net/news/articleView.html?idxno=1817657",
-          "img": "https://cdn.kr.aving.net/news/photo/202612/1817657_788775_590.jpg"
+          "title": "[제조 혁신] 현장의 관행을 데이터로 깨우다…'제조 AI'로 뛴 (주)시즐 ...",
+          "desc": "변경이나 기술 도입을 제안할 때 현장의 의견을 듣고, 데이터 분석과 시뮬레이션을 바탕으로 설득해왔다. 시즐은 소프트웨어를 공급하는 데 그치지 않고 설비·데이터를 활용해 생산성과 품질을 높이는 데 초점을 두고...",
+          "src": "gukjenews",
+          "date": "12/05",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773006",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3773006_3958824_4718.jpg"
         },
         {
-          "title": "이디엠가젯, CES 2027서 AI 데이터센터 에너지 최적화 플랫폼 'Zephyr' 선보...",
-          "desc": "이디엠가젯은 AI 기반 에너지 최적화 전문 기후테크 스타트업으로, 생성형 AI 확산과 고성능 GPU 도입으... S Lee → CES2027 뉴스 특별 페이지 바로 가기 *AVING News는 편집 시 AI도구를 활용하고 있습니다.",
-          "src": "kr",
-          "date": "12/04",
-          "url": "https://kr.aving.net/news/articleView.html?idxno=1817647",
-          "img": "https://cdn.kr.aving.net/news/photo/202612/1817647_788765_5236.jpg"
+          "title": "‘디지털 금’이 녹는다… AI發 암호해독 공포",
+          "desc": "비트코인은 암호화 기술과 결합한 블록체인 구조를 통해 거래 안정성과 편의성을 높였다. 비트코인은... 새로 도입할 PQC 역시 AI의 공략에서 자유롭지 않다는 점도 문제다. 미국이 2024년 처음 확정한 PQC 표준 3종 중...",
+          "src": "동아일보",
+          "date": "12/05",
+          "url": "https://n.news.naver.com/mnews/article/020/0003767604?sid=101",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135145150.6.jpg"
         },
         {
-          "title": "ETRI, 산업현장 난제 해결할 유망기술 38개 공개",
-          "desc": "에너지·제조산업의 지능화를 지원하는 AI·사물인터넷(IoT) 플랫폼과 데이터 활용 과정에서 보안 및 신뢰성을 확보할 수 있는 디지털 민감데이터 보호 기술도 담겼다. 이번 발간은 연구개발 단계부터 사업화를 함께...",
-          "src": "chungnamilbo",
-          "date": "12/04",
-          "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925005",
-          "img": "https://cdn.chungnamilbo.co.kr/news/thumbnail/202612/925005_502978_306_v150.jpg"
+          "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
+          "desc": "관련 기술을 도입했습니다. 두 번째는 암호화 기술 자체를 수익화하기 어렵다는 점입니다.... 과거에는 대형 기술기업들이 막대한 현금흐름을 활용해 자사주를 매입했지만 최근에는 AI 데이터센터와 컴퓨팅 인프라...",
+          "src": "한국경제",
+          "date": "12/05",
+          "url": "https://n.news.naver.com/mnews/article/015/0005362251?sid=104",
+          "img": "https://img.hankyung.com/photo/202612/01.46643280.1.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[Insights] 반도체 초호황을 넘어…한국 경제, 산업 다변화에 미래를 건...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282983",
-      "img": "https://www.businesskorea.co.kr/news/thumbnail/202612/282983_291013_309_v150.jpg"
+      "title": "“세탁망 하나인데 왜 흔들릴까”…플렉스워시 탈수 진동 원인",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=416372",
+      "img": "https://www.vegannews.co.kr/data/photos/20261249/art_17963909763237.jpg"
     },
     {
       "title": "KB금융, 2026년 ‘KB스타터스’ 11개사 수시선발...11월 '스타트업' 관심...",
@@ -272,11 +272,6 @@ window.NEWS_DATA = {
       "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.9509f205456b47e6b5d6acb9cd4b9392_P1.jpg"
     },
     {
-      "title": "김장김치와 물김치, 김치냉장고 온도를 달리하는 이유",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=416232",
-      "img": "https://www.vegannews.co.kr/data/photos/20261249/art_17963676406724.jpg"
-    },
-    {
       "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
       "url": "https://n.news.naver.com/mnews/article/001/0016480222?sid=101",
       "img": "https://img4.yna.co.kr/photo/cms/2024/02/02/21/PCM20240202000221008_P4.jpg"
@@ -285,6 +280,11 @@ window.NEWS_DATA = {
       "title": "'삼성후자'라 놀림받던 삼성전기의 괄목상대…장덕현 대표 취임 후 삼성...",
       "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769679",
       "img": "http://www.consumernews.co.kr/news/thumbnail/202612/769679_322133_345_v150.jpg"
+    },
+    {
+      "title": "[KG모빌리티 인사추적] 독립이사 이순남 부회장 발탁… 송기석 2년 연속...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085337",
+      "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3085337_128054_2652_v150.jpg"
     }
   ]
 };
