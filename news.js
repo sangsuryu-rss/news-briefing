@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.05 (토) 04:08",
+  "updatedAt": "2026.12.05 (토) 11:27",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "베트남은 한국이 될 수 있을까 : ‘한국+싱가포르’ 국가를 만드려는 사...",
-          "desc": "삼성전자는 베트남에서 스마트폰과 TV·생활가전을 주력으로 생산한다. 삼성전자 전체 스마트폰 생산량 중 50% 정도를 베트남에서 생산하고 있다. 엄청난 생산량이다. 현재는 반도체 후공정(패키징·테스트) 공장도 추가로...",
-          "src": "ddanzi",
+          "title": "AI 서버 식혀라...한중 가전기업, 액체냉각 'CDU' 격돌[이슈속으로]",
+          "desc": "가전기업들은 기존 사업에서 축적한 열관리 기술을 앞세워 시장 공략에 나섰다. 특히 AI 서버가 고성능화하면서 고용량 CDU 시장을 선점하기 위한 각축전도 한층 치열해질 전망이다. 5일 업계에 따르면 삼성전자의...",
+          "src": "머니투데이",
           "date": "12/05",
-          "url": "http://www.ddanzi.com/901057299",
-          "img": ""
+          "url": "https://n.news.naver.com/mnews/article/008/0005451119?sid=101",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120414244111727_1.jpg"
         },
         {
-          "title": "“세탁망 하나인데 왜 흔들릴까”…플렉스워시 탈수 진동 원인",
-          "desc": "삼성전자서비스의 ‘플렉스워시, 상부 세탁기에 세탁망 사용이 가능한가요?’ 안내는 세탁망 사용은 가능하지만 단독 세탁은 피하고 다른 세탁물과 함께 세탁하도록 권한다. 세탁망 하나에 담긴 빨래만 돌리면 세탁조...",
-          "src": "vegannews",
-          "date": "12/04",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=416372",
-          "img": "https://www.vegannews.co.kr/data/photos/20261249/art_17963909763237.jpg"
+          "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
+          "desc": "의류관리기부터 일체형 세탁건조기까지 글로벌 세탁 가전의 새로운 표준을 세우며 이 같은 ‘가사 해방’의 단계를 현실로 만든 주역은 단연 삼성전자와 LG전자다. LG전자가 지난 1월 6일(현지시간) 라스베이거스에서...",
+          "src": "mediapen",
+          "date": "12/05",
+          "url": "https://www.mediapen.com/news/view/1142598",
+          "img": "https://image.mediapen.com/news/202612/news_1142598_1796385200_m.jpg"
         },
         {
           "title": "KB금융, 2026년 ‘KB스타터스’ 11개사 수시선발...11월 '스타트업' 관심...",
@@ -45,12 +45,12 @@ window.NEWS_DATA = {
           "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261204175356062140d0a8833aad1230188205.jpg&nmt=23"
         },
         {
-          "title": "엔씨디지텍, 삼성 AI 구독 온라인 운영...12월 신규 고객 상품권 행사",
-          "desc": "삼성전자 공식 구독 인증점 엔씨디지텍이 노트북 중심의 온라인 유통에서 생활가전과 IT 기기 구독으로 사업을 넓혔다. 소비자는 엔씨디지텍 구독 홈페이지에서 갤럭시북, 갤럭시탭과 세탁건조기, 의류관리기 등 삼성...",
-          "src": "전자신문",
+          "title": "중국 TCL·하이센스, 출하량 이어 에너지 효율까지 위협…TV 시장 지각변...",
+          "desc": "TCL은 올해 슈퍼 퀀텀닷(SQD)-미니 LED 기술을 적용한 프리미엄 신제품 ‘C7L’과 ‘C8L’을 국내에 선보이며 고화질 대형 TV 시장에서 삼성전자·LG전자에 정면 도전장을 내밀었다. 이 밖에도 무선이어폰, 로봇청소기 등...",
+          "src": "sportsseoul",
           "date": "12/04",
-          "url": "https://n.news.naver.com/mnews/article/030/0003493440?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.9509f205456b47e6b5d6acb9cd4b9392_P1.jpg"
+          "url": "https://n.news.naver.com/mnews/article/468/0001285423?sid=105",
+          "img": "https://file.sportsseoul.com/news/cms/2026/11/29/news-p.v1.20261122.b5ac54ce894d4735813a9b2705b4372b_T1.png"
         }
       ]
     },
@@ -60,6 +60,14 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
+          "desc": "KCC글라스가 지난 2020년 흡수합병한 코리아오토글라스는 2001년 11월부터 현대차·기아 등에 자동차용 안전유리를 공급해 왔다. 2021년에는 현대차의 첫 전용 전기차인 아이오닉5에 자동차용 안전유리 전량을 공급했다....",
+          "src": "ebn",
+          "date": "12/05",
+          "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733770",
+          "img": "https://cdn.ebn.co.kr/news/thumbnail/202612/1733770_770491_2358_v150.jpg"
+        },
         {
           "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
           "desc": "하나증권은 정부가 최근 발표한 전기차 산업 경쟁력 강화 방안이 현대차와 기아 등 자동차 관련 업체의 내년도 주가에 긍정적 영향을 미칠 것으로 평가했다. 송선재 연구원은 4일 발간한 보고서에서 \"투자자 관점에서 국내...",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "12/03",
           "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085337",
           "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3085337_128054_2652_v150.jpg"
-        },
-        {
-          "title": "[Who Is ?] 최준영 현대자동차그룹 정책개발담당 사장",
-          "desc": "정책개발담당은 현대차그룹에서 노무 전반을 총괄하는 직책이다. 기존에는 부사장이 정책개발실장을... 전국금속노조 기아자동차지부 지부장과 악수를 나누고 있다. <기아> 최준영은 현대자동차그룹 계열사 전반의...",
-          "src": "비즈니스포스트",
-          "date": "12/03",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452956",
-          "img": ""
         }
       ]
     },
@@ -146,7 +146,7 @@ window.NEWS_DATA = {
           "src": "pressian",
           "date": "12/04",
           "url": "https://n.news.naver.com/mnews/article/002/0002469063?sid=102",
-          "img": ""
+          "img": "https://cdn.pressian.com/_resources/10/2026/12/04/2026102210051828950_x.jpg"
         },
         {
           "title": "[화성 골드러시] ⑤ 화성에 세워질 제국이 지구의 산업 지도를 다시 그...",
@@ -170,7 +170,7 @@ window.NEWS_DATA = {
           "src": "서울경제",
           "date": "12/04",
           "url": "https://n.news.naver.com/mnews/article/011/0004689381?sid=101",
-          "img": ""
+          "img": "https://wimg.sedaily.com/news/cms/2026/12/04/news-p.v1.20260805.900fd9d01b9e4e3c8a388e8b63839ce0_Z1.jpg"
         }
       ]
     },
@@ -221,45 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "방한객 2000만 명 시대 열린 K-관광, 양적 성장 넘어 가치 대전환으로 가...",
-          "desc": "초개인화 여행 설계 부문에서는 AI 이용자의 45.4%가 추천 장소를 실제 방문했고 32.8%가 추천 동선을 그대로 따랐다. 결제 장벽 완화 측면에서는 지난 3월 도입된 서울 지하철 해외 카드 결제가 9월 한 달에만 18만 건에...",
+          "title": "인천교통공사, 전동차 기술개발 경진대회",
+          "desc": "이번 행사는 전동차 정비 현장에서 얻은 다양한 기술과 노하우를 서로 나누고, 창의적인 신기술 도입을 통해... 공사는 두 차량사업소에서 접수된 장애 예방 기술개발과 AI 활용 사례 중 6건을 선정해 발표와 평가를...",
           "src": "gukjenews",
           "date": "12/05",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773007",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3773007_3958825_5524.jpg"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773143",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3773143_3958993_131.png"
         },
         {
-          "title": "[제조 혁신] 현장의 관행을 데이터로 깨우다…'제조 AI'로 뛴 (주)시즐 ...",
-          "desc": "변경이나 기술 도입을 제안할 때 현장의 의견을 듣고, 데이터 분석과 시뮬레이션을 바탕으로 설득해왔다. 시즐은 소프트웨어를 공급하는 데 그치지 않고 설비·데이터를 활용해 생산성과 품질을 높이는 데 초점을 두고...",
-          "src": "gukjenews",
+          "title": "[보안 칼럼] AI시대, 다시 화두가 돼야 할 보안산업 성장",
+          "desc": "최근 침해사고 확산과 AI 활용 공격 잘 알려지지 않았던 서비스에 알려진 취약점이 있는지 AI를 활용하여... AI를 이용해 자동으로 패치 개발을 하는 연구도 활발하다. 사실 우리나라는 국가적 차원에서 정보통신기술의...",
+          "src": "ZDNet코리아",
           "date": "12/05",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773006",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3773006_3958824_4718.jpg"
+          "url": "https://n.news.naver.com/mnews/article/092/0002448402?sid=110",
+          "img": "https://image.zdnet.co.kr/2025/11/30/63e30aa826f06530cb27e740bfcd8b30.jpg"
         },
         {
-          "title": "‘디지털 금’이 녹는다… AI發 암호해독 공포",
-          "desc": "비트코인은 암호화 기술과 결합한 블록체인 구조를 통해 거래 안정성과 편의성을 높였다. 비트코인은... 새로 도입할 PQC 역시 AI의 공략에서 자유롭지 않다는 점도 문제다. 미국이 2024년 처음 확정한 PQC 표준 3종 중...",
-          "src": "동아일보",
+          "title": "[청년발언대] 스마트폰은 쥐었지만 AI는 멀다…디지털 격차, 중장년으로...",
+          "desc": "◆ 기기는 손에 쥐었지만, '활용'은 멀다 과학기술정보통신부의 '2025 인터넷이용실태조사'(2026년 3월 발표)... 동시에, 기술 역시 다양한 이용자의 특성을 고려해 설계해야 한다. 키오스크와 앱을 도입하더라도 대면...",
+          "src": "유스경제",
           "date": "12/05",
-          "url": "https://n.news.naver.com/mnews/article/020/0003767604?sid=101",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135145150.6.jpg"
+          "url": "https://www.youthdaily.co.kr/news/article.html?no=230749",
+          "img": "https://www.youthdaily.co.kr/data/photos/20261249/art_17962908004055_7810fd.jpg"
         },
         {
-          "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
-          "desc": "관련 기술을 도입했습니다. 두 번째는 암호화 기술 자체를 수익화하기 어렵다는 점입니다.... 과거에는 대형 기술기업들이 막대한 현금흐름을 활용해 자사주를 매입했지만 최근에는 AI 데이터센터와 컴퓨팅 인프라...",
-          "src": "한국경제",
+          "title": "[K-게임, 반도체 잇는 ‘수출 엔진’ ④] 4분기 반격, 2027년 승부…K게...",
+          "desc": "위해 AI(인공지능)를 활용해 제작했습니다. [사진=ChatGPT] [뉴스투데이=류준형 기자] 3분기가 K게임의... 반도체가 국가전략기술로 지원받듯 게임도 전략산업으로 키울 때, K게임은 다음 10년의 수출 엔진이 될 수 있다....",
+          "src": "news2day",
           "date": "12/05",
-          "url": "https://n.news.naver.com/mnews/article/015/0005362251?sid=104",
-          "img": "https://img.hankyung.com/photo/202612/01.46643280.1.jpg"
+          "url": "https://www.news2day.co.kr/article/20261112500438",
+          "img": "https://cdn.news2day.co.kr/data2/content/image/2026/12/03/.cache/512/20261203500390.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "“세탁망 하나인데 왜 흔들릴까”…플렉스워시 탈수 진동 원인",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=416372",
-      "img": "https://www.vegannews.co.kr/data/photos/20261249/art_17963909763237.jpg"
+      "title": "AI 서버 식혀라...한중 가전기업, 액체냉각 'CDU' 격돌[이슈속으로]",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451119?sid=101",
+      "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120414244111727_1.jpg"
+    },
+    {
+      "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
+      "url": "https://www.mediapen.com/news/view/1142598",
+      "img": "https://image.mediapen.com/news/202612/news_1142598_1796385200_m.jpg"
     },
     {
       "title": "KB금융, 2026년 ‘KB스타터스’ 11개사 수시선발...11월 '스타트업' 관심...",
@@ -267,24 +272,19 @@ window.NEWS_DATA = {
       "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261204175356062140d0a8833aad1230188205.jpg&nmt=23"
     },
     {
-      "title": "엔씨디지텍, 삼성 AI 구독 온라인 운영...12월 신규 고객 상품권 행사",
-      "url": "https://n.news.naver.com/mnews/article/030/0003493440?sid=105",
-      "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.9509f205456b47e6b5d6acb9cd4b9392_P1.jpg"
+      "title": "중국 TCL·하이센스, 출하량 이어 에너지 효율까지 위협…TV 시장 지각변...",
+      "url": "https://n.news.naver.com/mnews/article/468/0001285423?sid=105",
+      "img": "https://file.sportsseoul.com/news/cms/2026/11/29/news-p.v1.20261122.b5ac54ce894d4735813a9b2705b4372b_T1.png"
+    },
+    {
+      "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733770",
+      "img": "https://cdn.ebn.co.kr/news/thumbnail/202612/1733770_770491_2358_v150.jpg"
     },
     {
       "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
       "url": "https://n.news.naver.com/mnews/article/001/0016480222?sid=101",
       "img": "https://img4.yna.co.kr/photo/cms/2024/02/02/21/PCM20240202000221008_P4.jpg"
-    },
-    {
-      "title": "'삼성후자'라 놀림받던 삼성전기의 괄목상대…장덕현 대표 취임 후 삼성...",
-      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769679",
-      "img": "http://www.consumernews.co.kr/news/thumbnail/202612/769679_322133_345_v150.jpg"
-    },
-    {
-      "title": "[KG모빌리티 인사추적] 독립이사 이순남 부회장 발탁… 송기석 2년 연속...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085337",
-      "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3085337_128054_2652_v150.jpg"
     }
   ]
 };
