@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.05 (토) 22:24",
+  "updatedAt": "2026.12.06 (일) 06:55",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,12 +21,12 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "무려 30조 투입...GS의 'AI 승부수'",
-          "desc": "삼성전자, 내년 CES서 첫 휴머노이드 공개 삼성전자가 오는 2027년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드 로봇을 처음 공개할 것으로...",
-          "src": "한국경제",
-          "date": "12/05",
-          "url": "https://n.news.naver.com/mnews/article/050/0000114189?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/AD.46626141.1.jpg"
+          "title": "삼성·LG, 중국 로봇 통제에 기술 자립 잰걸음",
+          "desc": "중국이 로봇 핵심 부품·기술에 대한 수출통제에 나서면서 삼성전자와 LG전자의 기술 자립 속도가 한층... 내년 1월 'CES 2027'에서 휴머노이드 로봇을 공개하고 하반기부터 가전·스마트폰 생산현장에 시범 투입할...",
+          "src": "sidae",
+          "date": "12/06",
+          "url": "https://n.news.naver.com/mnews/article/417/0001166855?sid=101",
+          "img": "https://menu.sidae.com/moneyweek/thumb/2026/12/03/00/2026120311520962339_1.jpg"
         },
         {
           "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속...",
@@ -194,7 +194,7 @@ window.NEWS_DATA = {
           "src": "financialpost",
           "date": "11/11",
           "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=286072",
-          "img": "https://cdn.financialpost.co.kr/news/photo/202611/286072_380126_1847.jpg"
+          "img": ""
         },
         {
           "title": "두산, 유럽서 AI·전장 소재 총력전…글로벌 하이엔드 시장 영토 넓힌다",
@@ -221,45 +221,45 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "비트코인 무너뜨린 'P=BQP'의 정체는…양자컴퓨터 없이 암호 해독 가능...",
-          "desc": "오픈AI(OpenAI)가 양자컴퓨터 없이도 기존 암호화 기술을 무력화할 수 있는 수학적 난제를 해결했다는... 이에 따라 쇼어 알고리즘(Shor's Algorithm)을 활용한 RSA 및 타원곡선 암호화(ECC) 해독 가능성이 제기될 수...",
-          "src": "coinreaders",
-          "date": "12/05",
-          "url": "http://coinreaders.com/276285",
-          "img": "https://www.coinreaders.com/data/coinreaders_com/mainimages/202612/700_394_1200_675_2026120514152400.png"
+          "title": "한달에 300개꼴 생겨나는 불법사이트…도메인 바꾸며 생명 연장",
+          "desc": "탐지·분석 기술을 도입해 감시와 규제 효율을 높이고, 배너 광고를 막아 돈줄을 죄어야 한다고 보고 있다. 이를 위해 지난달부터 '범부처 활용을 위한 AI 기반 불법사이트 대응 기술개발'에 본격적으로 착수했으며...",
+          "src": "연합뉴스",
+          "date": "12/06",
+          "url": "https://n.news.naver.com/mnews/article/001/0016482319?sid=100",
+          "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205027800530_01_i_P4.jpg"
         },
         {
-          "title": "산림청·소방청 예산, 무인 산불진화에 방점… 진화소요시간 더욱 줄여...",
-          "desc": "이 중 산불진화헬기 2대 신규 도입과 헬기 중요 예비부품 2종 사전 확보 항목이 함께 묶여 119억 원이... 소방청은 '미래 재난대응에 준비된 역량'이라는 표어 아래 AI와 첨단기술로 재난 판단·지휘를 더 빠르게 한다는...",
-          "src": "youngnong",
-          "date": "12/05",
-          "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72512",
-          "img": "https://cdn.youngnong.co.kr/news/photo/202612/72512_62729_5438.png"
+          "title": "비트코인 덮친 암호기술 공포…두 달 앞둔 토큰증권 시장은 안전한가",
+          "desc": "앞서 앤트로픽은 자사의 AI 모델 ‘클로드’를 활용해 일부 양자내성암호 기술의 이론적 취약점을... 허가형 블록체인도 해킹 위험…제도 시행 두 달 앞으로 국내 토큰증권 시장에 도입하는 분산원장은 불특정 다수가...",
+          "src": "kukinews",
+          "date": "12/06",
+          "url": "https://www.kukinews.com/article/view/kuk202612040181",
+          "img": ""
         },
         {
-          "title": "한국장학재단, 감사 혁신 성과 인정받아 기관대상 수상",
-          "desc": "디지털·AI 기반 감사체계를 도입한 성과를 인정받은 결과다.특히 기존 사후 적발 중심의 감사에서 벗어나... 또 급변하는 감사환경에 대응하기 위해 'AI 기반 디지털 감사 프레임워크'를 개발하는 등 기술을 활용한 선제적...",
-          "src": "kbsm",
-          "date": "12/05",
-          "url": "https://www.kbsm.net/news/view.php?idx=544655",
-          "img": "https://www.kbsm.net/data/newsThumb/1796474884ADD_thumb780.png"
+          "title": "[K바이오 신약대전] 84% 통풍약 아성 흔든다…JW중외제약 '에파미뉴라드...",
+          "desc": "허가·기술이전 추진 2주 1회 비만약 '보팡글루타이드' 도입…후속 파이프라인 확대 \"간 때문이야\", \"드신... 후보물질을 발굴·검증하는 시간을 단축하겠다\"고 말했다. 그래픽=생성형 AI 활용 그래픽=생성형 AI 활용",
+          "src": "더구루",
+          "date": "12/06",
+          "url": "https://www.theguru.co.kr/news/article.html?no=110507",
+          "img": "https://www.theguru.co.kr/data/photos/20261249/art_17961887360497_6c6519.jpg"
         },
         {
-          "title": "인천시, 농가 생산성 15%↑·어촌휴양마을 3곳 수상…농어촌 성과 입증",
-          "desc": "신기술의 현장 확산 가능성을 점검했다. 현장 병해충 대응 역량을 높이기 위한 실무 교육도 병행됐다. 스마트농업 담당자는 농촌진흥청이 개발한 농업 인공지능(AI) 비서 '이삭이'를 활용해 작물 병해충 증상을 촬영...",
-          "src": "cstimes",
-          "date": "12/05",
-          "url": "https://www.cstimes.com/news/articleView.html?idxno=730810",
-          "img": "https://www.cstimes.com/news/photo/202612/730810_652684_2959.jpg"
+          "title": "[스타트UP] 뉴로클 “노코드 AI 비전검사로 제조 현장 혁신…40개국 시장...",
+          "desc": "비전검사 기술을 현장에 적용할 수 있도록 하는 것이 ‘뉴로클’의 목표입니다.” 이홍석 뉴로클 대표는 제조 현장의 AI 도입 장벽을 낮추는 데 주력하고 있다. 2019년 설립한 뉴로클은 코딩 없이 딥러닝 기반 비전검사...",
+          "src": "조선일보",
+          "date": "12/06",
+          "url": "https://n.news.naver.com/mnews/article/366/0001209638?sid=101",
+          "img": "https://biz.chosun.com/resizer/v2/EEPSZYYDQRDYXIZJGZENTEJ53I.png?auth=d62b14eb3a0dd89f5835e153cef719fef6b4cd0742300eb7e1c7d57b54fe6a73&width=768&height=403&smart=true"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "무려 30조 투입...GS의 'AI 승부수'",
-      "url": "https://n.news.naver.com/mnews/article/050/0000114189?sid=101",
-      "img": "https://img.hankyung.com/photo/202612/AD.46626141.1.jpg"
+      "title": "삼성·LG, 중국 로봇 통제에 기술 자립 잰걸음",
+      "url": "https://n.news.naver.com/mnews/article/417/0001166855?sid=101",
+      "img": "https://menu.sidae.com/moneyweek/thumb/2026/12/03/00/2026120311520962339_1.jpg"
     },
     {
       "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속...",
