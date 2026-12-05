@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.05 (토) 11:27",
+  "updatedAt": "2026.12.05 (토) 22:24",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,12 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "AI 서버 식혀라...한중 가전기업, 액체냉각 'CDU' 격돌[이슈속으로]",
-          "desc": "가전기업들은 기존 사업에서 축적한 열관리 기술을 앞세워 시장 공략에 나섰다. 특히 AI 서버가 고성능화하면서 고용량 CDU 시장을 선점하기 위한 각축전도 한층 치열해질 전망이다. 5일 업계에 따르면 삼성전자의...",
-          "src": "머니투데이",
+          "title": "무려 30조 투입...GS의 'AI 승부수'",
+          "desc": "삼성전자, 내년 CES서 첫 휴머노이드 공개 삼성전자가 오는 2027년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드 로봇을 처음 공개할 것으로...",
+          "src": "한국경제",
           "date": "12/05",
-          "url": "https://n.news.naver.com/mnews/article/008/0005451119?sid=101",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120414244111727_1.jpg"
+          "url": "https://n.news.naver.com/mnews/article/050/0000114189?sid=101",
+          "img": "https://img.hankyung.com/photo/202612/AD.46626141.1.jpg"
+        },
+        {
+          "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속...",
+          "desc": "노이다는 삼성전자 최대 스마트폰 공장 가운데 하나이고, 첸나이는 TV·냉장고·세탁기 등을 생산한다. 공급망 전반의 환경 리스크 관리가 기업 평가 잣대로 자리 잡는 상황에서 주력 생산거점 물 관리 역량을 국제...",
+          "src": "전자신문",
+          "date": "12/05",
+          "url": "https://n.news.naver.com/mnews/article/030/0003493584?sid=101",
+          "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.00917466ee9b4fd2a5641d644a4f4a42_P1.jpg"
         },
         {
           "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "12/04",
           "url": "https://www.thebigdata.co.kr/view.php?ud=202612041753496315d0a8833aad_23",
           "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261204175356062140d0a8833aad1230188205.jpg&nmt=23"
-        },
-        {
-          "title": "중국 TCL·하이센스, 출하량 이어 에너지 효율까지 위협…TV 시장 지각변...",
-          "desc": "TCL은 올해 슈퍼 퀀텀닷(SQD)-미니 LED 기술을 적용한 프리미엄 신제품 ‘C7L’과 ‘C8L’을 국내에 선보이며 고화질 대형 TV 시장에서 삼성전자·LG전자에 정면 도전장을 내밀었다. 이 밖에도 무선이어폰, 로봇청소기 등...",
-          "src": "sportsseoul",
-          "date": "12/04",
-          "url": "https://n.news.naver.com/mnews/article/468/0001285423?sid=105",
-          "img": "https://file.sportsseoul.com/news/cms/2026/11/29/news-p.v1.20261122.b5ac54ce894d4735813a9b2705b4372b_T1.png"
         }
       ]
     },
@@ -221,45 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "인천교통공사, 전동차 기술개발 경진대회",
-          "desc": "이번 행사는 전동차 정비 현장에서 얻은 다양한 기술과 노하우를 서로 나누고, 창의적인 신기술 도입을 통해... 공사는 두 차량사업소에서 접수된 장애 예방 기술개발과 AI 활용 사례 중 6건을 선정해 발표와 평가를...",
-          "src": "gukjenews",
+          "title": "비트코인 무너뜨린 'P=BQP'의 정체는…양자컴퓨터 없이 암호 해독 가능...",
+          "desc": "오픈AI(OpenAI)가 양자컴퓨터 없이도 기존 암호화 기술을 무력화할 수 있는 수학적 난제를 해결했다는... 이에 따라 쇼어 알고리즘(Shor's Algorithm)을 활용한 RSA 및 타원곡선 암호화(ECC) 해독 가능성이 제기될 수...",
+          "src": "coinreaders",
           "date": "12/05",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773143",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3773143_3958993_131.png"
+          "url": "http://coinreaders.com/276285",
+          "img": "https://www.coinreaders.com/data/coinreaders_com/mainimages/202612/700_394_1200_675_2026120514152400.png"
         },
         {
-          "title": "[보안 칼럼] AI시대, 다시 화두가 돼야 할 보안산업 성장",
-          "desc": "최근 침해사고 확산과 AI 활용 공격 잘 알려지지 않았던 서비스에 알려진 취약점이 있는지 AI를 활용하여... AI를 이용해 자동으로 패치 개발을 하는 연구도 활발하다. 사실 우리나라는 국가적 차원에서 정보통신기술의...",
-          "src": "ZDNet코리아",
+          "title": "산림청·소방청 예산, 무인 산불진화에 방점… 진화소요시간 더욱 줄여...",
+          "desc": "이 중 산불진화헬기 2대 신규 도입과 헬기 중요 예비부품 2종 사전 확보 항목이 함께 묶여 119억 원이... 소방청은 '미래 재난대응에 준비된 역량'이라는 표어 아래 AI와 첨단기술로 재난 판단·지휘를 더 빠르게 한다는...",
+          "src": "youngnong",
           "date": "12/05",
-          "url": "https://n.news.naver.com/mnews/article/092/0002448402?sid=110",
-          "img": "https://image.zdnet.co.kr/2025/11/30/63e30aa826f06530cb27e740bfcd8b30.jpg"
+          "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72512",
+          "img": "https://cdn.youngnong.co.kr/news/photo/202612/72512_62729_5438.png"
         },
         {
-          "title": "[청년발언대] 스마트폰은 쥐었지만 AI는 멀다…디지털 격차, 중장년으로...",
-          "desc": "◆ 기기는 손에 쥐었지만, '활용'은 멀다 과학기술정보통신부의 '2025 인터넷이용실태조사'(2026년 3월 발표)... 동시에, 기술 역시 다양한 이용자의 특성을 고려해 설계해야 한다. 키오스크와 앱을 도입하더라도 대면...",
-          "src": "유스경제",
+          "title": "한국장학재단, 감사 혁신 성과 인정받아 기관대상 수상",
+          "desc": "디지털·AI 기반 감사체계를 도입한 성과를 인정받은 결과다.특히 기존 사후 적발 중심의 감사에서 벗어나... 또 급변하는 감사환경에 대응하기 위해 'AI 기반 디지털 감사 프레임워크'를 개발하는 등 기술을 활용한 선제적...",
+          "src": "kbsm",
           "date": "12/05",
-          "url": "https://www.youthdaily.co.kr/news/article.html?no=230749",
-          "img": "https://www.youthdaily.co.kr/data/photos/20261249/art_17962908004055_7810fd.jpg"
+          "url": "https://www.kbsm.net/news/view.php?idx=544655",
+          "img": "https://www.kbsm.net/data/newsThumb/1796474884ADD_thumb780.png"
         },
         {
-          "title": "[K-게임, 반도체 잇는 ‘수출 엔진’ ④] 4분기 반격, 2027년 승부…K게...",
-          "desc": "위해 AI(인공지능)를 활용해 제작했습니다. [사진=ChatGPT] [뉴스투데이=류준형 기자] 3분기가 K게임의... 반도체가 국가전략기술로 지원받듯 게임도 전략산업으로 키울 때, K게임은 다음 10년의 수출 엔진이 될 수 있다....",
-          "src": "news2day",
+          "title": "인천시, 농가 생산성 15%↑·어촌휴양마을 3곳 수상…농어촌 성과 입증",
+          "desc": "신기술의 현장 확산 가능성을 점검했다. 현장 병해충 대응 역량을 높이기 위한 실무 교육도 병행됐다. 스마트농업 담당자는 농촌진흥청이 개발한 농업 인공지능(AI) 비서 '이삭이'를 활용해 작물 병해충 증상을 촬영...",
+          "src": "cstimes",
           "date": "12/05",
-          "url": "https://www.news2day.co.kr/article/20261112500438",
-          "img": "https://cdn.news2day.co.kr/data2/content/image/2026/12/03/.cache/512/20261203500390.png"
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=730810",
+          "img": "https://www.cstimes.com/news/photo/202612/730810_652684_2959.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "AI 서버 식혀라...한중 가전기업, 액체냉각 'CDU' 격돌[이슈속으로]",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451119?sid=101",
-      "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120414244111727_1.jpg"
+      "title": "무려 30조 투입...GS의 'AI 승부수'",
+      "url": "https://n.news.naver.com/mnews/article/050/0000114189?sid=101",
+      "img": "https://img.hankyung.com/photo/202612/AD.46626141.1.jpg"
+    },
+    {
+      "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003493584?sid=101",
+      "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.00917466ee9b4fd2a5641d644a4f4a42_P1.jpg"
     },
     {
       "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
@@ -270,11 +275,6 @@ window.NEWS_DATA = {
       "title": "KB금융, 2026년 ‘KB스타터스’ 11개사 수시선발...11월 '스타트업' 관심...",
       "url": "https://www.thebigdata.co.kr/view.php?ud=202612041753496315d0a8833aad_23",
       "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261204175356062140d0a8833aad1230188205.jpg&nmt=23"
-    },
-    {
-      "title": "중국 TCL·하이센스, 출하량 이어 에너지 효율까지 위협…TV 시장 지각변...",
-      "url": "https://n.news.naver.com/mnews/article/468/0001285423?sid=105",
-      "img": "https://file.sportsseoul.com/news/cms/2026/11/29/news-p.v1.20261122.b5ac54ce894d4735813a9b2705b4372b_T1.png"
     },
     {
       "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
