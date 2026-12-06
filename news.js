@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.06 (일) 06:55",
+  "updatedAt": "2026.12.06 (일) 12:16",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성·LG, 중국 로봇 통제에 기술 자립 잰걸음",
-          "desc": "중국이 로봇 핵심 부품·기술에 대한 수출통제에 나서면서 삼성전자와 LG전자의 기술 자립 속도가 한층... 내년 1월 'CES 2027'에서 휴머노이드 로봇을 공개하고 하반기부터 가전·스마트폰 생산현장에 시범 투입할...",
-          "src": "sidae",
+          "title": "[4th 리포트] AI가 일상 속으로…인간의 안전은 누가 책임지나",
+          "desc": "삼성전자와 LG전자 등 국내 가전업체가 AI를 냉장고와 세탁기, 냉난방기 등 생활가전으로 확대하고 현대자동차그룹이 소프트웨어 중심 자동차(SDV)와 자율주행 기술을 개발하는 상황에서 디지털 기능에 대한 안전관리...",
+          "src": "4th",
           "date": "12/06",
-          "url": "https://n.news.naver.com/mnews/article/417/0001166855?sid=101",
-          "img": "https://menu.sidae.com/moneyweek/thumb/2026/12/03/00/2026120311520962339_1.jpg"
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2123508",
+          "img": "https://cdn.4th.kr/news/thumbnail/202612/2123508_226859_117_v150.jpg"
         },
         {
-          "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속...",
-          "desc": "노이다는 삼성전자 최대 스마트폰 공장 가운데 하나이고, 첸나이는 TV·냉장고·세탁기 등을 생산한다. 공급망 전반의 환경 리스크 관리가 기업 평가 잣대로 자리 잡는 상황에서 주력 생산거점 물 관리 역량을 국제...",
-          "src": "전자신문",
-          "date": "12/05",
-          "url": "https://n.news.naver.com/mnews/article/030/0003493584?sid=101",
-          "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.00917466ee9b4fd2a5641d644a4f4a42_P1.jpg"
+          "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
+          "desc": "미국 무역대표부(USTR)가 11월 25일 베트남산 제품에 최고 35%의 관세를 부과하는 방안을 내놓으면서 현지에 대규모 생산기지를 둔 삼성전자가 영향권에 들었다. 태국에 가전 공장을 운영하는 LG전자 역시 최고 18% 관세...",
+          "src": "g-enews",
+          "date": "12/06",
+          "url": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120611510900857fbbec65dfb211211153121.jpg"
         },
         {
           "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "[주간 재계 나침반] 최태원, SK 미래 성장 전진배치·정의선, 30년 만의 ...",
+          "desc": "자동차 부품 협력사들의 전동화 전환과 지역 산업 생태계 활성화에도 긍정적인 영향을 미칠 것으로 기대된다. 삼성전자 SK하이닉스 HBM. [그래픽=중앙이코노미뉴스] 삼성전자 2000억달러·SK하이닉스 700억달러…韓 수출...",
+          "src": "joongangenews",
+          "date": "12/06",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=568937",
+          "img": "https://cdn.joongangenews.com/news/photo/202612/568937_376972_5324.png"
+        },
+        {
+          "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
+          "desc": "수출되며 부품의 70% 이상을 태국 현지 협력사에서 조달한다. 태국 현지 매체 방콕포스트는 같은 공장의... 삼성전자와 LG전자가 이번 관세 예고에 맞춰 생산지나 부품 조달망을 조정했는지는 확인되지 않았다. 미국...",
+          "src": "g-enews",
+          "date": "12/06",
+          "url": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120611510900857fbbec65dfb211211153121.jpg"
+        },
+        {
           "title": "반도체 '소부장' 노동자들의 그늘…넷 중 한 명은 \"거의 매일\" 초과근무...",
           "desc": "반도체 산업이 삼성전자와 SK하이닉스 같은 칩 제조사를 정점으로 수직적 공급망이 짜여 있어, 이들의... 하늘색(협력사·장비업체), 파란색(사내하청)으로 소속 업체와 고용 형태에 따라 다르다는 점을 지적했다. 팹을...",
           "src": "pressian",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "12/04",
           "url": "https://it.donga.com/110068/",
           "img": "https://it.donga.com/media/__sized__/images/2026/12/3/447650dfcff44180-thumbnail-960x540-70.jpg"
-        },
-        {
-          "title": "[어바웃 삼성重] 해양 데이터센터 승부, 삼성전자와 '동맹 모드'",
-          "desc": "당시 삼성중공업도 삼성물산과 함께 OpenAI의 부유식 데이터센터 공동 개발 협력사로 참여했다. 시장... 삼성전자의 반도체 역량을 활용하면 핵심 부품의 수급 안정성을 높이는 데 도움이 될 수 있다. 삼성중공업이 향후...",
-          "src": "블로터",
-          "date": "12/04",
-          "url": "https://n.news.naver.com/mnews/article/293/0000094307?sid=101",
-          "img": "https://cdn.bloter.net/news/thumbnail/202612/680504_295931_430_v150.jpg"
-        },
-        {
-          "title": "원·엔 환율 820원 붕괴 직전…‘슈퍼 엔저’ 직격탄 맞은 소부장",
-          "desc": "1% 뒷걸음질 쳤으며, 정부 관계자는 “일본 소부장이 가격까지 내려가니 국내 협력사에 주문을 늘릴... 17% 급등하며 5518포인트를 기록, 삼성전자(005930)는 20만 1000원으로 20만 원선을 되찾고 SK하이닉스(000660)도...",
-          "src": "서울경제",
-          "date": "12/04",
-          "url": "https://n.news.naver.com/mnews/article/011/0004689381?sid=101",
-          "img": "https://wimg.sedaily.com/news/cms/2026/12/04/news-p.v1.20260805.900fd9d01b9e4e3c8a388e8b63839ce0_Z1.jpg"
         }
       ]
     },
@@ -194,7 +194,7 @@ window.NEWS_DATA = {
           "src": "financialpost",
           "date": "11/11",
           "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=286072",
-          "img": ""
+          "img": "https://cdn.financialpost.co.kr/news/photo/202611/286072_380126_1847.jpg"
         },
         {
           "title": "두산, 유럽서 AI·전장 소재 총력전…글로벌 하이엔드 시장 영토 넓힌다",
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "한달에 300개꼴 생겨나는 불법사이트…도메인 바꾸며 생명 연장",
-          "desc": "탐지·분석 기술을 도입해 감시와 규제 효율을 높이고, 배너 광고를 막아 돈줄을 죄어야 한다고 보고 있다. 이를 위해 지난달부터 '범부처 활용을 위한 AI 기반 불법사이트 대응 기술개발'에 본격적으로 착수했으며...",
-          "src": "연합뉴스",
+          "title": "부장의 경험과 판단, AI에 담는다…신한금융, 조직 지식으로 축적",
+          "desc": "주도의 AI 활용을 그룹 전반으로 확산하기 위해 마련됐다. 오전 세션에서는 숙련된 부서장의 경험과 업무... 오후 세션에서는 그룹사별 AI 전환 성과와 우수사례를 공유했다. 참석자들이 기술을 직접 경험할 수 있도록 AI...",
+          "src": "4th",
           "date": "12/06",
-          "url": "https://n.news.naver.com/mnews/article/001/0016482319?sid=100",
-          "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205027800530_01_i_P4.jpg"
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2123530",
+          "img": "https://cdn.4th.kr/news/thumbnail/202612/2123530_226907_813_v150.jpg"
         },
         {
-          "title": "비트코인 덮친 암호기술 공포…두 달 앞둔 토큰증권 시장은 안전한가",
-          "desc": "앞서 앤트로픽은 자사의 AI 모델 ‘클로드’를 활용해 일부 양자내성암호 기술의 이론적 취약점을... 허가형 블록체인도 해킹 위험…제도 시행 두 달 앞으로 국내 토큰증권 시장에 도입하는 분산원장은 불특정 다수가...",
-          "src": "kukinews",
+          "title": "中企 AI 전환에 최대 18억 지원…삼성·LG·메가존 협력",
+          "desc": "인공지능(AI) 기술과 제조혁신 역량을 활용해 중소·중견 제조기업의 인공지능 전환(AX)을 지원한다. 기업당 최대 18억원을 지원하고 인건비와 기존 설비 등을 기업 부담금에 포함할 수 있도록 해 제조기업의 AX 도입...",
+          "src": "m-i",
           "date": "12/06",
-          "url": "https://www.kukinews.com/article/view/kuk202612040181",
-          "img": ""
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2027542",
+          "img": "https://cdn.m-i.kr/news/photo/202612/2027542_2028535_4929.jpg"
         },
         {
-          "title": "[K바이오 신약대전] 84% 통풍약 아성 흔든다…JW중외제약 '에파미뉴라드...",
-          "desc": "허가·기술이전 추진 2주 1회 비만약 '보팡글루타이드' 도입…후속 파이프라인 확대 \"간 때문이야\", \"드신... 후보물질을 발굴·검증하는 시간을 단축하겠다\"고 말했다. 그래픽=생성형 AI 활용 그래픽=생성형 AI 활용",
-          "src": "더구루",
+          "title": "무협 \"내년 韓 수출 1조4000억달러 전망\"...반도체·선박 '호조' 자동차...",
+          "desc": "[그래픽=구글 제미나이(Google Gemini) 활용 이미지] 올해 사상 처음으로 1조달러를 넘어선 한국 수출이... 중동 지역의 지정학적 불확실성과 주요국의 보호무역주의 강화에도 불구하고 AI 관련 정보기술(IT) 품목을...",
+          "src": "joongangenews",
           "date": "12/06",
-          "url": "https://www.theguru.co.kr/news/article.html?no=110507",
-          "img": "https://www.theguru.co.kr/data/photos/20261249/art_17961887360497_6c6519.jpg"
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=569173",
+          "img": "https://cdn.joongangenews.com/news/photo/202612/569173_377252_940.png"
         },
         {
-          "title": "[스타트UP] 뉴로클 “노코드 AI 비전검사로 제조 현장 혁신…40개국 시장...",
-          "desc": "비전검사 기술을 현장에 적용할 수 있도록 하는 것이 ‘뉴로클’의 목표입니다.” 이홍석 뉴로클 대표는 제조 현장의 AI 도입 장벽을 낮추는 데 주력하고 있다. 2019년 설립한 뉴로클은 코딩 없이 딥러닝 기반 비전검사...",
-          "src": "조선일보",
+          "title": "기업 99.5% AI 활용 … 대기업·중견기업은 청년 채용 축소 우려",
+          "desc": "특히 신입 인력에게 요구되는 역량이 기존의 직무 지식에서 AI를 활용한 문제 해결 능력으로 확대되고 있다는 점이 주목된다. AI 경쟁력 확보와 청년 일자리 보호를 동시에 달성하려면 기술 도입 속도에 맞춰 교육...",
+          "src": "worktoday",
           "date": "12/06",
-          "url": "https://n.news.naver.com/mnews/article/366/0001209638?sid=101",
-          "img": "https://biz.chosun.com/resizer/v2/EEPSZYYDQRDYXIZJGZENTEJ53I.png?auth=d62b14eb3a0dd89f5835e153cef719fef6b4cd0742300eb7e1c7d57b54fe6a73&width=768&height=403&smart=true"
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93299",
+          "img": "http://www.worktoday.co.kr/news/thumbnail/202612/93299_134346_541_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성·LG, 중국 로봇 통제에 기술 자립 잰걸음",
-      "url": "https://n.news.naver.com/mnews/article/417/0001166855?sid=101",
-      "img": "https://menu.sidae.com/moneyweek/thumb/2026/12/03/00/2026120311520962339_1.jpg"
+      "title": "[4th 리포트] AI가 일상 속으로…인간의 안전은 누가 책임지나",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2123508",
+      "img": "https://cdn.4th.kr/news/thumbnail/202612/2123508_226859_117_v150.jpg"
     },
     {
-      "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속...",
-      "url": "https://n.news.naver.com/mnews/article/030/0003493584?sid=101",
-      "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.00917466ee9b4fd2a5641d644a4f4a42_P1.jpg"
+      "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
+      "url": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120611510900857fbbec65dfb211211153121.jpg"
     },
     {
       "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
