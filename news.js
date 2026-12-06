@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.06 (일) 12:16",
+  "updatedAt": "2026.12.06 (일) 22:34",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[4th 리포트] AI가 일상 속으로…인간의 안전은 누가 책임지나",
-          "desc": "삼성전자와 LG전자 등 국내 가전업체가 AI를 냉장고와 세탁기, 냉난방기 등 생활가전으로 확대하고 현대자동차그룹이 소프트웨어 중심 자동차(SDV)와 자율주행 기술을 개발하는 상황에서 디지털 기능에 대한 안전관리...",
-          "src": "4th",
+          "title": "\"반도체, 축복이자 리스크… 노동시장·서비스업 규제 풀어야\"['반도체...",
+          "desc": "반도체 값이 너무 올라 같은 회사 안에서도 가전과 스마트폰 같은 부문은 부담을 안고 있다는 말이 나온다.... 1년 반 전만 해도 삼성전자와 SK하이닉스 안에서조차 이런 호황을 기대한 사람이 거의 없었다. 거꾸로 언제...",
+          "src": "파이낸셜뉴스",
           "date": "12/06",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2123508",
-          "img": "https://cdn.4th.kr/news/thumbnail/202612/2123508_226859_117_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/014/0005614959?sid=101",
+          "img": "https://image.fnnews.com/resource/media/image/2026/12/06/202612061828319694_e.jpg"
         },
         {
-          "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
-          "desc": "미국 무역대표부(USTR)가 11월 25일 베트남산 제품에 최고 35%의 관세를 부과하는 방안을 내놓으면서 현지에 대규모 생산기지를 둔 삼성전자가 영향권에 들었다. 태국에 가전 공장을 운영하는 LG전자 역시 최고 18% 관세...",
-          "src": "g-enews",
+          "title": "컴퓨터 바꾸자니 가격 25%↑, 고치자니 16% 비싸져...‘칩플레이션’ 확...",
+          "desc": "업계에 따르면 삼성전자는 올해 1월에 이어 7월에도 삼성전자서비스에 납품하는 수리용 자재비를 인상했다. 스마트폰에 탑재되는 칩과 패널뿐 아니라 에어컨·세탁기 등에 탑재되는 모터, 컴프레셔 등 각종 부품...",
+          "src": "중앙일보",
           "date": "12/06",
-          "url": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120611510900857fbbec65dfb211211153121.jpg"
+          "url": "https://n.news.naver.com/mnews/article/025/0003570407?sid=101",
+          "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/06/89e90ae9-40af-45ba-9d83-d1d88de10208.jpg"
         },
         {
           "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "삼성 갤럭시 S26 2033년까지 쓴다…영국선 갤럭시 구매 시 최대 60만 원 ...",
+          "desc": "삼성전자가 2026년 출시한 주력 스마트폰에 최대 7년 동안 소프트웨어 업데이트를 제공해 2033년까지... 기판 협력사의 물량 증가세가 둔화할 여지가 있다. 다만 온디바이스 인공지능 기능 수요가 빠르게 커져...",
+          "src": "g-enews",
+          "date": "12/06",
+          "url": "https://www.g-enews.com/view.php?ud=202612061918112142fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026111612123206477fbbec65dfb22210812861.jpg"
+        },
+        {
+          "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
+          "desc": "6일 업계에 따르면 삼성전자는 주요 메모리 기판 업체들과 PC·서버용 DDR5 패키지 기판 가격을 15% 안팎... 그동안 일부 첨단 공정 협력사에 집중됐던 AI 반도체 호황의 온기가 범용 부품 협력사까지 확산하고 있다는...",
+          "src": "전자신문",
+          "date": "12/06",
+          "url": "https://n.news.naver.com/mnews/article/030/0003493731?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/04/03/news-p.v1.20260403.a0739b8ce12c4836b57ad7146e5d7255_P1.png"
+        },
+        {
           "title": "[주간 재계 나침반] 최태원, SK 미래 성장 전진배치·정의선, 30년 만의 ...",
           "desc": "자동차 부품 협력사들의 전동화 전환과 지역 산업 생태계 활성화에도 긍정적인 영향을 미칠 것으로 기대된다. 삼성전자 SK하이닉스 HBM. [그래픽=중앙이코노미뉴스] 삼성전자 2000억달러·SK하이닉스 700억달러…韓 수출...",
           "src": "joongangenews",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "12/06",
           "url": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
           "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120611510900857fbbec65dfb211211153121.jpg"
-        },
-        {
-          "title": "반도체 '소부장' 노동자들의 그늘…넷 중 한 명은 \"거의 매일\" 초과근무...",
-          "desc": "반도체 산업이 삼성전자와 SK하이닉스 같은 칩 제조사를 정점으로 수직적 공급망이 짜여 있어, 이들의... 하늘색(협력사·장비업체), 파란색(사내하청)으로 소속 업체와 고용 형태에 따라 다르다는 점을 지적했다. 팹을...",
-          "src": "pressian",
-          "date": "12/04",
-          "url": "https://n.news.naver.com/mnews/article/002/0002469063?sid=102",
-          "img": "https://cdn.pressian.com/_resources/10/2026/12/04/2026102210051828950_x.jpg"
-        },
-        {
-          "title": "[화성 골드러시] ⑤ 화성에 세워질 제국이 지구의 산업 지도를 다시 그...",
-          "desc": "우주 데이터센터에 들어갈 HBM은 SK하이닉스와 삼성전자가 세계 시장의 83%를 차지한다. 배터리 3사, 원전... 기술을 넘긴 계열사와 협력사가 보상받고, 엔지니어와 데이터가 회사 사이를 오가야 한다. 넷째로 생태계의...",
-          "src": "동아일보",
-          "date": "12/04",
-          "url": "https://it.donga.com/110068/",
-          "img": "https://it.donga.com/media/__sized__/images/2026/12/3/447650dfcff44180-thumbnail-960x540-70.jpg"
         }
       ]
     },
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "부장의 경험과 판단, AI에 담는다…신한금융, 조직 지식으로 축적",
-          "desc": "주도의 AI 활용을 그룹 전반으로 확산하기 위해 마련됐다. 오전 세션에서는 숙련된 부서장의 경험과 업무... 오후 세션에서는 그룹사별 AI 전환 성과와 우수사례를 공유했다. 참석자들이 기술을 직접 경험할 수 있도록 AI...",
-          "src": "4th",
+          "title": "영국 정보기관 MI6 수장 “국가나 악의적 행위자가 AI 악용....광범위한...",
+          "desc": "데 활용될 여지도 있다고 말했다. 온라인 금융거래와 정부 기밀정보, 주요 인프라를 보호하는 암호화 기술에 대한 공격 역시 감시 대상이라고 설명했다. AI가 스스로 성능을 개선하는 것에 대해서도 우려를 나타냈다. AI의...",
+          "src": "서울경제",
           "date": "12/06",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2123530",
-          "img": "https://cdn.4th.kr/news/thumbnail/202612/2123530_226907_813_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/011/0004689956?sid=105",
+          "img": "https://wimg.sedaily.com/news/cms/2026/12/06/news-p.v1.20261206.901e760499444086ad5c4875ec3d7783_Z1.jpg"
         },
         {
-          "title": "中企 AI 전환에 최대 18억 지원…삼성·LG·메가존 협력",
-          "desc": "인공지능(AI) 기술과 제조혁신 역량을 활용해 중소·중견 제조기업의 인공지능 전환(AX)을 지원한다. 기업당 최대 18억원을 지원하고 인건비와 기존 설비 등을 기업 부담금에 포함할 수 있도록 해 제조기업의 AX 도입...",
-          "src": "m-i",
+          "title": "佛 슈나이더 일렉트릭, 개방형 SW정의 자동화 AWS 클라우드와 통합",
+          "desc": "각 활용 사례에 대한 새로운 통합 프로젝트를 시작하는 대신 재사용 가능한 자동화 애플리케이션과 기능 블록을 통해 운영 최적화, 에너지 최적화, 예측 유지보수 등의 분야에 분석 및 AI 기능을 도입할 수 있다....",
+          "src": "irobotnews",
           "date": "12/06",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2027542",
-          "img": "https://cdn.m-i.kr/news/photo/202612/2027542_2028535_4929.jpg"
+          "url": "https://www.irobotnews.com/news/articleView.html?idxno=49965",
+          "img": "https://cdn.irobotnews.com/news/photo/202612/49965_106233_2435.jpg"
         },
         {
-          "title": "무협 \"내년 韓 수출 1조4000억달러 전망\"...반도체·선박 '호조' 자동차...",
-          "desc": "[그래픽=구글 제미나이(Google Gemini) 활용 이미지] 올해 사상 처음으로 1조달러를 넘어선 한국 수출이... 중동 지역의 지정학적 불확실성과 주요국의 보호무역주의 강화에도 불구하고 AI 관련 정보기술(IT) 품목을...",
-          "src": "joongangenews",
+          "title": "佛 인볼트, UR 로봇에 3D AI 시각 유도 SW 기본 탑재",
+          "desc": "AI를 활용할 수 있는 상태로 제공돼 제조업체들이 AI를 연구실에서 실제 산업 현장에 안심하고 도입할... 7mm 수준이며, 카메라의 능동 적외선(IR) 깊이 센싱 기술 덕분에 밝거나 희미한 환경, 심지어 암흑...",
+          "src": "irobotnews",
           "date": "12/06",
-          "url": "https://www.joongangenews.com/news/articleView.html?idxno=569173",
-          "img": "https://cdn.joongangenews.com/news/photo/202612/569173_377252_940.png"
+          "url": "https://www.irobotnews.com/news/articleView.html?idxno=49964",
+          "img": "https://cdn.irobotnews.com/news/photo/202612/49964_106231_1939.jpg"
         },
         {
-          "title": "기업 99.5% AI 활용 … 대기업·중견기업은 청년 채용 축소 우려",
-          "desc": "특히 신입 인력에게 요구되는 역량이 기존의 직무 지식에서 AI를 활용한 문제 해결 능력으로 확대되고 있다는 점이 주목된다. AI 경쟁력 확보와 청년 일자리 보호를 동시에 달성하려면 기술 도입 속도에 맞춰 교육...",
-          "src": "worktoday",
+          "title": "[산업 HOT 뉴스] 미·중국 무인택시 질주하는데 한국 '시험운전자 동승...",
+          "desc": "한국자동차모빌리티산업협회(KAMA)는 7일 발간한 '주요국 로보택시 도입 동향과 시사점' 보고서를 통해... 해외 기술을 활용하더라도 차량 생산과 서비스 운영에는 자국 기업이 반드시 참여하도록 판을 짜고 있다. 일본은...",
+          "src": "bizwnews",
           "date": "12/06",
-          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93299",
-          "img": "http://www.worktoday.co.kr/news/thumbnail/202612/93299_134346_541_v150.jpg"
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154283",
+          "img": "https://cdn.bizwnews.com/news/thumbnail/202612/154283_172116_5027_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[4th 리포트] AI가 일상 속으로…인간의 안전은 누가 책임지나",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2123508",
-      "img": "https://cdn.4th.kr/news/thumbnail/202612/2123508_226859_117_v150.jpg"
+      "title": "\"반도체, 축복이자 리스크… 노동시장·서비스업 규제 풀어야\"['반도체...",
+      "url": "https://n.news.naver.com/mnews/article/014/0005614959?sid=101",
+      "img": "https://image.fnnews.com/resource/media/image/2026/12/06/202612061828319694_e.jpg"
     },
     {
-      "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
-      "url": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120611510900857fbbec65dfb211211153121.jpg"
+      "title": "컴퓨터 바꾸자니 가격 25%↑, 고치자니 16% 비싸져...‘칩플레이션’ 확...",
+      "url": "https://n.news.naver.com/mnews/article/025/0003570407?sid=101",
+      "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/06/89e90ae9-40af-45ba-9d83-d1d88de10208.jpg"
     },
     {
       "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
