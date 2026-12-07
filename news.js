@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.07 (월) 06:54",
+  "updatedAt": "2026.12.07 (월) 12:31",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "'프린팅 매각·하만 인수' 10년…삼성 DX, B2B 체질 전환 가속",
-          "desc": "삼성전자는 올해 4월 말레이시아 가전 공장을 폐쇄하고 식기세척기와 전자레인지 등 보급형 품목을 외주 생산(OEM·ODM)으로 돌렸다. 5월에는 34년 만에 중국 내 TV·가전 판매를 중단했다. 생산 현장의 고정비 통제...",
-          "src": "조선일보",
+          "title": "걷고 춤추던 로봇, 이제 일할 차례…CES 2027 화두는 “현장 적용·성과...",
+          "desc": "다음 달 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서는 인공지능... CES 대표 참가 기업인 삼성전자(005930)와 LG전자(066570)는 이번 CES 2027에서 휴머노이드 시연을 중심으로...",
+          "src": "서울경제",
           "date": "12/07",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002677",
-          "img": "https://cdn.it.chosun.com/news/photo/202612/3000000002677_503006_573.jpg"
+          "url": "https://n.news.naver.com/mnews/article/011/0004690136?sid=101",
+          "img": ""
         },
         {
-          "title": "아들아 컴퓨터 곱게 써줘서 고맙다…바꿀 엄두 안나는 가격",
-          "desc": "전자 업계에 따르면 삼성전자는 올해 1월에 이어 7월에도 삼성전자서비스에 납품하는 수리용 자재비를 인상했다. 스마트폰에 탑재되는 칩과 패널뿐 아니라 에어컨·세탁기 등에 쓰이는 모터, 컴프레서 등 각종 부품...",
-          "src": "중앙일보",
+          "title": "“TV야, 오늘 뭐 볼까?”…삼성·LG, CES서 ‘AI TV’ 맞대결",
+          "desc": "삼성전자가 내세운 키워드 역시 ‘동반자’다. TV와 냉장고, 세탁기 등 생활가전은 물론 스마트폰까지 AI로 연결해 소비자에게 맞춤형 생활 환경을 제공하겠다는 구상이다. 삼성전자가 지난 3일 공개한 행사...",
+          "src": "매일경제",
           "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/025/0003570531?sid=101",
-          "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/8d57a089-dd08-4a20-8105-dcbad64cb39b.jpg"
+          "url": "https://n.news.naver.com/mnews/article/009/0005774148?sid=105",
+          "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.e434f27c62f843bcaaff35493dc7951c_R.jpg"
         },
         {
           "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "TSMC 美 5공장 착공에 카페·은행까지 따라갔다… 대만판 '작은 신주'의...",
-          "desc": "대만 협력사와 생활 인프라 기업들이 애리조나주 피닉스 주변에 집결했다고 보도했다. 미국 텍사스주 테일러에 파운드리 공장을 건설 중인 삼성전자 역시 현지 생산 경쟁력을 높이려면 한국 소재·부품·장비 기업과 동반...",
-          "src": "g-enews",
+          "title": "美·대만 반도체 규제 공조 강화…삼성·하이닉스 촉각",
+          "desc": "美·대만 반도체 규제 공조 강화…삼성·하이닉스 촉각대만 기업의 수출 관리 부담이 커지면서 삼성전자... 에이직랜드도TSMC의 공식 설계 협력사로 반도체 설계부터 위탁생산,패키징까지 지원한다.지난달12일...",
+          "src": "dealsite",
           "date": "12/07",
-          "url": "https://www.g-enews.com/view.php?ud=202612061746293030fbbec65dfb_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261110233017040939a1f30943117511616074.jpg"
+          "url": "https://dealsite.co.kr/articles/174207",
+          "img": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/07/de3bb319c4ce4304bb7b994649983307/thumb.jpg"
         },
         {
-          "title": "삼성 갤럭시 S26 2033년까지 쓴다…영국선 갤럭시 구매 시 최대 60만 원 ...",
-          "desc": "삼성전자가 2026년 출시한 주력 스마트폰에 최대 7년 동안 소프트웨어 업데이트를 제공해 2033년까지... 기판 협력사의 물량 증가세가 둔화할 여지가 있다. 다만 온디바이스 인공지능 기능 수요가 빠르게 커져...",
-          "src": "g-enews",
-          "date": "12/06",
-          "url": "https://www.g-enews.com/view.php?ud=202612061918112142fbbec65dfb_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026111612123206477fbbec65dfb22210812861.jpg"
+          "title": "차량용 반도체, 전략 품목은 국산화…부족한 기술은 글로벌 협력으로 보...",
+          "desc": "구매하거나 협력사의 공급업체 선정에 참여하는 등 공급망 관리 체계를 강화했다. 장기 공급계약과 공급선... 기업별로도 삼성전자의 매출 비중이 2020년 60%대에서 2025년 80%대로 상승하는 등 단일 기업 중심의 산업...",
+          "src": "ziksir",
+          "date": "12/07",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=155988",
+          "img": "https://cdn.ziksir.com/news/thumbnail/202612/155988_175206_2735_v150.jpg"
         },
         {
-          "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
-          "desc": "6일 업계에 따르면 삼성전자는 주요 메모리 기판 업체들과 PC·서버용 DDR5 패키지 기판 가격을 15% 안팎... 그동안 일부 첨단 공정 협력사에 집중됐던 AI 반도체 호황의 온기가 범용 부품 협력사까지 확산하고 있다는...",
-          "src": "전자신문",
-          "date": "12/06",
-          "url": "https://n.news.naver.com/mnews/article/030/0003493731?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/04/03/news-p.v1.20260403.a0739b8ce12c4836b57ad7146e5d7255_P1.png"
+          "title": "SK하이닉스, 美 고객사·日 소부장·대만 파운드리 잇는다",
+          "desc": "제품 설계 단계부터 소부장 협력사와 기술적 과제를 공유해야 개발기간을 단축하고 양산 경쟁력을 확보할... 경쟁사인 삼성전자도 일본 반도체 산업과의 협력을 확대하고 있다. 삼성전자는 지난 9월 일본에 첨단 반도체...",
+          "src": "서울경제뉴스",
+          "date": "12/07",
+          "url": "http://www.seouleconews.com/news/articleView.html?idxno=95483",
+          "img": "http://www.seouleconews.com/news/thumbnail/202612/95483_103155_5527_v150.jpg"
         },
         {
-          "title": "[주간 재계 나침반] 최태원, SK 미래 성장 전진배치·정의선, 30년 만의 ...",
-          "desc": "자동차 부품 협력사들의 전동화 전환과 지역 산업 생태계 활성화에도 긍정적인 영향을 미칠 것으로 기대된다. 삼성전자 SK하이닉스 HBM. [그래픽=중앙이코노미뉴스] 삼성전자 2000억달러·SK하이닉스 700억달러…韓 수출...",
-          "src": "joongangenews",
-          "date": "12/06",
-          "url": "https://www.joongangenews.com/news/articleView.html?idxno=568937",
-          "img": "https://cdn.joongangenews.com/news/photo/202612/568937_376972_5324.png"
+          "title": "\"차 반도체 전략품목은 국내 육성…선별적으로 내재화해야\"",
+          "desc": "구매하거나 협력사의 공급업체 선정에 참여하는 등 조달 관리를 강화하고 장기 공급계약과 공급선 다변화... 데다 삼성전자의 비중이 2020년 60%대에서 2025년 80%대로 높아지는 등 단일 기업이 주도하는 형태다. 공급난...",
+          "src": "연합뉴스",
+          "date": "12/07",
+          "url": "https://n.news.naver.com/mnews/article/001/0016483864?sid=101",
+          "img": "https://img3.yna.co.kr/photo/cms/2019/04/01/27/PCM20190401000127990_P4.jpg"
         }
       ]
     },
@@ -221,50 +221,45 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI 확산에 미국 고용시장 양극화…신입은 줄고 베테랑 몸값은 뛰어",
-          "desc": "인공지능(AI)이 반복·보조 업무를 대체하면서 초급 일자리는 줄어드는 반면, AI 도입을 이끌고 업무 결과를... 회사는 신입 직원을 채용하는 대신 AI를 활용해 기술 도면 작성과 시장 조사 등을 수행하고 있다. 리처드 왕...",
-          "src": "전자신문",
+          "title": "AI 안전 주도권도 기술력…영국 규제 논쟁이 던진 화두",
+          "desc": "(이미지=챗GPT 활용) 그는 미국과 중국이 AI 기술 경쟁을 벌이는 상황에서 영국만 독자 규제를 도입하는 데 한계가 있다고 설명했다. AI 개발 속도를 늦추기보다 기술을 제대로 통제하고 관리할 환경을 마련해야 한다는...",
+          "src": "ZDNet코리아",
           "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/030/0003493791?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.29e5f5d7d7414fde9b577ce76c76aa86_P1.png"
+          "url": "https://n.news.naver.com/mnews/article/092/0002448525?sid=105",
+          "img": "https://image.zdnet.co.kr/2026/12/07/d5a1090f31fd0a115bc4a9e627d27c1b.png"
         },
         {
-          "title": "OECD, 한국 성장률 3.8%로 상향…반도체 호황에도 '성장의 불균형' 과제",
-          "desc": "향상과 AI 기술 도입을 촉진할 필요성도 강조했다. 반도체 산업에서 창출된 부가가치를 미래산업 육성과 중소기업 경쟁력 강화, 인재 양성 등에 효과적으로 활용하는 것이 한국 경제의 지속 가능한 성장 기반을...",
-          "src": "geconomy",
+          "title": "LG CNS, 3164억 규모 예탁결제원 차세대시스템 사업 우선협상자 선정",
+          "desc": "AI 기술을 활용한 업무 및 개발 환경 개선도 추진한다. AI 기반 광학문자인식(AI-OCR)을 도입해 증권 발행등록 사전심사와 제출서류 검증 등 수작업을 자동화한다. AI 코딩 어시스턴트와 중앙집중형 통합개발환경(IDE)을...",
+          "src": "ZDNet코리아",
           "date": "12/07",
-          "url": "https://www.geconomy.co.kr/news/article.html?no=326610",
-          "img": "https://www.geconomy.co.kr/data/photos/20261250/art_17965928704864_7cbe3b.jpg"
+          "url": "https://n.news.naver.com/mnews/article/092/0002448523?sid=105",
+          "img": "https://image.zdnet.co.kr/2025/05/01/96f9e20a88301c3145d8ce00aa8c137d.png"
         },
         {
-          "title": "AI 확산에 美 고용시장 양극화…고연차 구인공고 18% 증가",
-          "desc": "기업들이 신입사원의 업무를 AI로 대체하는 대신 이를 활용하고 결과물을 검증할 수 있는 숙련 인력 확보에... 기업들이 AI 도입을 확대하면서 채용 전략에도 변화가 나타나고 있다. 문서 작성이나 데이터 정리 등 기초...",
-          "src": "view",
+          "title": "KB증권, 디지털 상생결제부터 지역 AI 기술사업화까지…혁신기업 성장 ...",
+          "desc": "플랫폼을 활용해 지역 AI 혁신기업의 기술사업화를 지원하고 있다. 기술력을 갖춘 중소기업도 제품 개발과... 상생결제시스템을 도입했다. 협력기업이 별도의 계좌를 개설하지 않고 기존 주거래은행 계좌를 이용할 수...",
+          "src": "e-science",
           "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/277/0005852593?sid=104",
-          "img": "https://cphoto.asiae.co.kr/listimglink/1/2023052509460842614_1684975568.jpg"
+          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141634",
+          "img": "https://cdn.e-science.co.kr/news/photo/202612/141634_74824_2446.png"
         },
         {
-          "title": "‘AI 커닝’ 수사, 난제 중의 난제",
-          "desc": "보디캠을 도입하고, 기술자격 부정행위자의 응시 제한을 3년에서 10년으로, 형사처벌 상한을 징역 2년에서 5년으로 높이겠다고 했다. 법무부는 2021~2025년 변호사시험 논술형 답안에서 AI가 쓴 흔적을 찾는 전수조사를 검토...",
-          "src": "sisain",
+          "title": "쇼핑몰이 거대한 추리 게임장으로… KT, 자체 AI 모델 오프라인 체험 무...",
+          "desc": "KT그룹은 이번 협업을 통해 통신·AI 기술을 부동산 공간 사업과 접목하는 사례를 선보이게 됐다. 쇼핑과 외식 중심이던 리테일 공간에 참여형 콘텐츠를 도입해 방문객 체류 경험을 넓히고, 자체 AI 모델의 활용...",
+          "src": "koreaittimes",
           "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/308/0000039066?sid=102",
-          "img": "https://cdn.sisain.co.kr/news/photo/202611/58893_115059_1795692832.jpg"
+          "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159824",
+          "img": "https://www.koreaittimes.com/news/thumbnail/202612/159824_109457_1459_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "'프린팅 매각·하만 인수' 10년…삼성 DX, B2B 체질 전환 가속",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002677",
-      "img": "https://cdn.it.chosun.com/news/photo/202612/3000000002677_503006_573.jpg"
-    },
-    {
-      "title": "아들아 컴퓨터 곱게 써줘서 고맙다…바꿀 엄두 안나는 가격",
-      "url": "https://n.news.naver.com/mnews/article/025/0003570531?sid=101",
-      "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/8d57a089-dd08-4a20-8105-dcbad64cb39b.jpg"
+      "title": "“TV야, 오늘 뭐 볼까?”…삼성·LG, CES서 ‘AI TV’ 맞대결",
+      "url": "https://n.news.naver.com/mnews/article/009/0005774148?sid=105",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.e434f27c62f843bcaaff35493dc7951c_R.jpg"
     },
     {
       "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
@@ -285,6 +280,11 @@ window.NEWS_DATA = {
       "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
       "url": "https://n.news.naver.com/mnews/article/001/0016480222?sid=101",
       "img": "https://img4.yna.co.kr/photo/cms/2024/02/02/21/PCM20240202000221008_P4.jpg"
+    },
+    {
+      "title": "'삼성후자'라 놀림받던 삼성전기의 괄목상대…장덕현 대표 취임 후 삼성...",
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769679",
+      "img": "http://www.consumernews.co.kr/news/thumbnail/202612/769679_322133_345_v150.jpg"
     }
   ]
 };
