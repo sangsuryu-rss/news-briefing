@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.07 (월) 12:31",
+  "updatedAt": "2026.12.08 (화) 00:29",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "걷고 춤추던 로봇, 이제 일할 차례…CES 2027 화두는 “현장 적용·성과...",
-          "desc": "다음 달 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서는 인공지능... CES 대표 참가 기업인 삼성전자(005930)와 LG전자(066570)는 이번 CES 2027에서 휴머노이드 시연을 중심으로...",
-          "src": "서울경제",
+          "title": "반도체~우주산업…전남광주, 국가 전략산업 거점",
+          "desc": "삼성전자와 SK하이닉스의 반도체 생산공장(팹·Fab)이 들어서면 반도체 제조에 필요한 소재·부품·장비... 자동차·가전·석유화학·철강 등 전통 제조업에 의존해 온 전남광주가 산업구조 재편은 물론 청년인구 유출과...",
+          "src": "kwangju",
           "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/011/0004690136?sid=101",
+          "url": "http://www.kwangju.co.kr/article.php?aid=1796648400806106277",
           "img": ""
         },
         {
-          "title": "“TV야, 오늘 뭐 볼까?”…삼성·LG, CES서 ‘AI TV’ 맞대결",
-          "desc": "삼성전자가 내세운 키워드 역시 ‘동반자’다. TV와 냉장고, 세탁기 등 생활가전은 물론 스마트폰까지 AI로 연결해 소비자에게 맞춤형 생활 환경을 제공하겠다는 구상이다. 삼성전자가 지난 3일 공개한 행사...",
+          "title": "한전 '스마트가전 캐시백' 시범사업에 11만 가구 가입...내년 봄 확대 추...",
+          "desc": "삼성전자·LG전자와 협력해 서비스 이용 편의성을 높이고, 안정적인 사업 운영을 위해 시스템도 보강할 예정이다. 한전 관계자는 \"세탁기와 건조기를 사용하는 시간을 낮 시간대로 옮기는 작은 실천이 재생에너지를 더...",
+          "src": "koreareport",
+          "date": "12/07",
+          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55638",
+          "img": "https://cdn.koreareport.co.kr/news/photo/202612/55638_59197_4056.jpg"
+        },
+        {
+          "title": "돈 모아 사려던 사람들 어쩌나...1년 만에 가격 25% 오른 '이것'",
+          "desc": "컴퓨터와 스마트폰 등 정보기술(IT) 기기뿐 아니라 냉장고와 세탁기, 소파, 식탁 등 가정에서 사용하는 주요... 전자업계에 따르면 삼성전자는 올해 1월에 이어 지난 7월에도 삼성전자서비스에 공급하는 수리용 자재비를...",
+          "src": "wikitree",
+          "date": "12/07",
+          "url": "https://www.wikitree.co.kr/articles/1181128",
+          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/07/202612071813288307.jpg"
+        },
+        {
+          "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
+          "desc": "TV와 로봇청소기를 중심으로 세를 불려온 중국 업체들은 이제 냉장고와 전기밥솥, 공기청정기 등 주방·생활가전으로까지 전선을 넓히고 있다. 삼성전자와 LG전자는 물론 쿠쿠, 코웨이, 앳홈(미닉스) 등 국내 중견...",
           "src": "매일경제",
           "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/009/0005774148?sid=105",
-          "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.e434f27c62f843bcaaff35493dc7951c_R.jpg"
-        },
-        {
-          "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
-          "desc": "의류관리기부터 일체형 세탁건조기까지 글로벌 세탁 가전의 새로운 표준을 세우며 이 같은 ‘가사 해방’의 단계를 현실로 만든 주역은 단연 삼성전자와 LG전자다. LG전자가 지난 1월 6일(현지시간) 라스베이거스에서...",
-          "src": "mediapen",
-          "date": "12/05",
-          "url": "https://www.mediapen.com/news/view/1142598",
-          "img": "https://image.mediapen.com/news/202612/news_1142598_1796385200_m.jpg"
-        },
-        {
-          "title": "KB금융, 2026년 ‘KB스타터스’ 11개사 수시선발...11월 '스타트업' 관심...",
-          "desc": "자동차금융 비교·추천 플랫폼 ‘차파고’를 운영하는 ‘알차다’는 KB캐피탈과, 로봇청소기와 AI... 같은 기간 'KB금융' 포스팅의 유의미한 연관어 TOP10은 '금융', '삼성전자', '코스피', '매수', 'SK하이닉스', '투자...",
-          "src": "thebigdata",
-          "date": "12/04",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202612041753496315d0a8833aad_23",
-          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261204175356062140d0a8833aad1230188205.jpg&nmt=23"
+          "url": "https://n.news.naver.com/mnews/article/009/0005774385?sid=101",
+          "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.aeec4bf1ea754b1cbe64ad9d7877e084_R.png"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "美·대만 반도체 규제 공조 강화…삼성·하이닉스 촉각",
-          "desc": "美·대만 반도체 규제 공조 강화…삼성·하이닉스 촉각대만 기업의 수출 관리 부담이 커지면서 삼성전자... 에이직랜드도TSMC의 공식 설계 협력사로 반도체 설계부터 위탁생산,패키징까지 지원한다.지난달12일...",
-          "src": "dealsite",
+          "title": "삼성전자, 전력반도체 파운드리 속도 조절…메모리 역량 집중",
+          "desc": "반면 삼성전자의 실리콘카바이드 공정 증설을 기대했던 한국과 해외 소재·부품·장비 협력사는 단기 수주 공백에 직면할 가능성이 커졌다. 장비업계 관계자에 따르면 삼성전자에 추가 장비를 공급하기로 예정됐던...",
+          "src": "g-enews",
           "date": "12/07",
-          "url": "https://dealsite.co.kr/articles/174207",
-          "img": "https://dtd31o1ybbmk8.cloudfront.net/photos/2026/12/07/de3bb319c4ce4304bb7b994649983307/thumb.jpg"
+          "url": "https://www.g-enews.com/view.php?ud=202612071904492035fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120719055700083fbbec65dfb211211153121.jpg"
         },
         {
-          "title": "차량용 반도체, 전략 품목은 국산화…부족한 기술은 글로벌 협력으로 보...",
-          "desc": "구매하거나 협력사의 공급업체 선정에 참여하는 등 공급망 관리 체계를 강화했다. 장기 공급계약과 공급선... 기업별로도 삼성전자의 매출 비중이 2020년 60%대에서 2025년 80%대로 상승하는 등 단일 기업 중심의 산업...",
-          "src": "ziksir",
+          "title": "LG엔솔 전세계 공장 올스톱… 산업계 덮친 해킹發 공급망 공포",
+          "desc": "◇삼성·SK·현대차도 대응체계 가동… 정유·화학업계선 업무 시스템 노출삼성전자와 SK하이닉스 등은 이미... 특히 생산공장과 협력사 간 시스템이 긴밀하게 연결돼 있어 한 곳의 보안 사고가 부품 공급과 생산 일정에...",
+          "src": "asiatoday",
           "date": "12/07",
-          "url": "https://www.ziksir.com/news/articleView.html?idxno=155988",
-          "img": "https://cdn.ziksir.com/news/thumbnail/202612/155988_175206_2735_v150.jpg"
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002817",
+          "img": "https://img.asiatoday.co.kr/file/2026y/12m/08d/2026120801000549300028171.jpg"
         },
         {
-          "title": "SK하이닉스, 美 고객사·日 소부장·대만 파운드리 잇는다",
-          "desc": "제품 설계 단계부터 소부장 협력사와 기술적 과제를 공유해야 개발기간을 단축하고 양산 경쟁력을 확보할... 경쟁사인 삼성전자도 일본 반도체 산업과의 협력을 확대하고 있다. 삼성전자는 지난 9월 일본에 첨단 반도체...",
-          "src": "서울경제뉴스",
+          "title": "한국 시장 매출 1억 달러 달성…에센코어, 차세대 메모리와 파트너십으...",
+          "desc": "특히 오버클럭 메모리 분야에서는 삼성전자와 SK하이닉스 등 글로벌 메모리 제조사의 제품을 넘어 국내... 에센코어는 제품 유통과 판매, 브랜드 마케팅 및 신규 시장 개척 등 다양한 분야에서 함께해 온 협력사들...",
+          "src": "kbench",
           "date": "12/07",
-          "url": "http://www.seouleconews.com/news/articleView.html?idxno=95483",
-          "img": "http://www.seouleconews.com/news/thumbnail/202612/95483_103155_5527_v150.jpg"
+          "url": "https://kbench.com/?q=node/283958",
+          "img": ""
         },
         {
-          "title": "\"차 반도체 전략품목은 국내 육성…선별적으로 내재화해야\"",
-          "desc": "구매하거나 협력사의 공급업체 선정에 참여하는 등 조달 관리를 강화하고 장기 공급계약과 공급선 다변화... 데다 삼성전자의 비중이 2020년 60%대에서 2025년 80%대로 높아지는 등 단일 기업이 주도하는 형태다. 공급난...",
-          "src": "연합뉴스",
+          "title": "[사설] D램 공급가 고점에도 대비해야",
+          "desc": "삼성전자가 지난 3분기에 이어 4분기에도 D램 공급가격을 전 분기 대비 20% 안팎으로 추가 인상했다고 한다.... 글로벌 팹(공장) 투자 집중으로 소부장 공급망마저 병목을 겪는 상황에서 협력사의 체력을 키워주는 일은...",
+          "src": "전자신문",
           "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/001/0016483864?sid=101",
-          "img": "https://img3.yna.co.kr/photo/cms/2019/04/01/27/PCM20190401000127990_P4.jpg"
+          "url": "https://n.news.naver.com/mnews/article/030/0003494176?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.d1a1255ef20c47e393c93eaa88121684_P1.jpg"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI 안전 주도권도 기술력…영국 규제 논쟁이 던진 화두",
-          "desc": "(이미지=챗GPT 활용) 그는 미국과 중국이 AI 기술 경쟁을 벌이는 상황에서 영국만 독자 규제를 도입하는 데 한계가 있다고 설명했다. AI 개발 속도를 늦추기보다 기술을 제대로 통제하고 관리할 환경을 마련해야 한다는...",
-          "src": "ZDNet코리아",
-          "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/092/0002448525?sid=105",
-          "img": "https://image.zdnet.co.kr/2026/12/07/d5a1090f31fd0a115bc4a9e627d27c1b.png"
+          "title": "팔로알토네트웍스(PANW), 장전 484달러 돌파…양자 보안 수요에 신고가...",
+          "desc": "생성형 AI 확산도 사이버보안 업계의 사업 환경을 변화시키고 있다. 기업 내부에서 AI 서비스를 활용하는... 플랫폼 도입 실적, 신규 고객 확보 등이 꼽힌다. 특히 양자내성암호 전환과 AI 보안 기술에 대한 수요가 실제...",
+          "src": "jemin",
+          "date": "12/08",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=850731",
+          "img": "https://cdn.jemin.com/news/thumbnail/202612/850731_438319_1242_v150.jpg"
         },
         {
-          "title": "LG CNS, 3164억 규모 예탁결제원 차세대시스템 사업 우선협상자 선정",
-          "desc": "AI 기술을 활용한 업무 및 개발 환경 개선도 추진한다. AI 기반 광학문자인식(AI-OCR)을 도입해 증권 발행등록 사전심사와 제출서류 검증 등 수작업을 자동화한다. AI 코딩 어시스턴트와 중앙집중형 통합개발환경(IDE)을...",
-          "src": "ZDNet코리아",
-          "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/092/0002448523?sid=105",
-          "img": "https://image.zdnet.co.kr/2025/05/01/96f9e20a88301c3145d8ce00aa8c137d.png"
+          "title": "KISA, 건설 현장 AI CCTV 성능평가 신설…검증된 물리보안 제품 도입 확...",
+          "desc": "CCTV 도입 시 KISA 성능시험을 통과한 제품을 우선 사용하기로 했다. 이에 따라 국내 AI 영상분석 및 지능형 CCTV 솔루션 기업들의 건설안전 시장 진출 기회도 확대될 것으로 기대된다. 특히 물리보안 기술의 활용 영역이...",
+          "src": "dailysecu",
+          "date": "12/08",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210052",
+          "img": "https://cdn.dailysecu.com/news/photo/202612/210052_211159_1257.jpg"
         },
         {
-          "title": "KB증권, 디지털 상생결제부터 지역 AI 기술사업화까지…혁신기업 성장 ...",
-          "desc": "플랫폼을 활용해 지역 AI 혁신기업의 기술사업화를 지원하고 있다. 기술력을 갖춘 중소기업도 제품 개발과... 상생결제시스템을 도입했다. 협력기업이 별도의 계좌를 개설하지 않고 기존 주거래은행 계좌를 이용할 수...",
-          "src": "e-science",
-          "date": "12/07",
-          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141634",
-          "img": "https://cdn.e-science.co.kr/news/photo/202612/141634_74824_2446.png"
+          "title": "美, AI 개발 제동… 암호해독 연구 제한·‘킬 스위치’ 논의",
+          "desc": "민간 기업의 암호학 연구 제한부터 비상 상황 시 AI 가동을 강제로 멈추는 ‘킬 스위치’ 도입까지 고강도 안전 규제 방안이 논의되고 있다. 6일(현지시간) 로이터통신에 따르면 미국 국가안보국(NSA)은 AI를 활용한 암호...",
+          "src": "kmib",
+          "date": "12/08",
+          "url": "https://n.news.naver.com/mnews/article/005/0001889793?sid=101",
+          "img": ""
         },
         {
-          "title": "쇼핑몰이 거대한 추리 게임장으로… KT, 자체 AI 모델 오프라인 체험 무...",
-          "desc": "KT그룹은 이번 협업을 통해 통신·AI 기술을 부동산 공간 사업과 접목하는 사례를 선보이게 됐다. 쇼핑과 외식 중심이던 리테일 공간에 참여형 콘텐츠를 도입해 방문객 체류 경험을 넓히고, 자체 AI 모델의 활용...",
-          "src": "koreaittimes",
-          "date": "12/07",
-          "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159824",
-          "img": "https://www.koreaittimes.com/news/thumbnail/202612/159824_109457_1459_v150.jpg"
+          "title": "[중부내륙지역 발전전략 포럼] “균형성장 정책 강원도내 성장엔진 거점...",
+          "desc": "그러면서 서 국장은 “내 특화산업에 더 나아가 인공지능(AI)인 첨단기술을 접목해 강원지역을 ‘AI... 이와함께 서 국장은 특별자치도 위상에 걸맞은 자치권과 특례 활용의 중요성, 강원특별법 3차 개정을 통해 확보한...",
+          "src": "kwnews",
+          "date": "12/08",
+          "url": "https://n.news.naver.com/mnews/article/087/0001236205?sid=102",
+          "img": "https://kbhvfnyo14945.edge.naverncp.com/data2/content/image/2026/12/05/.cache/512/20261205500430.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "“TV야, 오늘 뭐 볼까?”…삼성·LG, CES서 ‘AI TV’ 맞대결",
-      "url": "https://n.news.naver.com/mnews/article/009/0005774148?sid=105",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.e434f27c62f843bcaaff35493dc7951c_R.jpg"
+      "title": "한전 '스마트가전 캐시백' 시범사업에 11만 가구 가입...내년 봄 확대 추...",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55638",
+      "img": "https://cdn.koreareport.co.kr/news/photo/202612/55638_59197_4056.jpg"
     },
     {
-      "title": "“언젠가 빨래도 갠다”…가사 해방 열쇠 쥔 삼성·LG ‘로봇 손’, CES ...",
-      "url": "https://www.mediapen.com/news/view/1142598",
-      "img": "https://image.mediapen.com/news/202612/news_1142598_1796385200_m.jpg"
+      "title": "돈 모아 사려던 사람들 어쩌나...1년 만에 가격 25% 오른 '이것'",
+      "url": "https://www.wikitree.co.kr/articles/1181128",
+      "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/07/202612071813288307.jpg"
     },
     {
-      "title": "KB금융, 2026년 ‘KB스타터스’ 11개사 수시선발...11월 '스타트업' 관심...",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612041753496315d0a8833aad_23",
-      "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261204175356062140d0a8833aad1230188205.jpg&nmt=23"
+      "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005774385?sid=101",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.aeec4bf1ea754b1cbe64ad9d7877e084_R.png"
     },
     {
       "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
