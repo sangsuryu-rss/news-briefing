@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.08 (화) 14:04",
+  "updatedAt": "2026.12.09 (수) 03:34",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "가전 넘어 공조⋯ 삼성·LG, ‘HVAC 전담 조직’ 띄우고 내년 벼른다",
-          "desc": "기업별로는 삼성전자가 최근 단행한 조직개편을 통해 기존 생활가전 사업을 담당하던 DA사업부를 생활가전사업팀과 HVAC사업팀으로 재편했다. 기술 경쟁력을 높이고 미래 성장동력을 확보하기 위한 조치로...",
-          "src": "브릿지경제",
-          "date": "12/08",
-          "url": "https://www.viva100.com/article/20261208500616",
-          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/08/.cache/512/20261208500500.png?v=20261208140456"
+          "title": "건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인",
+          "desc": "추가 건조 기능을 살펴볼 수 있다. 필터를 물로 씻었다면 물기가 완전히 마른 뒤 다시 장착해야 한다. 삼성전자서비스는 젖은 필터를 사용하면 건조 성능이 떨어질 수 있다고 안내하고, LG전자도 물 세척 후 충분히 말리도록...",
+          "src": "vegannews",
+          "date": "12/09",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=418900",
+          "img": "https://www.vegannews.co.kr/data/photos/20261250/art_1796749780057.jpg"
         },
         {
-          "title": "세탁기 돌리는 시간만 바꿨을 뿐인데…전기요금 돌려받는 방법",
-          "desc": "더 많은 가구가 참여할 수 있도록 삼성전자·LG전자와 협력해 서비스 이용 편의성을 개선하고 운영 시스템도 보강할 계획이다.한전 관계자는 \"세탁기와 건조기를 사용하는 시간을 낮 시간대로 옮기는 작은 실천이...",
-          "src": "wikitree",
-          "date": "12/08",
-          "url": "https://www.wikitree.co.kr/articles/1181355",
-          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208122456_8fdd5f66.jpg"
+          "title": "드럼세탁기 배수필터 청소 전 잔수 호스로 물 빼는 순서",
+          "desc": "드럼세탁기 배수필터를 열기 전 잔수 제거 호스로 물을 먼저 빼면 필터를 분리할 때 물이 바닥으로 쏟아지는... 삼성전자서비스와 LG전자 고객지원 자료에 따르면 배수필터를 제대로 잠그지 않거나 마개를 덜 끼우면 누수가...",
+          "src": "vegannews",
+          "date": "12/09",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=418863",
+          "img": "https://www.vegannews.co.kr/data/photos/20261250/art_17967434861573.jpg"
         },
         {
-          "title": "[재계핫이슈] 삼성의 전방위 사업확장, 불안? 패권주의??",
-          "desc": "냉장고 세탁기 등 생활가전 7조 444억원, TV PC 등 전자제품 5조215억원, 자동차 전장  2조8261억원, 냉난방 공조 2조1736억원으로 구성돼 있다. 냉난방 공조 분야 매출은 계속 큰 폭으로 증가하고 있다. 과거 오랫동안 삼성전자...",
-          "src": "pennmike",
+          "title": "12월 2주 주요 제조업 전망",
+          "desc": "자동차부품, 가전제품 등 하류재(다운스트림) 제품까지 적용 대상을 넓히기 위해 법안을 개정하고 있어... 전 삼성전자 부사장, 과학기술수석에 전용주 전 SK하이닉스 상무를 임명했다고 밝힘. 삼성전자와...",
+          "src": "laborplus",
           "date": "12/08",
-          "url": "https://www.pennmike.com/news/articleView.html?idxno=133780",
-          "img": "https://cdn.pennmike.com/news/thumbnail/202612/133780_180652_016_v150.jpg"
+          "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964",
+          "img": "https://cdn.laborplus.co.kr/news/photo/202612/41964_75498_3358.jpg"
         },
         {
           "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 목표...10월 계획보다 2600만...",
-          "desc": "JDM은 원청업체가 제품 기획·설계부터 부품 조달까지 주도적으로 참여하고, 협력사에 제조를 위탁하는 방식이다. 삼성전자는 원가 절감을 위해 중저가 일부 모델을 JDM 방식으로 생산해 왔다. 삼성전자의 첫...",
-          "src": "ZDNet코리아",
-          "date": "12/08",
-          "url": "https://n.news.naver.com/mnews/article/092/0002448687?sid=105",
-          "img": "https://image.zdnet.co.kr/2026/08/28/e9d8b84550a2d0889f6673dc45db7dde.png"
+          "title": "갤럭시 생태계 넓히는 삼성전자 … 구글과 AI 안경 시장 출사표",
+          "desc": "인텔리전트 아이웨어는 카메라와 스피커, 마이크, 배터리 등 주요 부품을 약 41g의 가벼운 프레임에 집약했다.... 삼성전자가 두 브랜드를 협력사로 선택한 배경에는 목표 고객층과 브랜드 인지도, 기존 유통망이 있다. 제품...",
+          "src": "biz",
+          "date": "12/09",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850231.html",
+          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/08/2026120850231_0.jpg?u=20261209000000"
         },
         {
-          "title": "[단독/MTN NOW]삼성전자 협력사 연합노조 만든다...공정 보상체계 요구",
-          "desc": "삼성전자의 소재·부품·장비 즉 소부장과 후공정 OSAT 협력사 노동자가 가입하는 연합노조가 생길 예정입니다.노조가 만들어지는 목적은 공정한 보상을 요구하기 위해서라는 분석이 나옵니다.전국금속노동조합...",
-          "src": "news",
-          "date": "12/08",
-          "url": "https://news.mtn.co.kr/article/2026120812054297094",
-          "img": "https://assets.mtn.co.kr/mtn/2026/12/YZZy8TNUjq2B2mEX/image/20261208_125224//12163-7fbd6-bb8f1-63577b.jpg"
+          "title": "삼성전자, 첫 'AI 안경' 출시⋯실시간 통역에 회의 요약까지[현장]",
+          "desc": "삼성전자는 부품 소형화 기술을 바탕으로 약 41그램(g)의 안경에 카메라와 스피커, 마이크, 배터리 등을... 사전 판매 과정에서 조기 품절됐다. 다만 구체적인 판매 물량과 협력사 간 수익 배분 구조는 공개하지 않았다.",
+          "src": "아이뉴스24",
+          "date": "12/09",
+          "url": "https://n.news.naver.com/mnews/article/031/0001082323?sid=105",
+          "img": "https://image.inews24.com/v1/831b2276e68abd.jpg"
         },
         {
-          "title": "HBM 핵심부품 생산 늘리는 에이맥솔루션 오세현 아산시장 현장 소통",
-          "desc": "소재·부품 기업 현장을 오세현 아산시장이 직접 찾아 지원 방안을 모색했다. 7일 아산시에 따르면 오 시장은... 삼성전자와 삼성디스플레이 등 세계적인 기업과 우수한 협력사들이 동반 성장할 수 있는 기반이 갖춰져...",
-          "src": "gukjenews",
+          "title": "LG엔솔 사태 ‘남 일 아니다’…삼성·SK 보안 총점검",
+          "desc": "보안에 대한 투자는 비용이 아니라 투자라고 생각하고, 삼성전자나 하이닉스는 한국 수출의 50%를 차지하기... 상생 보안 프로그램을 통해 주요 소재·부품·장비, 소부장 협력사의 보안 취약점까지 점검하고 있습니다....",
+          "src": "서울경제TV",
           "date": "12/08",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775553",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3775553_3961665_3856.jpeg"
+          "url": "https://www.sentv.co.kr/article/view/sentv202612080167",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/08/sentv20261208000256.jpg"
         },
         {
-          "title": "호남 반도체 클러스터, 경험있는 발전사와 함께 가야 한다",
-          "desc": "즉, 단순히 삼성전자. SK하이닉스의 공장을 유치하는 사업으로 접근하면 성공하기 어렵다. 핵심은 전력.... 즉 삼성. SK와 1차 협력사, 2차 협력사, 3차 협력사 그리고 지역 중견.중소기업으로 이어지는 공급망을 만들어야...",
-          "src": "electimes",
+          "title": "[기획] 랜섬웨어 피해 77% 급증… K-제조업, 해킹 놀이터 됐다",
+          "desc": "하지만 제조업은 생산시설이 셧다운되면 당장의 매출 손실은 물론, 협력사 등 생태계 전반에 영향을... 각 사가 KISA에 제출한 지난해 말 기준 정보보호 공시에 따르면 삼성전자·SK하이닉스·현대자동차 등의 IT 인력...",
+          "src": "디지털타임스",
           "date": "12/08",
-          "url": "https://www.electimes.com/news/articleView.html?idxno=375798",
-          "img": "https://cdn.electimes.com/news/thumbnail/202612/375798_590021_39_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/029/0003063495?sid=101",
+          "img": "https://wimg.dt.co.kr/news/cms/2026/12/08/news-p.v1.20261208.162fd9b229ef4607878ae6cc068f0ef9_R.png"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[잘먹잘살+]쿠팡·신세계百·롯데관광개발·아모레퍼시픽·현대홈쇼핑·...",
-          "desc": "참여 기업의 기술과 데이터를 활용해 산업별 AI 전환 모델을 개발하고, 제조 현장의 AI 도입과 성공 사례 확산을 지원한다. CJ제일제당은 얼라이언스의 11개 분과 중 'AI 팩토리 분과'에 합류한다고 8일 밝혔다. 지난 2일...",
-          "src": "비즈니스플러스",
-          "date": "12/08",
-          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121123",
-          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121123_123555_4619_v150.jpg"
+          "title": "비트코인 개발진, 양자·암호해독 위협 대응 암호체계 개편안 제시",
+          "desc": "비트코인 개발진은 \"P-521 역시 향후 양자컴퓨터나 기존 컴퓨터를 활용한 암호해독 기술의 발전으로 안전성을 잃을 수 있다\"라며 \"만약의 경우를 대비해 새로운 암호체계를 도입하는 데 그치지 않고, 추가적인...",
+          "src": "khgames",
+          "date": "12/09",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311183",
+          "img": "https://cdn.khgames.co.kr/news/photo/202612/311183_320092_1647.jpg"
         },
         {
-          "title": "CJ제일제당, 산업부 M.AX 얼라이언스 합류…식품공장에 AI 접목",
-          "desc": "향후 CJ제일제당은 AI 팩토리 적용 범위를 단계적으로 넓히고 식품 산업 전반으로 AI 기술 활용을 확대할 계획이다. 다른 산업의 기업·기관과 제조 현장의 AI 도입 경험을 공유하고 대기업과 중견·중소기업이 함께...",
-          "src": "kukinews",
-          "date": "12/08",
-          "url": "https://www.kukinews.com/article/view/kuk202612080109",
-          "img": ""
+          "title": "이더리움 설립자, \"네트워크 검증 암호기술 안전성 약화\"",
+          "desc": "(Open AI)는 현지시간으로 지난 12월 5일 개발 중인 인공지능 모델을 활용해 일부 인터넷 암호기술의 취약점을... 개발진은 향후 양자컴퓨터와 새로운 암호 분석 공격에 대응할 수 있도록 해시 기반 암호기술을 도입하는...",
+          "src": "khgames",
+          "date": "12/09",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311182",
+          "img": "https://cdn.khgames.co.kr/news/photo/202612/311182_320090_711.jpg"
         },
         {
-          "title": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 심는다",
-          "desc": "또 엔비디아의 소형 AI 모듈 '젯슨 오린 NX'와 소프트웨어 기술 '쿠다 엑스'를 활용해 시맨틱 통신을... 운용과 AI 연산을 하나의 인프라에서 처리하는 등 GPU 도입 가능성을 검증한다. 한편, KT는 HD현대삼호와의...",
-          "src": "wowtv",
-          "date": "12/08",
-          "url": "https://n.news.naver.com/mnews/article/215/0001275414?sid=105",
-          "img": "https://img.wowtv.co.kr/nrcs/production/images/20261208/20261208_17ec60550e7f443c8e8138df2ed3827b.jpg"
+          "title": "캔바, 차세대 크리에이티브 AI '코라' 공개",
+          "desc": "전반에서 활용할 수 있다. 코라는 아이디어를 완성된 결과물로 구현할 수 있도록 설계됐다. 프로젝트의 초기... 재정비하고 기술 아키텍처를 재설계하는 한편 AI로 창작하는 방식도 새롭게 구상했다. 그 결과 처리 속도와...",
+          "src": "datanet",
+          "date": "12/09",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301037",
+          "img": "https://cdn.datanet.co.kr/news/photo/202612/301037_201008_3026.png"
         },
         {
-          "title": "'모두의카드' 가입자 2500만명 목표… 통합환승요금제도 전국 확대",
-          "desc": "인공지능(AI)과 디지털트윈 기술을 활용해 이용자별 맞춤형 환승경로를 안내하는 미래형 환승센터도 도입한다. 별도의 결제 동작 없이 통과할 수 있는 교통결제시스템과 환승시설 자동제어 기술 등을 활용해...",
-          "src": "아주경제",
-          "date": "12/08",
-          "url": "https://www.ajunews.com/view/20261208133541507",
-          "img": "https://image.ajunews.com/content/image/2026/12/08/20261208133654745970.jpg"
+          "title": "민간 첨단기술에 '국방 인증'…K-방산 진입 문턱 낮춘다",
+          "desc": "제품의 도입을 검토할 때 인증 결과를 활용할 수 있도록 하겠다는 뜻을 밝혔다. 최근 AI와 우주, 반도체 등 민간 주도의 기술 혁신이 미래 전장의 변화를 이끌고 있다. 국방첨단인증이 실효성을 확보하려면 인증에 그치지...",
+          "src": "goodmorningcc",
+          "date": "12/09",
+          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457371",
+          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202612/457371_475239_4115_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "가전 넘어 공조⋯ 삼성·LG, ‘HVAC 전담 조직’ 띄우고 내년 벼른다",
-      "url": "https://www.viva100.com/article/20261208500616",
-      "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/08/.cache/512/20261208500500.png?v=20261208140456"
+      "title": "건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=418900",
+      "img": "https://www.vegannews.co.kr/data/photos/20261250/art_1796749780057.jpg"
     },
     {
-      "title": "세탁기 돌리는 시간만 바꿨을 뿐인데…전기요금 돌려받는 방법",
-      "url": "https://www.wikitree.co.kr/articles/1181355",
-      "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208122456_8fdd5f66.jpg"
+      "title": "드럼세탁기 배수필터 청소 전 잔수 호스로 물 빼는 순서",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=418863",
+      "img": "https://www.vegannews.co.kr/data/photos/20261250/art_17967434861573.jpg"
     },
     {
-      "title": "[재계핫이슈] 삼성의 전방위 사업확장, 불안? 패권주의??",
-      "url": "https://www.pennmike.com/news/articleView.html?idxno=133780",
-      "img": "https://cdn.pennmike.com/news/thumbnail/202612/133780_180652_016_v150.jpg"
+      "title": "12월 2주 주요 제조업 전망",
+      "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964",
+      "img": "https://cdn.laborplus.co.kr/news/photo/202612/41964_75498_3358.jpg"
     },
     {
       "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
