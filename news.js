@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.08 (화) 00:29",
+  "updatedAt": "2026.12.08 (화) 14:04",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "반도체~우주산업…전남광주, 국가 전략산업 거점",
-          "desc": "삼성전자와 SK하이닉스의 반도체 생산공장(팹·Fab)이 들어서면 반도체 제조에 필요한 소재·부품·장비... 자동차·가전·석유화학·철강 등 전통 제조업에 의존해 온 전남광주가 산업구조 재편은 물론 청년인구 유출과...",
-          "src": "kwangju",
-          "date": "12/07",
-          "url": "http://www.kwangju.co.kr/article.php?aid=1796648400806106277",
-          "img": ""
+          "title": "가전 넘어 공조⋯ 삼성·LG, ‘HVAC 전담 조직’ 띄우고 내년 벼른다",
+          "desc": "기업별로는 삼성전자가 최근 단행한 조직개편을 통해 기존 생활가전 사업을 담당하던 DA사업부를 생활가전사업팀과 HVAC사업팀으로 재편했다. 기술 경쟁력을 높이고 미래 성장동력을 확보하기 위한 조치로...",
+          "src": "브릿지경제",
+          "date": "12/08",
+          "url": "https://www.viva100.com/article/20261208500616",
+          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/08/.cache/512/20261208500500.png?v=20261208140456"
         },
         {
-          "title": "한전 '스마트가전 캐시백' 시범사업에 11만 가구 가입...내년 봄 확대 추...",
-          "desc": "삼성전자·LG전자와 협력해 서비스 이용 편의성을 높이고, 안정적인 사업 운영을 위해 시스템도 보강할 예정이다. 한전 관계자는 \"세탁기와 건조기를 사용하는 시간을 낮 시간대로 옮기는 작은 실천이 재생에너지를 더...",
-          "src": "koreareport",
-          "date": "12/07",
-          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55638",
-          "img": "https://cdn.koreareport.co.kr/news/photo/202612/55638_59197_4056.jpg"
-        },
-        {
-          "title": "돈 모아 사려던 사람들 어쩌나...1년 만에 가격 25% 오른 '이것'",
-          "desc": "컴퓨터와 스마트폰 등 정보기술(IT) 기기뿐 아니라 냉장고와 세탁기, 소파, 식탁 등 가정에서 사용하는 주요... 전자업계에 따르면 삼성전자는 올해 1월에 이어 지난 7월에도 삼성전자서비스에 공급하는 수리용 자재비를...",
+          "title": "세탁기 돌리는 시간만 바꿨을 뿐인데…전기요금 돌려받는 방법",
+          "desc": "더 많은 가구가 참여할 수 있도록 삼성전자·LG전자와 협력해 서비스 이용 편의성을 개선하고 운영 시스템도 보강할 계획이다.한전 관계자는 \"세탁기와 건조기를 사용하는 시간을 낮 시간대로 옮기는 작은 실천이...",
           "src": "wikitree",
-          "date": "12/07",
-          "url": "https://www.wikitree.co.kr/articles/1181128",
-          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/07/202612071813288307.jpg"
+          "date": "12/08",
+          "url": "https://www.wikitree.co.kr/articles/1181355",
+          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208122456_8fdd5f66.jpg"
+        },
+        {
+          "title": "[재계핫이슈] 삼성의 전방위 사업확장, 불안? 패권주의??",
+          "desc": "냉장고 세탁기 등 생활가전 7조 444억원, TV PC 등 전자제품 5조215억원, 자동차 전장  2조8261억원, 냉난방 공조 2조1736억원으로 구성돼 있다. 냉난방 공조 분야 매출은 계속 큰 폭으로 증가하고 있다. 과거 오랫동안 삼성전자...",
+          "src": "pennmike",
+          "date": "12/08",
+          "url": "https://www.pennmike.com/news/articleView.html?idxno=133780",
+          "img": "https://cdn.pennmike.com/news/thumbnail/202612/133780_180652_016_v150.jpg"
         },
         {
           "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
@@ -60,6 +60,14 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "'만년 2위'의 반란, K5의 역사 [옛날신문보기]",
+          "desc": "기아 브랜드 역시 현대차에 밀려 국내 자동차 시장에서 2위라는 이미지가 강했다. 중형 세단 시장에서는 격차가 더욱 뚜렷했다. 그러나 K5가 판매 돌풍을 일으키며 쏘나타의 아성이 흔들렸다. K5는 2010년 5월...",
+          "src": "sisaon",
+          "date": "12/08",
+          "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206748",
+          "img": "https://cdn.sisaon.co.kr/news/photo/202612/206748_310337_5354.jpg"
+        },
         {
           "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
           "desc": "KCC글라스가 지난 2020년 흡수합병한 코리아오토글라스는 2001년 11월부터 현대차·기아 등에 자동차용 안전유리를 공급해 왔다. 2021년에는 현대차의 첫 전용 전기차인 아이오닉5에 자동차용 안전유리 전량을 공급했다....",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "12/04",
           "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769679",
           "img": "http://www.consumernews.co.kr/news/thumbnail/202612/769679_322133_345_v150.jpg"
-        },
-        {
-          "title": "[KG모빌리티 인사추적] 독립이사 이순남 부회장 발탁… 송기석 2년 연속...",
-          "desc": "2017년 말 기아자동차를 떠난 이 내정자는 이듬해부터 자동차산업 분석가로 활동했다. 기업과 자동차업계... 인하대학교 기계공학과를 졸업하고 1992년 현대자동차에 입사했다. 현대차에서 북미팀을 거쳐 유럽법인의...",
-          "src": "newsclaim",
-          "date": "12/03",
-          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085337",
-          "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3085337_128054_2652_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "삼성전자, 전력반도체 파운드리 속도 조절…메모리 역량 집중",
-          "desc": "반면 삼성전자의 실리콘카바이드 공정 증설을 기대했던 한국과 해외 소재·부품·장비 협력사는 단기 수주 공백에 직면할 가능성이 커졌다. 장비업계 관계자에 따르면 삼성전자에 추가 장비를 공급하기로 예정됐던...",
-          "src": "g-enews",
-          "date": "12/07",
-          "url": "https://www.g-enews.com/view.php?ud=202612071904492035fbbec65dfb_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120719055700083fbbec65dfb211211153121.jpg"
+          "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 목표...10월 계획보다 2600만...",
+          "desc": "JDM은 원청업체가 제품 기획·설계부터 부품 조달까지 주도적으로 참여하고, 협력사에 제조를 위탁하는 방식이다. 삼성전자는 원가 절감을 위해 중저가 일부 모델을 JDM 방식으로 생산해 왔다. 삼성전자의 첫...",
+          "src": "ZDNet코리아",
+          "date": "12/08",
+          "url": "https://n.news.naver.com/mnews/article/092/0002448687?sid=105",
+          "img": "https://image.zdnet.co.kr/2026/08/28/e9d8b84550a2d0889f6673dc45db7dde.png"
         },
         {
-          "title": "LG엔솔 전세계 공장 올스톱… 산업계 덮친 해킹發 공급망 공포",
-          "desc": "◇삼성·SK·현대차도 대응체계 가동… 정유·화학업계선 업무 시스템 노출삼성전자와 SK하이닉스 등은 이미... 특히 생산공장과 협력사 간 시스템이 긴밀하게 연결돼 있어 한 곳의 보안 사고가 부품 공급과 생산 일정에...",
-          "src": "asiatoday",
-          "date": "12/07",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002817",
-          "img": "https://img.asiatoday.co.kr/file/2026y/12m/08d/2026120801000549300028171.jpg"
+          "title": "[단독/MTN NOW]삼성전자 협력사 연합노조 만든다...공정 보상체계 요구",
+          "desc": "삼성전자의 소재·부품·장비 즉 소부장과 후공정 OSAT 협력사 노동자가 가입하는 연합노조가 생길 예정입니다.노조가 만들어지는 목적은 공정한 보상을 요구하기 위해서라는 분석이 나옵니다.전국금속노동조합...",
+          "src": "news",
+          "date": "12/08",
+          "url": "https://news.mtn.co.kr/article/2026120812054297094",
+          "img": "https://assets.mtn.co.kr/mtn/2026/12/YZZy8TNUjq2B2mEX/image/20261208_125224//12163-7fbd6-bb8f1-63577b.jpg"
         },
         {
-          "title": "한국 시장 매출 1억 달러 달성…에센코어, 차세대 메모리와 파트너십으...",
-          "desc": "특히 오버클럭 메모리 분야에서는 삼성전자와 SK하이닉스 등 글로벌 메모리 제조사의 제품을 넘어 국내... 에센코어는 제품 유통과 판매, 브랜드 마케팅 및 신규 시장 개척 등 다양한 분야에서 함께해 온 협력사들...",
-          "src": "kbench",
-          "date": "12/07",
-          "url": "https://kbench.com/?q=node/283958",
-          "img": ""
+          "title": "HBM 핵심부품 생산 늘리는 에이맥솔루션 오세현 아산시장 현장 소통",
+          "desc": "소재·부품 기업 현장을 오세현 아산시장이 직접 찾아 지원 방안을 모색했다. 7일 아산시에 따르면 오 시장은... 삼성전자와 삼성디스플레이 등 세계적인 기업과 우수한 협력사들이 동반 성장할 수 있는 기반이 갖춰져...",
+          "src": "gukjenews",
+          "date": "12/08",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775553",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3775553_3961665_3856.jpeg"
         },
         {
-          "title": "[사설] D램 공급가 고점에도 대비해야",
-          "desc": "삼성전자가 지난 3분기에 이어 4분기에도 D램 공급가격을 전 분기 대비 20% 안팎으로 추가 인상했다고 한다.... 글로벌 팹(공장) 투자 집중으로 소부장 공급망마저 병목을 겪는 상황에서 협력사의 체력을 키워주는 일은...",
-          "src": "전자신문",
-          "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/030/0003494176?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.d1a1255ef20c47e393c93eaa88121684_P1.jpg"
+          "title": "호남 반도체 클러스터, 경험있는 발전사와 함께 가야 한다",
+          "desc": "즉, 단순히 삼성전자. SK하이닉스의 공장을 유치하는 사업으로 접근하면 성공하기 어렵다. 핵심은 전력.... 즉 삼성. SK와 1차 협력사, 2차 협력사, 3차 협력사 그리고 지역 중견.중소기업으로 이어지는 공급망을 만들어야...",
+          "src": "electimes",
+          "date": "12/08",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=375798",
+          "img": "https://cdn.electimes.com/news/thumbnail/202612/375798_590021_39_v150.jpg"
         }
       ]
     },
@@ -205,12 +205,12 @@ window.NEWS_DATA = {
           "img": "http://www.opinionnews.co.kr/news/thumbnail/202611/146925_108629_5649_v150.jpg"
         },
         {
-          "title": "'K-배터리쇼 2026' “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
-          "desc": "원천 재료 배합과 세라믹 칩 제조 역량을 바탕으로 ▲온도 센서 ▲전장용 와이어링 하네스 ▲전압·온도 복합 감지 모듈 ▲박막형 필름히터(Film Heater) 등으로 제품군을 단계적으로 확장해 왔다. 이러한 소자 제조...",
-          "src": "digitalchosun",
-          "date": "09/11",
-          "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/09/11/2026091180166.html",
-          "img": "https://digitalchosun.dizzo.com/site/data/img_dir/2026/09/11/2026091180162_0.jpg"
+          "title": "리비안 전기차 공급망 기대…TCC스틸·포스코인터내셔널 '함박웃음'",
+          "desc": "에코캡은 자동차용 전선과 와이어링 하네스 등 전장 부품을 생산하며, 알멕은 전기차 배터리 케이스와 차체용 알루미늄 압출 소재를 공급한다. 전기차 경량화와 부품 수요 확대라는 성장 요인을 갖고 있지만, 원재료...",
+          "src": "핀포인트뉴스",
+          "date": "12/08",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511999",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511999_496358_2311_v150.jpg"
         }
       ]
     },
@@ -221,50 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "팔로알토네트웍스(PANW), 장전 484달러 돌파…양자 보안 수요에 신고가...",
-          "desc": "생성형 AI 확산도 사이버보안 업계의 사업 환경을 변화시키고 있다. 기업 내부에서 AI 서비스를 활용하는... 플랫폼 도입 실적, 신규 고객 확보 등이 꼽힌다. 특히 양자내성암호 전환과 AI 보안 기술에 대한 수요가 실제...",
-          "src": "jemin",
+          "title": "[잘먹잘살+]쿠팡·신세계百·롯데관광개발·아모레퍼시픽·현대홈쇼핑·...",
+          "desc": "참여 기업의 기술과 데이터를 활용해 산업별 AI 전환 모델을 개발하고, 제조 현장의 AI 도입과 성공 사례 확산을 지원한다. CJ제일제당은 얼라이언스의 11개 분과 중 'AI 팩토리 분과'에 합류한다고 8일 밝혔다. 지난 2일...",
+          "src": "비즈니스플러스",
           "date": "12/08",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=850731",
-          "img": "https://cdn.jemin.com/news/thumbnail/202612/850731_438319_1242_v150.jpg"
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121123",
+          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121123_123555_4619_v150.jpg"
         },
         {
-          "title": "KISA, 건설 현장 AI CCTV 성능평가 신설…검증된 물리보안 제품 도입 확...",
-          "desc": "CCTV 도입 시 KISA 성능시험을 통과한 제품을 우선 사용하기로 했다. 이에 따라 국내 AI 영상분석 및 지능형 CCTV 솔루션 기업들의 건설안전 시장 진출 기회도 확대될 것으로 기대된다. 특히 물리보안 기술의 활용 영역이...",
-          "src": "dailysecu",
+          "title": "CJ제일제당, 산업부 M.AX 얼라이언스 합류…식품공장에 AI 접목",
+          "desc": "향후 CJ제일제당은 AI 팩토리 적용 범위를 단계적으로 넓히고 식품 산업 전반으로 AI 기술 활용을 확대할 계획이다. 다른 산업의 기업·기관과 제조 현장의 AI 도입 경험을 공유하고 대기업과 중견·중소기업이 함께...",
+          "src": "kukinews",
           "date": "12/08",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210052",
-          "img": "https://cdn.dailysecu.com/news/photo/202612/210052_211159_1257.jpg"
-        },
-        {
-          "title": "美, AI 개발 제동… 암호해독 연구 제한·‘킬 스위치’ 논의",
-          "desc": "민간 기업의 암호학 연구 제한부터 비상 상황 시 AI 가동을 강제로 멈추는 ‘킬 스위치’ 도입까지 고강도 안전 규제 방안이 논의되고 있다. 6일(현지시간) 로이터통신에 따르면 미국 국가안보국(NSA)은 AI를 활용한 암호...",
-          "src": "kmib",
-          "date": "12/08",
-          "url": "https://n.news.naver.com/mnews/article/005/0001889793?sid=101",
+          "url": "https://www.kukinews.com/article/view/kuk202612080109",
           "img": ""
         },
         {
-          "title": "[중부내륙지역 발전전략 포럼] “균형성장 정책 강원도내 성장엔진 거점...",
-          "desc": "그러면서 서 국장은 “내 특화산업에 더 나아가 인공지능(AI)인 첨단기술을 접목해 강원지역을 ‘AI... 이와함께 서 국장은 특별자치도 위상에 걸맞은 자치권과 특례 활용의 중요성, 강원특별법 3차 개정을 통해 확보한...",
-          "src": "kwnews",
+          "title": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 심는다",
+          "desc": "또 엔비디아의 소형 AI 모듈 '젯슨 오린 NX'와 소프트웨어 기술 '쿠다 엑스'를 활용해 시맨틱 통신을... 운용과 AI 연산을 하나의 인프라에서 처리하는 등 GPU 도입 가능성을 검증한다. 한편, KT는 HD현대삼호와의...",
+          "src": "wowtv",
           "date": "12/08",
-          "url": "https://n.news.naver.com/mnews/article/087/0001236205?sid=102",
-          "img": "https://kbhvfnyo14945.edge.naverncp.com/data2/content/image/2026/12/05/.cache/512/20261205500430.jpg"
+          "url": "https://n.news.naver.com/mnews/article/215/0001275414?sid=105",
+          "img": "https://img.wowtv.co.kr/nrcs/production/images/20261208/20261208_17ec60550e7f443c8e8138df2ed3827b.jpg"
+        },
+        {
+          "title": "'모두의카드' 가입자 2500만명 목표… 통합환승요금제도 전국 확대",
+          "desc": "인공지능(AI)과 디지털트윈 기술을 활용해 이용자별 맞춤형 환승경로를 안내하는 미래형 환승센터도 도입한다. 별도의 결제 동작 없이 통과할 수 있는 교통결제시스템과 환승시설 자동제어 기술 등을 활용해...",
+          "src": "아주경제",
+          "date": "12/08",
+          "url": "https://www.ajunews.com/view/20261208133541507",
+          "img": "https://image.ajunews.com/content/image/2026/12/08/20261208133654745970.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "한전 '스마트가전 캐시백' 시범사업에 11만 가구 가입...내년 봄 확대 추...",
-      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55638",
-      "img": "https://cdn.koreareport.co.kr/news/photo/202612/55638_59197_4056.jpg"
+      "title": "가전 넘어 공조⋯ 삼성·LG, ‘HVAC 전담 조직’ 띄우고 내년 벼른다",
+      "url": "https://www.viva100.com/article/20261208500616",
+      "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/08/.cache/512/20261208500500.png?v=20261208140456"
     },
     {
-      "title": "돈 모아 사려던 사람들 어쩌나...1년 만에 가격 25% 오른 '이것'",
-      "url": "https://www.wikitree.co.kr/articles/1181128",
-      "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/07/202612071813288307.jpg"
+      "title": "세탁기 돌리는 시간만 바꿨을 뿐인데…전기요금 돌려받는 방법",
+      "url": "https://www.wikitree.co.kr/articles/1181355",
+      "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208122456_8fdd5f66.jpg"
+    },
+    {
+      "title": "[재계핫이슈] 삼성의 전방위 사업확장, 불안? 패권주의??",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=133780",
+      "img": "https://cdn.pennmike.com/news/thumbnail/202612/133780_180652_016_v150.jpg"
     },
     {
       "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
@@ -272,19 +277,14 @@ window.NEWS_DATA = {
       "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.aeec4bf1ea754b1cbe64ad9d7877e084_R.png"
     },
     {
+      "title": "'만년 2위'의 반란, K5의 역사 [옛날신문보기]",
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206748",
+      "img": "https://cdn.sisaon.co.kr/news/photo/202612/206748_310337_5354.jpg"
+    },
+    {
       "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
       "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733770",
       "img": "https://cdn.ebn.co.kr/news/thumbnail/202612/1733770_770491_2358_v150.jpg"
-    },
-    {
-      "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016480222?sid=101",
-      "img": "https://img4.yna.co.kr/photo/cms/2024/02/02/21/PCM20240202000221008_P4.jpg"
-    },
-    {
-      "title": "'삼성후자'라 놀림받던 삼성전기의 괄목상대…장덕현 대표 취임 후 삼성...",
-      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769679",
-      "img": "http://www.consumernews.co.kr/news/thumbnail/202612/769679_322133_345_v150.jpg"
     }
   ]
 };
