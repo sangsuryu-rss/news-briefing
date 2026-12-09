@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.09 (수) 13:49",
+  "updatedAt": "2026.12.10 (목) 06:08",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[뉴스+]이재용의 '탈(脫)반도체' 승부수…AI 냉각 시장 정조준",
-          "desc": "./사진=AI 생성 이미지 이재용 삼성전자 회장이 인수합병(M&A)을 통한 사업다각화에 속도를 내고 있다.... 반면 모바일경험(MX)·네트워크 사업의 영업이익은 8000억원에 그치고 영상디스플레이(VD)·생활가전 사업은...",
-          "src": "비즈니스플러스",
-          "date": "12/09",
-          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121191",
-          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121191_123694_3640_v150.jpg"
+          "title": "삼성, AI 냉각시장 공략 승부수… 미래 먹거리 발굴 박차",
+          "desc": "DX부문 주력 사업인 생활가전과 TV는 중국 업체의 맹추격과 시장 위축, 원재료값 상승으로 어려움을 겪고 있다. 삼성전자는 이를 돌파하기 위해 기존 사업의 경쟁력을 높이면서 로봇과 HVAC, 의료기기를 새로운...",
+          "src": "segye",
+          "date": "12/10",
+          "url": "https://n.news.naver.com/mnews/article/022/0004181987?sid=101",
+          "img": "https://www.segye.com/content/image/2026/12/09/20261209517887.jpg"
         },
         {
-          "title": "이스라엘 바이어 미팅서 들어본 한국 소비재·헬스케어 시장 반응",
-          "desc": "삼성전자는 2024년까지 당사를 통해 유통됐으나 이후 복수 유통 체제(Newpan, Machsanei Heshmal)로 전환했다.... 냉장고, 에어컨, 청소기, 세탁기, 식기세척기, 오븐 등 백색가전 전반에 걸쳐 한국 제조사와의 협력을...",
-          "src": "dream",
-          "date": "12/09",
-          "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=110&CONTENTS_NO=1&bbsGbn=245&bbsSn=245&pNttSn=245528",
-          "img": "https://dream.kotra.or.kr/type/news/img/layout/logo_navi.png"
+          "title": "獨기업 인수해 핵심부품 90% 국산화…로봇으로 로봇 만드는 시대 연 中",
+          "desc": "화웨이,폭스콘 등 전자제품 제조사는 물론이고 삼성전자 등에도 산업용 로봇을 공급하고 있다. 독일 반도체... 메이디는 징저우 세탁기 공장에 산업용 휴머노이드 로봇 ‘미로’(MIRO)를 투입해 품질검사와 설비 순찰...",
+          "src": "이데일리",
+          "date": "12/10",
+          "url": "https://n.news.naver.com/mnews/article/018/0006423078?sid=101",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121000061.jpg"
         },
         {
-          "title": "[속보] 삼성 멕시코 부가세 2019~2023년분 96억페소…국세청 \"이중과세 ...",
-          "desc": "케레타로 공장에서는 냉장고와 세탁기, 건조기를 하루 평균 1만6000대 생산해 연간 약 400만대를 인도하며, 이 가운데 20%가 멕시코 수요용이고 나머지 80%는 북미와 중남미로 수출된다. 삼성전자는 엑스판시온에 공간 조절...",
-          "src": "the-today",
+          "title": "롯데하이마트, 결혼 앞둔 언니도, 폰 바꾸는 동생도 하이마트로 가요~",
+          "desc": "대표 상품으로는 세탁기 25㎏ 건조기 15㎏을 결합한 'AI 워시콤보'를 380만원에 선보인다. 65형 'QNED evo TV'는... 삼성전자 갤럭시 S26 256GB 모델에는 연중 최대 수준의 구매 혜택을 제공한다. 구형 모델을 할인하는 모바일...",
+          "src": "매일경제",
           "date": "12/09",
-          "url": "https://www.the-today.com/news/articleView.html?idxno=94829",
-          "img": "https://cdn.the-today.com/news/photo/202612/94829_116331_1349.png"
+          "url": "https://n.news.naver.com/mnews/article/009/0005775558?sid=101",
+          "img": "https://pimg.mk.co.kr/news/cms/202612/10/20261210_01110305000003_L00.jpg"
         },
         {
           "title": "[특징주] 이랜시스, 삼성 휴머노이드 공급망 접촉 소식에 26%대 급등",
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "파버나인, 삼성 납품 AMR 기업에 로봇 부품 공급…신사업 본격화",
-          "desc": "올해 초 삼성전자에 물류 AMR을 공급한 바 있다. 파버나인은 ING로보틱스와 부품 형상과 가공 방식, 표면 품질... 금속 부품 협력사를 확보하는 데 어려움을 겪는 경우가 있다. 파버나인은 초기 주문 규모가 작더라도 후속...",
-          "src": "view",
-          "date": "12/09",
-          "url": "https://n.news.naver.com/mnews/article/277/0005854056?sid=101",
-          "img": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news_2026.png"
+          "title": "삼성·SK가 키운 반도체 생태계…해외기업 국내 투자 3배 급증",
+          "desc": "삼성전자와 SK하이닉스의 대규모 설비투자에 맞춰 글로벌 소재·부품·장비 기업들이 한국을 단순한 제품... 삼성전자와 SK하이닉스의 성장이 해외 자본 유입을 촉진하고, 국내 고용과 협력사 일감 확대, 반도체...",
+          "src": "뉴스핌",
+          "date": "12/10",
+          "url": "https://www.newspim.com/news/view/20261209000850",
+          "img": "https://img.newspim.com/news/2026/12/09/2612091439046660_t1.jpg"
         },
         {
-          "title": "파버나인, 삼성전자 납품 로봇기업에 부품 공급…로봇 신사업 본격화",
-          "desc": "로봇 부품 시장에 진출한다. 삼성전자에 자율이동로봇(AMR)을 납품한 기업과 부품 공급 거래를 시작한 데... 글로벌 전자제품 위탁생산(EMS) 기업 드림텍을 생산 거점으로 활용해 관계사 및 협력사로 로봇 공급망을...",
-          "src": "이데일리",
-          "date": "12/09",
-          "url": "https://n.news.naver.com/mnews/article/018/0006422595?sid=101",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26120900553.jpg"
+          "title": "[스타트UP] 큐심플러스, 양자통신망 설계부터 운영까지…33조 양자인터...",
+          "desc": "삼성전자에서 4G 기술을 개발하고 LG전자에서 5G 표준과 6G 선행기술을 연구한 노 대표는 양자통신 분야로... 올해에는 KT가 주관하는 국가 양자 테스트베드 사업의 총괄협력사로 참여해 여러 기업의 장비를 연결하고 실제...",
+          "src": "조선일보",
+          "date": "12/10",
+          "url": "https://n.news.naver.com/mnews/article/366/0001210613?sid=101",
+          "img": "https://biz.chosun.com/resizer/v2/6OZ6Z7RMXZFXXA2YR4BCD2YJ4E.png?auth=bdd55da24f0164f4a5c8f1dcef2e5a83476e49fdc9cc9f2efaa6f94399c2f1da&width=933&height=489&smart=true"
         },
         {
-          "title": "파버나인, '삼성 납품' ING로보틱스에 로봇 부품 공급… 사업 확대",
-          "desc": "초 삼성전자에 물류 AMR을 공급했다. 파버나인은 ING로보틱스와 부품 형상, 가공 방식, 표면 품질을 협의하며... 금속 부품 협력사를 찾기 어려운 로봇 기업 수요를 공략하고 있으며, ING로보틱스 공급이 첫 성과라고...",
-          "src": "머니투데이",
+          "title": "[창간기획] “반도체 호황 먼 나라 얘기”… 협력사·골목상권은 ‘칼바...",
+          "desc": "삼성전자 DS부문과 SK하이닉스의 올 3분기 영업이익률은 각각 72.4%, 79.7%였다. 괴리의 배경에는 납품 구조가 있다. 납품할 때마다 계약서를 새로 쓰지 않고 기본 계약을 체결한 상태에서 고객사 발주에 따라 소재·부품을...",
+          "src": "kmib",
           "date": "12/09",
-          "url": "https://n.news.naver.com/mnews/article/008/0005452744?sid=101",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120910055332267_1.jpg"
+          "url": "https://n.news.naver.com/mnews/article/005/0001890310?sid=101",
+          "img": ""
         },
         {
-          "title": "실적 차별화 속 로봇 관련주 순환매…에이엘로봇·이랜시스 상승 탄력 ...",
-          "desc": "삼성전자와 LG전자 등 국내 주요 대기업이 로봇을 미래 성장 사업으로 육성하는 점도 테마에 힘을 보태고... 대기업이 로봇 사업에 투자하거나 관련 기업과 협력한다고 해서 모든 협력사의 매출이 즉시 늘어나는 것은...",
-          "src": "핀포인트뉴스",
+          "title": "(기고) 메가프로젝트와 중소기업",
+          "desc": "삼전닉스의 영업이익률이 70%대지만 협력사의 영업이익률은 10%대에 그치고 있어서다. 메가프로젝트가 로마의... 삼성전자 영통사업장에는 본사 직원과 실증연구를 함께 수행하는 협력업체 직원들이 많다. 한 사업장에서...",
+          "src": "gukjenews",
           "date": "12/09",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512417",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/512417_496775_317_v150.jpg"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777405",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3777405_3963791_2259.jpg"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "신영증권 \"M83, 네이버향 630억 계약 내년 매출 반영…AI 도입에 본업도...",
-          "desc": "지금은 연구개발 자회사 디블라트의 AI 영상 생성 기술을 활용해 촬영 전에 실제 영상에 가까운 장면을 만들 수 있다. 제작진이 결과물을 미리 확인하면서 촬영 후 수정 작업이 줄고 제작 기간도 짧아졌다는 분석이다....",
-          "src": "팝콘뉴스",
-          "date": "12/09",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=143418",
-          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/143418_170579_4757_v150.jpg"
+          "title": "의사 71%, 생성형 AI 활용…책임 인식 변화",
+          "desc": "의료AI를 정식 도입했다는 응답은 12.2%였으며 시범 운영을 포함하면 25%에 육박했다. 주로 영상 분야 AI와... 있어야 AI를 안전하게 활용할 수 있다”고 말했다. 그는 아울러 “기술 발전 혜택이 특정 대상에게만...",
+          "src": "dailymedi",
+          "date": "12/10",
+          "url": "https://dailymedi.com/news/news_view.php?wr_id=943525",
+          "img": "https://dailymedi.com/data/news_file/sns/thumb-3555379609_QoTR29AU_043d118fc0a823142169171c07a3b2160ead320b_800x400.jpg"
         },
         {
-          "title": "충남 청양군 \"AI로 농촌지도 바꾼다\" 청양군농업기술센터, 전국 AX 아이...",
-          "desc": "군 농업기술센터 소속 도홍인 농촌지도사는 지난 8일 농촌진흥청 농업과학도서관에서 열린 '2026년 AI 이삭이·ASTIS 활용 경진대회' AX(AI 전환) 아이디어 개인 부문에서 대상(농촌진흥청장상)을 차지했다. 이번 경진대회는...",
-          "src": "ccdn",
-          "date": "12/09",
-          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116452",
-          "img": "https://cdn.ccdn.co.kr/news/thumbnail/202612/1116452_630034_4513_v150.jpg"
+          "title": "중동 ‘AI 특수’ 잡아라… 두바이서 수주전 나선 엔비디아·AMD·인텔",
+          "desc": "제품을 도입하려는 의지가 강하다”며 “자체 AI 산업을 육성하고 AI 주권을 확보하려 하기 때문”이라고... 선임 기술영업 솔루션 아키텍트는 “이 지역의 기업과 정부 기관 등이 AI를 활용해 업무를 개선하고...",
+          "src": "조선일보",
+          "date": "12/10",
+          "url": "https://n.news.naver.com/mnews/article/366/0001210625?sid=105",
+          "img": "https://biz.chosun.com/resizer/v2/WWKUBWPB55ETNMLLM2RZP33CIM.jpg?auth=1d179adcd804e30dd5a406ab6de2f648c62ffbcbaaa09216a25ec36b7bacb047&width=1200&height=630&smart=true"
         },
         {
-          "title": "통학로 안전 파수꾼 '스마트폴' 구축 눈길",
-          "desc": "[사진=서울시] 2020년 스마트폴 도입 이후 서울 전역에 총 1091기의 스마트폴이 설치된 것으로 파악됐다.... 인공지능(AI)·사물인터넷(IoT) 등 최신 디지털 기술과의 연계를 강화해 △위험상황 자동 감지 및 신속 대응...",
-          "src": "koit",
-          "date": "12/09",
-          "url": "https://www.koit.co.kr/news/articleView.html?idxno=210353",
-          "img": "https://cdn.koit.co.kr/news/photo/202612/210353_100247_5531.png"
+          "title": "[AI발 암호해독 공포] ⑦해독 우위 막아라...속도전 내몰린 양자 개발",
+          "desc": "디지털 경제는 암호기술이라는 보이지 않는 신뢰의 토대 위에 세워져 있다. 은행간 자금 이체와 증권 거래... 인공지능(AI)을 활용한 해킹이 잇따르면서 적대 세력이 지금 빼낸 암호화 정보를 양자컴퓨터 완성 뒤 해독하려...",
+          "src": "뉴스핌",
+          "date": "12/10",
+          "url": "https://www.newspim.com/news/view/20261209000884",
+          "img": "https://img.newspim.com/news/2026/12/09/2612090303403592_389_tc.jpg"
         },
         {
-          "title": "충남 홍성군, AI로 잇는 스마트 치매 돌봄… 공백 줄이고 일상 안전 지킨...",
-          "desc": "군 치매안심센터는 기존의 조기검진과 등록관리 중심 서비스에서 한 걸음 더 나아가, 첨단기술을 활용한... 군 치매안심센터는 앞으로도 빠르게 발전하는 AI·디지털 기술을 치매관리 현장에 적극 도입해 지역사회 치매...",
-          "src": "ccdn",
-          "date": "12/09",
-          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116458",
-          "img": "https://cdn.ccdn.co.kr/news/thumbnail/202612/1116458_630040_4517_v150.jpg"
+          "title": "데이터센터 냉각시장 2.6배로…삼성은 M&A·LG는 자체기술",
+          "desc": "고성능 AI 반도체 도입으로 데이터센터의 발열 관리가 핵심 인프라로 부상하자 삼성전자와 LG전자의 시장... LG전자는 수십년간 축적한 냉난방공조 기술력을 바탕으로 자체 기술을 고도화하고 있다. 10일 시장조사업체...",
+          "src": "연합뉴스",
+          "date": "12/10",
+          "url": "https://n.news.naver.com/mnews/article/001/0016490202?sid=101",
+          "img": "https://img6.yna.co.kr/photo/cms/2021/07/09/03/PCM20210709000003990_P4.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[뉴스+]이재용의 '탈(脫)반도체' 승부수…AI 냉각 시장 정조준",
-      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121191",
-      "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121191_123694_3640_v150.jpg"
+      "title": "삼성, AI 냉각시장 공략 승부수… 미래 먹거리 발굴 박차",
+      "url": "https://n.news.naver.com/mnews/article/022/0004181987?sid=101",
+      "img": "https://www.segye.com/content/image/2026/12/09/20261209517887.jpg"
     },
     {
-      "title": "이스라엘 바이어 미팅서 들어본 한국 소비재·헬스케어 시장 반응",
-      "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=110&CONTENTS_NO=1&bbsGbn=245&bbsSn=245&pNttSn=245528",
-      "img": "https://dream.kotra.or.kr/type/news/img/layout/logo_navi.png"
+      "title": "獨기업 인수해 핵심부품 90% 국산화…로봇으로 로봇 만드는 시대 연 中",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423078?sid=101",
+      "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121000061.jpg"
     },
     {
-      "title": "[속보] 삼성 멕시코 부가세 2019~2023년분 96억페소…국세청 \"이중과세 ...",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=94829",
-      "img": "https://cdn.the-today.com/news/photo/202612/94829_116331_1349.png"
+      "title": "롯데하이마트, 결혼 앞둔 언니도, 폰 바꾸는 동생도 하이마트로 가요~",
+      "url": "https://n.news.naver.com/mnews/article/009/0005775558?sid=101",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/10/20261210_01110305000003_L00.jpg"
     },
     {
       "title": "[특징주] 이랜시스, 삼성 휴머노이드 공급망 접촉 소식에 26%대 급등",
