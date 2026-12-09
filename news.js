@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.09 (수) 03:34",
+  "updatedAt": "2026.12.09 (수) 13:49",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인",
-          "desc": "추가 건조 기능을 살펴볼 수 있다. 필터를 물로 씻었다면 물기가 완전히 마른 뒤 다시 장착해야 한다. 삼성전자서비스는 젖은 필터를 사용하면 건조 성능이 떨어질 수 있다고 안내하고, LG전자도 물 세척 후 충분히 말리도록...",
-          "src": "vegannews",
+          "title": "[뉴스+]이재용의 '탈(脫)반도체' 승부수…AI 냉각 시장 정조준",
+          "desc": "./사진=AI 생성 이미지 이재용 삼성전자 회장이 인수합병(M&A)을 통한 사업다각화에 속도를 내고 있다.... 반면 모바일경험(MX)·네트워크 사업의 영업이익은 8000억원에 그치고 영상디스플레이(VD)·생활가전 사업은...",
+          "src": "비즈니스플러스",
           "date": "12/09",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=418900",
-          "img": "https://www.vegannews.co.kr/data/photos/20261250/art_1796749780057.jpg"
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121191",
+          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121191_123694_3640_v150.jpg"
         },
         {
-          "title": "드럼세탁기 배수필터 청소 전 잔수 호스로 물 빼는 순서",
-          "desc": "드럼세탁기 배수필터를 열기 전 잔수 제거 호스로 물을 먼저 빼면 필터를 분리할 때 물이 바닥으로 쏟아지는... 삼성전자서비스와 LG전자 고객지원 자료에 따르면 배수필터를 제대로 잠그지 않거나 마개를 덜 끼우면 누수가...",
-          "src": "vegannews",
+          "title": "이스라엘 바이어 미팅서 들어본 한국 소비재·헬스케어 시장 반응",
+          "desc": "삼성전자는 2024년까지 당사를 통해 유통됐으나 이후 복수 유통 체제(Newpan, Machsanei Heshmal)로 전환했다.... 냉장고, 에어컨, 청소기, 세탁기, 식기세척기, 오븐 등 백색가전 전반에 걸쳐 한국 제조사와의 협력을...",
+          "src": "dream",
           "date": "12/09",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=418863",
-          "img": "https://www.vegannews.co.kr/data/photos/20261250/art_17967434861573.jpg"
+          "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=110&CONTENTS_NO=1&bbsGbn=245&bbsSn=245&pNttSn=245528",
+          "img": "https://dream.kotra.or.kr/type/news/img/layout/logo_navi.png"
         },
         {
-          "title": "12월 2주 주요 제조업 전망",
-          "desc": "자동차부품, 가전제품 등 하류재(다운스트림) 제품까지 적용 대상을 넓히기 위해 법안을 개정하고 있어... 전 삼성전자 부사장, 과학기술수석에 전용주 전 SK하이닉스 상무를 임명했다고 밝힘. 삼성전자와...",
-          "src": "laborplus",
-          "date": "12/08",
-          "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964",
-          "img": "https://cdn.laborplus.co.kr/news/photo/202612/41964_75498_3358.jpg"
+          "title": "[속보] 삼성 멕시코 부가세 2019~2023년분 96억페소…국세청 \"이중과세 ...",
+          "desc": "케레타로 공장에서는 냉장고와 세탁기, 건조기를 하루 평균 1만6000대 생산해 연간 약 400만대를 인도하며, 이 가운데 20%가 멕시코 수요용이고 나머지 80%는 북미와 중남미로 수출된다. 삼성전자는 엑스판시온에 공간 조절...",
+          "src": "the-today",
+          "date": "12/09",
+          "url": "https://www.the-today.com/news/articleView.html?idxno=94829",
+          "img": "https://cdn.the-today.com/news/photo/202612/94829_116331_1349.png"
         },
         {
-          "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
-          "desc": "TV와 로봇청소기를 중심으로 세를 불려온 중국 업체들은 이제 냉장고와 전기밥솥, 공기청정기 등 주방·생활가전으로까지 전선을 넓히고 있다. 삼성전자와 LG전자는 물론 쿠쿠, 코웨이, 앳홈(미닉스) 등 국내 중견...",
-          "src": "매일경제",
-          "date": "12/07",
-          "url": "https://n.news.naver.com/mnews/article/009/0005774385?sid=101",
-          "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.aeec4bf1ea754b1cbe64ad9d7877e084_R.png"
+          "title": "[특징주] 이랜시스, 삼성 휴머노이드 공급망 접촉 소식에 26%대 급등",
+          "desc": "지난 8일 업계 보도에 따르면 삼성전자는 지난 7월 로봇경험(RX)사업추진실을 신설하고 내년 1월 미국... 법인에서는 청소기 부품과 비데용 필터 등을 제조하고 있다. 올해 3분기 본사 별도 기준 매출액은 479억1600만원...",
+          "src": "widedaily",
+          "date": "12/09",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=306002",
+          "img": "https://cdn.widedaily.com/news/thumbnail/202612/306002_313388_5314_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "갤럭시 생태계 넓히는 삼성전자 … 구글과 AI 안경 시장 출사표",
-          "desc": "인텔리전트 아이웨어는 카메라와 스피커, 마이크, 배터리 등 주요 부품을 약 41g의 가벼운 프레임에 집약했다.... 삼성전자가 두 브랜드를 협력사로 선택한 배경에는 목표 고객층과 브랜드 인지도, 기존 유통망이 있다. 제품...",
-          "src": "biz",
+          "title": "파버나인, 삼성 납품 AMR 기업에 로봇 부품 공급…신사업 본격화",
+          "desc": "올해 초 삼성전자에 물류 AMR을 공급한 바 있다. 파버나인은 ING로보틱스와 부품 형상과 가공 방식, 표면 품질... 금속 부품 협력사를 확보하는 데 어려움을 겪는 경우가 있다. 파버나인은 초기 주문 규모가 작더라도 후속...",
+          "src": "view",
           "date": "12/09",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850231.html",
-          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/08/2026120850231_0.jpg?u=20261209000000"
+          "url": "https://n.news.naver.com/mnews/article/277/0005854056?sid=101",
+          "img": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news_2026.png"
         },
         {
-          "title": "삼성전자, 첫 'AI 안경' 출시⋯실시간 통역에 회의 요약까지[현장]",
-          "desc": "삼성전자는 부품 소형화 기술을 바탕으로 약 41그램(g)의 안경에 카메라와 스피커, 마이크, 배터리 등을... 사전 판매 과정에서 조기 품절됐다. 다만 구체적인 판매 물량과 협력사 간 수익 배분 구조는 공개하지 않았다.",
-          "src": "아이뉴스24",
+          "title": "파버나인, 삼성전자 납품 로봇기업에 부품 공급…로봇 신사업 본격화",
+          "desc": "로봇 부품 시장에 진출한다. 삼성전자에 자율이동로봇(AMR)을 납품한 기업과 부품 공급 거래를 시작한 데... 글로벌 전자제품 위탁생산(EMS) 기업 드림텍을 생산 거점으로 활용해 관계사 및 협력사로 로봇 공급망을...",
+          "src": "이데일리",
           "date": "12/09",
-          "url": "https://n.news.naver.com/mnews/article/031/0001082323?sid=105",
-          "img": "https://image.inews24.com/v1/831b2276e68abd.jpg"
+          "url": "https://n.news.naver.com/mnews/article/018/0006422595?sid=101",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26120900553.jpg"
         },
         {
-          "title": "LG엔솔 사태 ‘남 일 아니다’…삼성·SK 보안 총점검",
-          "desc": "보안에 대한 투자는 비용이 아니라 투자라고 생각하고, 삼성전자나 하이닉스는 한국 수출의 50%를 차지하기... 상생 보안 프로그램을 통해 주요 소재·부품·장비, 소부장 협력사의 보안 취약점까지 점검하고 있습니다....",
-          "src": "서울경제TV",
-          "date": "12/08",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612080167",
-          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/08/sentv20261208000256.jpg"
+          "title": "파버나인, '삼성 납품' ING로보틱스에 로봇 부품 공급… 사업 확대",
+          "desc": "초 삼성전자에 물류 AMR을 공급했다. 파버나인은 ING로보틱스와 부품 형상, 가공 방식, 표면 품질을 협의하며... 금속 부품 협력사를 찾기 어려운 로봇 기업 수요를 공략하고 있으며, ING로보틱스 공급이 첫 성과라고...",
+          "src": "머니투데이",
+          "date": "12/09",
+          "url": "https://n.news.naver.com/mnews/article/008/0005452744?sid=101",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120910055332267_1.jpg"
         },
         {
-          "title": "[기획] 랜섬웨어 피해 77% 급증… K-제조업, 해킹 놀이터 됐다",
-          "desc": "하지만 제조업은 생산시설이 셧다운되면 당장의 매출 손실은 물론, 협력사 등 생태계 전반에 영향을... 각 사가 KISA에 제출한 지난해 말 기준 정보보호 공시에 따르면 삼성전자·SK하이닉스·현대자동차 등의 IT 인력...",
-          "src": "디지털타임스",
-          "date": "12/08",
-          "url": "https://n.news.naver.com/mnews/article/029/0003063495?sid=101",
-          "img": "https://wimg.dt.co.kr/news/cms/2026/12/08/news-p.v1.20261208.162fd9b229ef4607878ae6cc068f0ef9_R.png"
+          "title": "실적 차별화 속 로봇 관련주 순환매…에이엘로봇·이랜시스 상승 탄력 ...",
+          "desc": "삼성전자와 LG전자 등 국내 주요 대기업이 로봇을 미래 성장 사업으로 육성하는 점도 테마에 힘을 보태고... 대기업이 로봇 사업에 투자하거나 관련 기업과 협력한다고 해서 모든 협력사의 매출이 즉시 늘어나는 것은...",
+          "src": "핀포인트뉴스",
+          "date": "12/09",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512417",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/512417_496775_317_v150.jpg"
         }
       ]
     },
@@ -205,12 +205,12 @@ window.NEWS_DATA = {
           "img": "http://www.opinionnews.co.kr/news/thumbnail/202611/146925_108629_5649_v150.jpg"
         },
         {
-          "title": "리비안 전기차 공급망 기대…TCC스틸·포스코인터내셔널 '함박웃음'",
-          "desc": "에코캡은 자동차용 전선과 와이어링 하네스 등 전장 부품을 생산하며, 알멕은 전기차 배터리 케이스와 차체용 알루미늄 압출 소재를 공급한다. 전기차 경량화와 부품 수요 확대라는 성장 요인을 갖고 있지만, 원재료...",
-          "src": "핀포인트뉴스",
-          "date": "12/08",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511999",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/511999_496358_2311_v150.jpg"
+          "title": "'K-배터리쇼 2026' “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
+          "desc": "원천 재료 배합과 세라믹 칩 제조 역량을 바탕으로 ▲온도 센서 ▲전장용 와이어링 하네스 ▲전압·온도 복합 감지 모듈 ▲박막형 필름히터(Film Heater) 등으로 제품군을 단계적으로 확장해 왔다. 이러한 소자 제조...",
+          "src": "digitalchosun",
+          "date": "09/11",
+          "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/09/11/2026091180166.html",
+          "img": "https://digitalchosun.dizzo.com/site/data/img_dir/2026/09/11/2026091180162_0.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "비트코인 개발진, 양자·암호해독 위협 대응 암호체계 개편안 제시",
-          "desc": "비트코인 개발진은 \"P-521 역시 향후 양자컴퓨터나 기존 컴퓨터를 활용한 암호해독 기술의 발전으로 안전성을 잃을 수 있다\"라며 \"만약의 경우를 대비해 새로운 암호체계를 도입하는 데 그치지 않고, 추가적인...",
-          "src": "khgames",
+          "title": "신영증권 \"M83, 네이버향 630억 계약 내년 매출 반영…AI 도입에 본업도...",
+          "desc": "지금은 연구개발 자회사 디블라트의 AI 영상 생성 기술을 활용해 촬영 전에 실제 영상에 가까운 장면을 만들 수 있다. 제작진이 결과물을 미리 확인하면서 촬영 후 수정 작업이 줄고 제작 기간도 짧아졌다는 분석이다....",
+          "src": "팝콘뉴스",
           "date": "12/09",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311183",
-          "img": "https://cdn.khgames.co.kr/news/photo/202612/311183_320092_1647.jpg"
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=143418",
+          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/143418_170579_4757_v150.jpg"
         },
         {
-          "title": "이더리움 설립자, \"네트워크 검증 암호기술 안전성 약화\"",
-          "desc": "(Open AI)는 현지시간으로 지난 12월 5일 개발 중인 인공지능 모델을 활용해 일부 인터넷 암호기술의 취약점을... 개발진은 향후 양자컴퓨터와 새로운 암호 분석 공격에 대응할 수 있도록 해시 기반 암호기술을 도입하는...",
-          "src": "khgames",
+          "title": "충남 청양군 \"AI로 농촌지도 바꾼다\" 청양군농업기술센터, 전국 AX 아이...",
+          "desc": "군 농업기술센터 소속 도홍인 농촌지도사는 지난 8일 농촌진흥청 농업과학도서관에서 열린 '2026년 AI 이삭이·ASTIS 활용 경진대회' AX(AI 전환) 아이디어 개인 부문에서 대상(농촌진흥청장상)을 차지했다. 이번 경진대회는...",
+          "src": "ccdn",
           "date": "12/09",
-          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311182",
-          "img": "https://cdn.khgames.co.kr/news/photo/202612/311182_320090_711.jpg"
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116452",
+          "img": "https://cdn.ccdn.co.kr/news/thumbnail/202612/1116452_630034_4513_v150.jpg"
         },
         {
-          "title": "캔바, 차세대 크리에이티브 AI '코라' 공개",
-          "desc": "전반에서 활용할 수 있다. 코라는 아이디어를 완성된 결과물로 구현할 수 있도록 설계됐다. 프로젝트의 초기... 재정비하고 기술 아키텍처를 재설계하는 한편 AI로 창작하는 방식도 새롭게 구상했다. 그 결과 처리 속도와...",
-          "src": "datanet",
+          "title": "통학로 안전 파수꾼 '스마트폴' 구축 눈길",
+          "desc": "[사진=서울시] 2020년 스마트폴 도입 이후 서울 전역에 총 1091기의 스마트폴이 설치된 것으로 파악됐다.... 인공지능(AI)·사물인터넷(IoT) 등 최신 디지털 기술과의 연계를 강화해 △위험상황 자동 감지 및 신속 대응...",
+          "src": "koit",
           "date": "12/09",
-          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301037",
-          "img": "https://cdn.datanet.co.kr/news/photo/202612/301037_201008_3026.png"
+          "url": "https://www.koit.co.kr/news/articleView.html?idxno=210353",
+          "img": "https://cdn.koit.co.kr/news/photo/202612/210353_100247_5531.png"
         },
         {
-          "title": "민간 첨단기술에 '국방 인증'…K-방산 진입 문턱 낮춘다",
-          "desc": "제품의 도입을 검토할 때 인증 결과를 활용할 수 있도록 하겠다는 뜻을 밝혔다. 최근 AI와 우주, 반도체 등 민간 주도의 기술 혁신이 미래 전장의 변화를 이끌고 있다. 국방첨단인증이 실효성을 확보하려면 인증에 그치지...",
-          "src": "goodmorningcc",
+          "title": "충남 홍성군, AI로 잇는 스마트 치매 돌봄… 공백 줄이고 일상 안전 지킨...",
+          "desc": "군 치매안심센터는 기존의 조기검진과 등록관리 중심 서비스에서 한 걸음 더 나아가, 첨단기술을 활용한... 군 치매안심센터는 앞으로도 빠르게 발전하는 AI·디지털 기술을 치매관리 현장에 적극 도입해 지역사회 치매...",
+          "src": "ccdn",
           "date": "12/09",
-          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457371",
-          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202612/457371_475239_4115_v150.jpg"
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116458",
+          "img": "https://cdn.ccdn.co.kr/news/thumbnail/202612/1116458_630040_4517_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "건조기 필터 청소했는데 덜 마르면 빨래 두께부터 확인",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=418900",
-      "img": "https://www.vegannews.co.kr/data/photos/20261250/art_1796749780057.jpg"
+      "title": "[뉴스+]이재용의 '탈(脫)반도체' 승부수…AI 냉각 시장 정조준",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121191",
+      "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121191_123694_3640_v150.jpg"
     },
     {
-      "title": "드럼세탁기 배수필터 청소 전 잔수 호스로 물 빼는 순서",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=418863",
-      "img": "https://www.vegannews.co.kr/data/photos/20261250/art_17967434861573.jpg"
+      "title": "이스라엘 바이어 미팅서 들어본 한국 소비재·헬스케어 시장 반응",
+      "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=110&CONTENTS_NO=1&bbsGbn=245&bbsSn=245&pNttSn=245528",
+      "img": "https://dream.kotra.or.kr/type/news/img/layout/logo_navi.png"
     },
     {
-      "title": "12월 2주 주요 제조업 전망",
-      "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964",
-      "img": "https://cdn.laborplus.co.kr/news/photo/202612/41964_75498_3358.jpg"
+      "title": "[속보] 삼성 멕시코 부가세 2019~2023년분 96억페소…국세청 \"이중과세 ...",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=94829",
+      "img": "https://cdn.the-today.com/news/photo/202612/94829_116331_1349.png"
     },
     {
-      "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도...",
-      "url": "https://n.news.naver.com/mnews/article/009/0005774385?sid=101",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.aeec4bf1ea754b1cbe64ad9d7877e084_R.png"
+      "title": "[특징주] 이랜시스, 삼성 휴머노이드 공급망 접촉 소식에 26%대 급등",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306002",
+      "img": "https://cdn.widedaily.com/news/thumbnail/202612/306002_313388_5314_v150.jpg"
     },
     {
       "title": "'만년 2위'의 반란, K5의 역사 [옛날신문보기]",
