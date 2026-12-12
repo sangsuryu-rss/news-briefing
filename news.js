@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.12 (토) 08:36",
+  "updatedAt": "2026.12.12 (토) 23:51",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보...",
-          "desc": "세종 신공장 자산 반영과 함께 삼성전자가 내년 1월 'CES 2027'에서 휴머노이드 공개를 추진하고, 내년 하반기 가전·반도체 생산라인에 시범 투입할 예정인 점도 기대감을 높이는 대목이다. 이상수 iM증권 연구원은...",
-          "src": "한국경제",
+          "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
+          "desc": "삼성전자는 케레타로와 티후아나에서 생활가전과 TV를 생산하고 있으며 LG전자도 몬테레이와 레이노사 등에 생산시설을 운영하고 있다. 포스코는 알타미라에 연간 90만톤 규모의 도금강판 생산시설을 갖추고...",
+          "src": "sateconomy",
           "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/015/0005364957?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/99.44947854.1.jpg"
+          "url": "http://sateconomy.co.kr/news/view/1065614536546277",
+          "img": "http://sateconomy.co.kr/news/data/20261212/p1065614536546277_347_thum.png"
         },
         {
-          "title": "휴머노이드 내놓는 삼성전자…현대차와 어떻게 다를까[주末머니]",
-          "desc": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 가전·정보기술 전시회 'CES 2027'에서 자체 개발한 휴머노이드(인간형 로봇)를 처음 공개할 전망이다. 올해 CES에서 보스턴다이내믹스를 통해 휴머노이드 '아틀라스'를...",
-          "src": "view",
+          "title": "게이밍 PC용 CPU 'AMD 라이젠 7 9800X3D'... PC사랑과 컴퓨존 함께하는 12...",
+          "desc": "판매가: 행사가 담당MD: 김시현 모니터 삼성전자 에센셜 모니터 (LS24F330) 100Hz 삼성전자 에센셜... 판매가: 행사가 담당MD: 박규현 로봇청소기 로보락 Qrevo Edge 2 로보락 Qrevo Edge 2는 진공 흡입과 회전형...",
+          "src": "ilovepc",
           "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/277/0005855437?sid=101",
-          "img": "https://cphoto.asiae.co.kr/listimglink/1/2026121015381642101_1796884697.png"
+          "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61648",
+          "img": "https://www.ilovepc.co.kr/news/thumbnail/202612/61648_171744_4448_v150.jpg"
+        },
+        {
+          "title": "삼성 '녹스'·LG '쉴드', AI 가전 보안 경쟁 본격화",
+          "desc": "삼성전자는 2015년 스마트TV에 자체 보안 플랫폼 '삼성 녹스'를 처음 적용한 뒤 2018년 생활가전으로 넓혔다. 최근에는 연결 기기끼리 보안 상태를 서로 점검하는 '녹스 매트릭스'를 냉장고·세탁기·에어컨 등에...",
+          "src": "서울경제TV",
+          "date": "12/12",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612120020",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/12/sentv20261212000021.png"
         },
         {
           "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
-          "desc": "강화하면서 삼성전자(005930)와 LG전자(066570)도 자체 보안 기술 고도화와 국제 규제 대응 역량 확보에... 세탁기, 로봇청소기 등도 적용 대상에 포함될 수 있다. 제조사는 제품 설계·개발 단계부터 사이버 보안 위험을...",
+          "desc": "강화하면서 삼성전자(005930)와 LG전자(066570)도 자체 보안 기술 고도화와 국제 규제 대응 역량 확보에... 냉장고·세탁기·건조기·에어컨 등 생활가전에 확대 적용하고 있다. 비밀번호와 암호화 키 등 민감한 정보를...",
           "src": "뉴스1",
           "date": "12/12",
           "url": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101",
           "img": "https://i3n.news1.kr/system/photos/2026/10/23/8175217/high.jpg"
-        },
-        {
-          "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CE...",
-          "desc": "삼성전자의 강점은 TV부터 냉장고, 세탁기, 에어컨, 스마트폰까지 폭넓은 제품군을 자체 플랫폼 'SmartThings(스마트싱스)'로 연결할 수 있다는 점이다. 올해 CES에서는 냉장고 내부 식재료를 인식해 조리법을...",
-          "src": "뉴시스",
-          "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/003/0014379234?sid=101",
-          "img": "https://img1.newsis.com/2026/01/08/NISI20260108_0021119932_web.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "[칩톡]\"박리다매인 줄 알았는데\"…삼성·SK가 떼어준 일감에 '귀한 몸' ...",
-          "desc": "삼성전자와 SK하이닉스가 고대역폭메모리(HBM)와 최선단 공정에 설비와 인력을 집중하면서, 그동안 저수익... 전체 메모리 생산량 증가에 외주화율 상승, 고용량 서버용 제품 확대가 맞물리며 국내 후공정 협력사들의...",
-          "src": "view",
+          "title": "[CEO 위클리] 기업 규제 손질부터 한진칼 지분 경쟁까지…재계 수장들의...",
+          "desc": "연말을 맞아 아동복지시설 개보수와 대학생 장학사업이 진행된 가운데 이재용 삼성전자 회장의 장녀 구글... 일”이라며 부품 협력사와의 동반성장에도 힘쓰겠다고 말했다. 국회는 지난 2일 국내에서 생산·판매되는...",
+          "src": "서울타임즈",
           "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/277/0005855445?sid=101",
-          "img": "https://cphoto.asiae.co.kr/listimglink/1/2026121107463842460_1796942798.jpg"
+          "url": "https://www.seoultimes.news/news/article.html?no=2000103426",
+          "img": "https://www.seoultimes.news/data/photos/20261250/art_17970592637107_2b73e1.jpg"
         },
         {
-          "title": "삼성發 로봇 랠리 오나…증권가가 찍은 수혜주는",
-          "desc": "현대차그룹은 보스턴다이내믹스를 중심으로 현대모비스와 기존 자동차 부품 협력사를 활용해 휴머노이드 공급망을 구축하고 있다. 반면 삼성전자는 갤럭시 스마트폰 공급망을 활용할 가능성이 높다. 삼성전기와...",
-          "src": "뉴스핌",
+          "title": "패션과 빅테크의 만남…삼성 AI 안경 한·미 동시 출시",
+          "desc": "삼성·구글·젠틀몬스터 '삼각동맹'…40g 안경에 담은 AI 삼성전자와 구글, 젠틀몬스터가 협업한 인공지능(AI)... SK하이닉스, 반도체 협력사에 '금융 사다리' SK하이닉스가 반도체 소재·부품·장비(소부장) 협력사의 자금...",
+          "src": "news",
           "date": "12/12",
-          "url": "https://www.newspim.com/news/view/20261211000707",
-          "img": "https://img.newspim.com/news/2026/12/11/2612111557412400_807_tc.jpg"
+          "url": "https://n.news.naver.com/mnews/article/648/0000053481?sid=101",
+          "img": "https://cdn.bizwatch.co.kr/news/photo/2026/02/06/8cd8e1572001377336b567f23a6e3295.jpg"
         },
         {
-          "title": "19조 빅딜 승부수 이재용·계단식 규제 일침 최태원·화성EV공장 챙긴 정...",
-          "desc": "이재용 삼성전자 회장, 19조 규모 '모덱서스' 인수 승인 이재용 삼성전자 회장이 역대 최대 규모의 인수합병... 수많은 부품 협력사가 함께 성장하는 건강한 산업 생태계를 구축하겠다고 강조함. #화성 전기차 라인서...",
-          "src": "데일리안",
+          "title": "이재용 장녀 이원주, 구글 입사…삼성전자의 경쟁사이자 협력사",
+          "desc": "스마트폰 등 스마트 기기 시장에선 경쟁하지만 모바일 운영체제 분야에선 협력하고 있습니다. 구글은 삼성전자로부터 메모리 반도체와 스마트 기기 부품을 공급받는 삼성전자의 5대 매출처 중 한 곳이기도 합니다.",
+          "src": "news",
           "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/119/0003165644?sid=101",
-          "img": "https://cdnimage.dailian.co.kr/news/202612/news_1796982659925_1726494_m_1.png"
+          "url": "https://n.news.naver.com/mnews/article/437/0000525267?sid=101",
+          "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/12/14aa8d28-d5e0-4c91-87c9-70e5a548c56c.jpg"
         },
         {
-          "title": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅",
-          "desc": "이상수 iM증권 연구원은 “현대차그룹이 현대모비스를 중심으로 기존 자동차 부품 협력사들을 휴머노이드 공급망으로 전환한 것과 달리, 삼성전자는 갤럭시 스마트폰 공급망(힌지·OLED·카메라·배터리)과 정밀 로봇...",
-          "src": "이투데이",
+          "title": "이재용 장녀 이원주, 첫 직장은 구글…데이터 과학자로 출발",
+          "desc": "스마트폰 등 스마트기기 시장에서는 경쟁 관계지만 모바일 운영체제(OS) 분야에서는 주요 협력사다. 삼성전자로부터 메모리 반도체와 스마트기기 부품을 공급받는 5대 매출처 중 하나이기도 하다. 양사의 협력은 인공지능...",
+          "src": "아이뉴스24",
           "date": "12/12",
-          "url": "https://www.etoday.co.kr/news/view/2660004",
-          "img": "https://img.etoday.co.kr/pto_db/2026/12/20261212000625_2432366_1200_646.jpg"
+          "url": "https://n.news.naver.com/mnews/article/031/0001083439?sid=101",
+          "img": "https://image.inews24.com/v1/91aae87d47a89c.jpg"
         }
       ]
     },
@@ -181,36 +181,36 @@ window.NEWS_DATA = {
       "color": "#e8842c",
       "items": [
         {
-          "title": "㈜두산, AI·전장용 하이엔드 CCL로 유럽 판로 개척",
-          "desc": "기존 와이어링 하네스 대비 무게와 부피를 80% 이상 줄여 차량의 무게를 줄이고 주행거리를 늘리는 역할을 한다. 두산은 세계 최초로 롤투롤(Roll-to-Roll) 공법을 적용해 2.5m 길이에 달하는 전장용 PFC 대량 생산...",
-          "src": "m-i",
-          "date": "11/11",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2017407",
-          "img": "https://cdn.m-i.kr/news/photo/202611/2017407_2017939_5112.jpg"
-        },
-        {
-          "title": "두산, 독일 '일렉트로니카 2026' 참가… AI·전장용 첨단 소재 선보인다",
-          "desc": "두산은 AI 가속기와 광모듈용 하이엔드 CCL을 비롯해 데이터 센터, 서버, 반도체 패키징, 자동차 전장... 회사 측에 따르면 기존 와이어링 하네스와 비교해 무게와 부피를 80% 이상 줄일 수 있다. 롤투롤 공정을 활용한...",
-          "src": "financialpost",
-          "date": "11/11",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=286072",
-          "img": "https://cdn.financialpost.co.kr/news/photo/202611/286072_380126_1847.jpg"
-        },
-        {
-          "title": "두산, 유럽서 AI·전장 소재 총력전…글로벌 하이엔드 시장 영토 넓힌다",
-          "desc": "배터리 셀을 연결하는 전기차용 패턴플랫케이블(PFC)과 빔포밍 기술이 적용된 5G 안테나 모듈 등 전장·통신 분야 고부가 제품도 함께 제시됐다. 특히 PFC는 독자적인 롤투롤 공법을 통해 기존 와이어링 하네스 대비...",
-          "src": "opinionnews",
-          "date": "11/11",
-          "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=146925",
-          "img": "http://www.opinionnews.co.kr/news/thumbnail/202611/146925_108629_5649_v150.jpg"
-        },
-        {
           "title": "'K-배터리쇼 2026' “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
           "desc": "원천 재료 배합과 세라믹 칩 제조 역량을 바탕으로 ▲온도 센서 ▲전장용 와이어링 하네스 ▲전압·온도 복합 감지 모듈 ▲박막형 필름히터(Film Heater) 등으로 제품군을 단계적으로 확장해 왔다. 이러한 소자 제조...",
           "src": "digitalchosun",
           "date": "09/11",
           "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/09/11/2026091180166.html",
           "img": "https://digitalchosun.dizzo.com/site/data/img_dir/2026/09/11/2026091180162_0.jpg"
+        },
+        {
+          "title": "티에이치엔, 카자흐 최대 車기업과 전장 생산기지 구축…현대차·기아 ...",
+          "desc": "티에이치엔은 와이어링 하네스와 자동차 전장부품을 주력으로 하는 현대차·기아 1차 협력사다. 중국과 베트남, 필리핀, 멕시코 등지에 생산망을 두고 현대차·기아 글로벌 공장에 제품을 공급하고 있다....",
+          "src": "더구루",
+          "date": "09/16",
+          "url": "https://www.theguru.co.kr/news/article.html?no=107137",
+          "img": "https://www.theguru.co.kr/data/photos/20260938/art_17895261082506_c3e6c1.jpg"
+        },
+        {
+          "title": "[단독] 발칸 4국 화물 봉쇄 예고 … 현대차, 물류 리스크에 유럽 공급망...",
+          "desc": "특히 와이어링 하네스는 차량 내 각종 전장부품에 전원과 신호를 전달하는 핵심 부품으로 차종과 사양에 맞춰 개별 생산되기 때문에 대체가 어렵다. 코로나19 확산 당시 중국 내 협력사 공장 가동 중단과 물류 차질로...",
+          "src": "biz",
+          "date": "09/14",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/09/14/2026091400134.html",
+          "img": "https://image.newdaily.co.kr/site/data/img/2026/09/14/2026091400134_0.png?u=20261015151043"
+        },
+        {
+          "title": "자동차의 신경망, '와이어링 하네스'… 베트남 조달 비중 33.3%까지 확대",
+          "desc": "차량 한 대를 생산하기 위해서는 엔진룸, 계기판, 도어, 차체 등 연결하는 구역과 장치에 따라 여러 종류의 와이어링 하네스가 사용된다. 또한 동일한 차종이라 하더라도, 그 기능과 전장(電裝) 사양에 따라...",
+          "src": "dream",
+          "date": "10/21",
+          "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=244335",
+          "img": ""
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
-          "desc": "후 AI에 업무 맡긴다…최대 24시간 자율 작업 가장 큰 변화는 ‘지속 작업 모드(Persistent Reasoning)’ 도입이... 생물학·화학 분야와 AI가 스스로 AI 기술을 개선하는 능력 역시 ‘높음(High)’ 단계로 평가됐다....",
-          "src": "이데일리",
+          "title": "창원시, 국화축제 1215억 소비 효과…첨단소재 산업 '미래 승부수'",
+          "desc": "AI 체험과 국화분장대회, 해상 낙화놀이 등 신규 콘텐츠를 도입해 방문객 증가를 이끌었다. 지역 업소... 이번 사업은 초고온·극저온 등 극한 환경에서 활용되는 소재와 부품의 시험·평가·실증을 지원하는 국가 연구...",
+          "src": "인더스트리뉴스",
           "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424289?sid=105",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121200220.jpg"
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91387",
+          "img": "https://cdn.industrynews.co.kr/news/photo/202612/91387_113610_1927.jpg"
         },
         {
-          "title": "[2026 유통총수 경영결산] 동원 김남정호 '10조 클럽' 눈앞…외형 확장 ...",
-          "desc": "AI를 활용한 생산성 개선도 향후 경영 성과를 가를 변수다. 수산업의 어장 예측부터 식품 제조의 수요 분석, 식자재 발주, 물류 경로 최적화까지 적용 영역은 넓다. 다만 기술 도입 자체보다 원가 절감과 생산성 향상...",
-          "src": "straightnews",
+          "title": "392억 들인 경남교육청 '아이톡톡', 계속 쓰나 버리나?",
+          "desc": "서비스 도입을 추진하고 있어 논란이 예상된다. 교육청은 불과 5개월 전 아이톡톡의 구축을 마무리하고... 이후 AI 기술과 교육환경이 크게 변화한 만큼 △기존 아이톡톡 및 민간 서비스 활용 방안 △타 시·도교육청 공동...",
+          "src": "gimhaenews",
           "date": "12/12",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317555",
-          "img": "https://cdn.straightnews.co.kr/news/thumbnail/202612/317555_231348_2557_v150.jpg"
+          "url": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54620",
+          "img": "http://cdn.gimhaenews.co.kr/news/thumbnail/202612/54620_64875_1017_v150.jpg"
         },
         {
-          "title": "[청년발언대] AI 공장에도 사람이 필요하다…중소 제조 AX, 설비 다음 병...",
-          "desc": "대한상의는 도입 전에는 업종과 규모에 맞는 활용 모델을 진단하는 컨설팅을, 도입 단계에서는 데이터 수집, 정제 같은 실무 기술 지원을, 도입 후에는 실무자가 AI를 계속 운용할 수 있는 교육 체계를 갖추는 단계별...",
-          "src": "유스경제",
+          "title": "앤트로픽 공동창업자 톰 브라운, 미국 어린이 위한 주식 기부 추진",
+          "desc": "사회공헌에 활용하겠다는 의사를 밝힌 바 있다. AI 산업의 급성장으로 형성된 막대한 부를 미래 세대와 공유하려는 움직임이 이어지는 가운데 브라운 부부의 구체적인 주식 지급 일정과 다른 기술기업 경영진의...",
+          "src": "jemin",
           "date": "12/12",
-          "url": "https://www.youthdaily.co.kr/news/article.html?no=231096",
-          "img": "https://www.youthdaily.co.kr/data/photos/20261250/art_17969563160047_f02ad2.jpg"
+          "url": "https://www.jemin.com/news/articleView.html?idxno=851476",
+          "img": "https://cdn.jemin.com/news/thumbnail/202612/851476_439086_1529_v150.jpg"
         },
         {
-          "title": "AI와 로봇이 바꾸는 사무실의 미래[0과 1로 보는 부동산세상]",
-          "desc": "미국 건축·디자인 기업 겐슬러의 2026년 조사에 따르면 AI를 적극적으로 활용하는 집단은 도입이 늦은... 새로운 기술을 수용하기 쉬운 건물은 장기적으로 자산 가치와 임대 경쟁력 측면에서도 유리할 가능성이 있다....",
-          "src": "이데일리",
+          "title": "[데스크칼럼] 리벨리온·퓨리오사AI, 진짜 승부는 두 번째 계약",
+          "desc": "국산 AI 반도체의 첫 고객이 될 수 있다. 그러나 마지막 고객이어서는 안 된다. 반도체 국산화가 기술의... 데이터센터에 도입했다. AI 가속기 320장에 해당하는 규모로, 앞서 1세대 제품을 에이닷 통화요약과 음성합성...",
+          "src": "sateconomy",
           "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/018/0006424279?sid=101",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121200185.jpg"
+          "url": "https://sateconomy.co.kr/news/view/1065615470279997",
+          "img": "http://sateconomy.co.kr/news/data/20261212/p1065615470279997_186_thum.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보...",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364957?sid=101",
-      "img": "https://img.hankyung.com/photo/202612/99.44947854.1.jpg"
+      "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
+      "url": "http://sateconomy.co.kr/news/view/1065614536546277",
+      "img": "http://sateconomy.co.kr/news/data/20261212/p1065614536546277_347_thum.png"
     },
     {
-      "title": "휴머노이드 내놓는 삼성전자…현대차와 어떻게 다를까[주末머니]",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855437?sid=101",
-      "img": "https://cphoto.asiae.co.kr/listimglink/1/2026121015381642101_1796884697.png"
+      "title": "게이밍 PC용 CPU 'AMD 라이젠 7 9800X3D'... PC사랑과 컴퓨존 함께하는 12...",
+      "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61648",
+      "img": "https://www.ilovepc.co.kr/news/thumbnail/202612/61648_171744_4448_v150.jpg"
+    },
+    {
+      "title": "삼성 '녹스'·LG '쉴드', AI 가전 보안 경쟁 본격화",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612120020",
+      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/12/sentv20261212000021.png"
     },
     {
       "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
       "url": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101",
       "img": "https://i3n.news1.kr/system/photos/2026/10/23/8175217/high.jpg"
-    },
-    {
-      "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CE...",
-      "url": "https://n.news.naver.com/mnews/article/003/0014379234?sid=101",
-      "img": "https://img1.newsis.com/2026/01/08/NISI20260108_0021119932_web.jpg"
     },
     {
       "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
