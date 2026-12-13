@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.13 (일) 15:26",
+  "updatedAt": "2026.12.14 (월) 08:50",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성 글로벌 전략회의 개막…말 안 해도 알아서 척척 AI 승부수",
-          "desc": "삼성전자가 이번 주 글로벌 전략회의를 열고 내년도 사업 전략 점검에 나선다. 메모리 반도체 가격... (VD)·생활가전(DA)사업부, 18일 전사 순으로 수원에서 회의를 열며 총 100여 명이 참석한다. DX부문 핵심 화두는...",
-          "src": "중앙일보",
-          "date": "12/13",
-          "url": "https://n.news.naver.com/mnews/article/025/0003572112?sid=101",
-          "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/92b07fef-95c8-4b2b-b9ed-a195ae329755.jpg"
+          "title": "\"금요일마다 왜 이래\"…亞 반도체주, 동반 '폭락' [기업이슈]",
+          "desc": "◇ 코스피 하락에도 AI·로봇주 강세 지속 내년 1월 열리는 세계 최대 가전·IT 전시회 'CES 2027'을 앞두고... 전문가들은 \"CES에서 삼성전자 등 국내외 대기업이 휴머노이드 로봇을 대거 공개할 예정인 데 힘입어 관련 부품...",
+          "src": "biz",
+          "date": "12/14",
+          "url": "https://n.news.naver.com/mnews/article/374/0000549112?sid=101",
+          "img": "https://img.biz.sbs.co.kr/upload/2026/12/14/vf41797204354109.jpg"
         },
         {
-          "title": "피지컬 AI 로봇 시대…엔비디아·삼성·LG 공략법 갈렸다",
-          "desc": "인공지능(AI)이 로봇을 움직이는 '피지컬 AI' 시장을 두고 엔비디아, 삼성전자, LG전자가 서로 다른... 테네시주 세탁기 공장에 투입했다. 세탁기 상판 운반, 배수펌프 정렬·적재 등의 작업을 검증하고 있다. LG전자는...",
-          "src": "서울경제TV",
-          "date": "12/13",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612130008",
-          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/08/sentv20261208000011.jpg"
+          "title": "[더벨][thebell desk] \"이봐, 해봤어?\" 정주영의 질문, 정의선의 정면돌파",
+          "desc": "자사 부스에서 휴머노이드 로봇 아틀라스를 살핀 그는 삼성전자 로봇청소기 앞에서 \"저희랑 콜라보 하시죠\"라는 말을 건넸다. 하루 전 공개된 신년회 영상에서 정 회장은 할아버지의 말을 꺼냈다. 길이 없으면 길을...",
+          "src": "더벨",
+          "date": "12/14",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612091742192120103467",
+          "img": ""
         },
         {
-          "title": "아마존, 다시 가정용 휴머노이드 눈독...승부수 통할까",
-          "desc": "국내 로봇주가 강세를 보였다. 11일 코스닥이 3.53% 하락한 가운데 인텔리빅스·브릴스·하이젠알앤엠·한국피아이엠 등이 급등했다. CES에서 삼성전자 등 휴머노이드 공개가 확대될 것이라는 기대에 부품 공급사로...",
-          "src": "choicenews",
-          "date": "12/13",
-          "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173986",
-          "img": "https://cdn.choicenews.co.kr/news/thumbnail/202612/173986_133581_379_v150.jpg"
+          "title": "CES도 IFA도 반도체에 '러브콜'…달라진 글로벌 전시회",
+          "desc": "삼성전자도 올해 CES에서 윈 호텔에 메모리·시스템LSI·파운드리사업부별 비즈니스 미팅룸을 마련했다.... TV와 냉장고, 세탁기 등 생활가전 중심으로 성장해 온 IFA가 핵심 부품과 기반 기술로 눈을 돌린 것이다....",
+          "src": "아이뉴스24",
+          "date": "12/14",
+          "url": "https://n.news.naver.com/mnews/article/031/0001083562?sid=105",
+          "img": "https://image.inews24.com/v1/d9b9bde7e84c5c.jpg"
         },
         {
           "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
@@ -61,6 +61,22 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
+          "title": "[Who Is ?] 박홍진 현대그린푸드 대표이사 부회장",
+          "desc": "2023년 5월24일 현대차 그룹 부품계열사 현대케피코 군포 사업장 내 현대그린푸드가 운영하는... △현대그린푸드 영양사 \"강제 회식서 술 따르기 강요\" 폭로 기아자동차 화성공장 구내식당에서 근무하던 현대그린푸드...",
+          "src": "비즈니스포스트",
+          "date": "12/14",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452495",
+          "img": ""
+        },
+        {
+          "title": "[비즈+]현대차·기아 '셔클', 서울 무인 자율주행택시 운영 맡는다",
+          "desc": "/사진=현대차·기아 현대자동차·기아의 인공지능(AI) 기반 모빌리티 플랫폼 '셔클'(Shucle)이 서울 상암동 일대에서 운행되는 무인 자율주행택시의 호출과 실시간 관제를 총괄하는 통합 운영 시스템으로 상용 서비스에...",
+          "src": "비즈니스플러스",
+          "date": "12/13",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121380",
+          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121380_123998_4713_v150.jpg"
+        },
+        {
           "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
           "desc": "그 눈이 읽은 정보를 믿을 만한 차량의 판단으로 연결하고 두 조직의 역량을 하나의 제품으로 묶어야 했다. 그의 다음 성적표는 과거의 이력서가 아니라 고객이 타게 될 현대차와 기아의 자동차에 남을 것이었다. <계속>",
           "src": "globale",
@@ -75,22 +91,6 @@ window.NEWS_DATA = {
           "date": "12/11",
           "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238207",
           "img": "https://cdn.labortoday.co.kr/news/thumbnail/202612/238207_116507_1036_v150.jpg"
-        },
-        {
-          "title": "2026년 인도 자동차산업 정보",
-          "desc": "6 기아자동차 255,207 289,035 13.3 스코다 오토 44,868 75,556 68.4 혼다 65,925 61,943 -6.0 르노 37,900 42,019 10.9... 타밀나두주를 현대차의 인도 Flagship EV Hub로 지정하고 Chennai 공장에서 ’26년 내 신규 모델 2종...",
-          "src": "dream",
-          "date": "12/10",
-          "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=200&CONTENTS_NO=1&bbsGbn=403&bbsSn=403&pNttSn=245465",
-          "img": "https://dream.kotra.or.kr/type/news/img/layout/logo_navi.png"
-        },
-        {
-          "title": "달라진 SUV에 문화·스포츠까지… 모빌리티 업계 고객 접점 확대",
-          "desc": "현대차·기아는 자동차 디자인을 소재로 한 전시도 연장한다. 지난달 24일 서울 강남구 신사하우스에서 개막한 루크 동커볼케 최고 크리에이티브 책임자(CCO)의 디자인 아카이브 전시 '멈추지 않는 꿈'을 내년 1월...",
-          "src": "pressman",
-          "date": "12/10",
-          "url": "https://www.pressman.kr/news/articleView.html?idxno=104915",
-          "img": "https://cdn.pressman.kr/news/photo/202612/104915_96738_4733.png"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "[단독] 삼성전자, 미래 먹거리로 NPU 낙점…K-AI칩 생태계 키운다",
-          "desc": "삼성전자가 국내 기업에 수백억 원 규모의 자금을 직접 투자한 사례도 여럿 있다. 반도체 소부장(소재·부품·장비) 공급망 강화를 위해 2020년 에스앤에스텍(101490)에 653억 원, 와이아이케이(현 와이씨)에 473억 원...",
-          "src": "서울경제",
-          "date": "12/13",
-          "url": "https://n.news.naver.com/mnews/article/011/0004692256?sid=101",
-          "img": "https://wimg.sedaily.com/news/cms/2026/12/13/news-p.v1.20261213.f382bceb22b241f1a801aa1cca11a328_P1.png"
+          "title": "[증시키워드] AI 자금난에 반도체 출렁…삼전·SK하닉 관심도↑",
+          "desc": "14일 금융투자업계에 따르면 이날 장 시작 전 네이버페이증권 검색 상위 종목은 삼성전자, SK하이닉스... 현대차그룹이 2030년까지 협력사에 8조5000억원을 지원하는 미래차 상생협력 방안을 발표하고 로봇 양산...",
+          "src": "이투데이",
+          "date": "12/14",
+          "url": "https://www.etoday.co.kr/news/view/2660261",
+          "img": "https://img.etoday.co.kr/pto_db/2026/12/20261214081251_2432790_1198_425.png"
         },
         {
-          "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상...",
-          "desc": "삼성전자와 SK하이닉스가 주도하는 메모리 반도체 호황에 12월 초순 수출액은 역대 최대치를 경신했다.... 등 협력사의 사업전환에 필요한 지원을 추진한다. 기존 내연기관 부품에 의존해온 중소·중견기업들이 전동화와...",
-          "src": "joongangenews",
-          "date": "12/13",
-          "url": "https://www.joongangenews.com/news/articleView.html?idxno=570595",
-          "img": "https://cdn.joongangenews.com/news/photo/202612/570595_378821_5257.png"
+          "title": "[재계 핫이슈] 이재용 딸 이원주가 입사한 구글과 삼성전자, 누가 갑인...",
+          "desc": "기술 협력사이다. 또 삼성전자로부터 메모리 반도체와 스마트기기 부품 등을 공급받는 주요 고객사이기도 하다. 그렇다면 삼성전자와 구글 중 누가 갑이고 누가 을일까. 세계 스마트폰 시장을 양분하고 있는...",
+          "src": "pennmike",
+          "date": "12/14",
+          "url": "https://www.pennmike.com/news/articleView.html?idxno=134246",
+          "img": "https://cdn.pennmike.com/news/thumbnail/202612/134246_181187_519_v150.jpg"
         },
         {
-          "title": "UAE 파병 자원한 장남, 구글 입사한 장녀…이재용 자녀 행보 주목",
-          "desc": "공급하는 협력사다. 양사는 웨어러블 OS와 확장현실(XR) 플랫폼도 함께 개발했다. 메모리 반도체와 스마트기기 부품을 사들이는 삼성전자 5대 매출처 가운데 하나이기도 하다. 인공지능(AI) 데이터센터 투자 확대로...",
-          "src": "전자신문",
-          "date": "12/13",
-          "url": "https://n.news.naver.com/mnews/article/030/0003496264?sid=101",
-          "img": "https://img.etnews.com/news/article/2025/11/28/news-p.v1.20251128.0a86e83a1318404c9fba63c1e2a875c7_P1.jpg"
+          "title": "[더벨][동운아나텍 포스트 모바일 전략] 스마트폰 카메라에서 자동차·...",
+          "desc": "(OIS) 부품을 제어하는 드라이버 집적회로(IC)다. 반도체를 직접 설계하고 위탁생산 기업(파운드리)을 통해 생산해 고객사에 공급하는 구조다. 주요 고객사는 삼성전자와 화웨이, 샤오미 등이다. 국내외 스마트폰...",
+          "src": "더벨",
+          "date": "12/14",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612110953201520104735",
+          "img": ""
         },
         {
-          "title": "[강소Tech 위클리] 에이직랜드, 디노티시아와 218억원 계약···AI 반도체...",
-          "desc": "삼성전자 파운드리 2나노 공정으로 개발 중인 차세대 AI 반도체 'DX-M2'가 특히 주목되는데요. DX-M2는 5와트(W)... 최근 국내 반도체 제조사의 협력사 등록을 위한 평가를 완료하며 신규 고객 확보의 기반을 마련했는데요....",
-          "src": "sisajournal-e",
-          "date": "12/13",
-          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425725",
-          "img": "https://cdn.sisajournal-e.com/news/thumbnail/202612/425725_243465_5131_v150.jpg"
+          "title": "[박근종 칼럼] 국민소득 4.5만 달러의 착시, '서비스업 빗장' 풀고 경제...",
+          "desc": "반도체 소재·부품·장비(소부장) 분야의 원천 기술 자립을 위한 연구개발(R&D) 세액공제와 테스트베드(Test... 그래야만 삼성전자와 SK하이닉스 등 소수 대기업에 집중된 기록적 영업이익이 협력사의 설비투자와 고용...",
+          "src": "mhns",
+          "date": "12/14",
+          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772553",
+          "img": "https://www.mhns.co.kr/image/logo/snslogo_20251204040314.jpg"
         }
       ]
     },
@@ -210,7 +210,7 @@ window.NEWS_DATA = {
           "src": "dream",
           "date": "10/21",
           "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=244335",
-          "img": ""
+          "img": "https://dream.kotra.or.kr/type/news/img/layout/logo_navi.png"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "안민석 경기도교육감, AI 교육 대전환 본격화…학생 성장 중심 미래교육...",
-          "desc": "안민석 경기도교육감이 인공지능(AI) 시대의 교육은 단순히 새로운 기술을 도입하는 데 머무르지 않고... AI 기술을 활용한 체험 프로그램도 운영됐다. 미래 진로 탐색과 AI 쇼츠 제작, 'AI 딥페이크 탐정소' 등으로 구성된...",
-          "src": "fieldnews",
-          "date": "12/13",
-          "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33861",
-          "img": "https://cdn.fieldnews.kr/news/thumbnail/202612/33861_36956_225_v150.jpg"
+          "title": "[2026 더파워 연말결산②] 해킹에 멈춰선 공장…산업 경쟁력의 새 기준...",
+          "desc": "데 활용된다. 정부는 SBOM 기반 관리체계 확대와 함께 취약점 발굴 채널 확충, AI 기반 보안 자동화 기술 연구... AI 기술 자체를 도입하는 것과 해당 기술을 안전하게 운용하기 위한 관리체계를 갖추는 것을 구분해...",
+          "src": "thepowernews",
+          "date": "12/14",
+          "url": "https://www.thepowernews.co.kr/view.php?ud=202612111418017498de3f0aa1be_7",
+          "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261211142052062580de3f0aa1be2208661207.jpg&nmt=7"
         },
         {
-          "title": "업무 편의성 높인 은행권 '금융 특화 AI'…충청권 고객 체감 변화 이끌...",
-          "desc": "인공지능(AI) 전환이 빨라지면서 은행권의 관련 기술 도입도 한층 고도화되고 있다. 단순 업무 보조를 넘어... 개인정보와 금융 데이터가 밖으로 새어나가지 않도록 외부 AI 활용과 내부망 자체 구축을 병행하는 방향으로...",
-          "src": "daejonilbo",
-          "date": "12/13",
-          "url": "https://n.news.naver.com/mnews/article/656/0000195360?sid=101",
-          "img": "https://cdn.daejonilbo.com/news/photo/202612/2320427_757912_0558.jpg"
+          "title": "AI·현장 제보로 불만 싹부터 잡았다…코웨이, '소비자중심경영' 3연속 ...",
+          "desc": "디지털과 AI 기술을 활용해 고객의 행정적 불편을 덜어낸 서비스 혁신도 뚜렷한 성과를 냈다. 지난 2024년 12월 도입한 양도양수 원스톱 모바일 서비스는 기존 현장에서 대행하던 렌탈 계약 명의 이전 절차를 고객이...",
+          "src": "thefairnews",
+          "date": "12/14",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97494",
+          "img": "https://cdn.thefairnews.co.kr/news/thumbnail/202612/97494_145086_4930_v150.jpg"
         },
         {
-          "title": "한남대-항공우주산업, 통합체계지원 교육과정 공동 개발",
-          "desc": "구성 △AI Data Center 공동 활용 및 데이터 생태계 조성 등에 협력한다. 아울러 교육·연구에 필요한 시설을 공유하고 학술회, 단기강좌, 세미나, 워크숍 공동 개최 및 상호 지원, 산업동향·기술현황·연구개발 수요...",
-          "src": "daejonilbo",
-          "date": "12/13",
-          "url": "https://n.news.naver.com/mnews/article/656/0000195356?sid=102",
-          "img": "https://cdn.daejonilbo.com/news/photo/202612/2320408_757893_2015.jpg"
+          "title": "신세계면세점, AI로 고객 서비스 혁신…소비자중심경영 4회 연속 인증",
+          "desc": "이번 평가에서는 AI 기술을 접목한 고객 응대 시스템과 외국인·정보 취약계층의 서비스 접근성을 높인 점이 좋은 평가를 받았다. 신세계면세점은 38개 언어를 지원하는 AI 통번역 솔루션을 도입해 외국인 고객과 직원...",
+          "src": "peoplewatch",
+          "date": "12/14",
+          "url": "https://www.peoplewatch.co.kr/article/view/ppw202612140005",
+          "img": "https://www.peoplewatch.co.kr/data/ppw/image/2026/12/14/ppw20261214000004.jpg"
         },
         {
-          "title": "전북자치도, 농생명산업 AX 대전환 모색",
-          "desc": "도는 이번 포럼에서 나온 전문가 의견을 바탕으로 농업 분야 AI 기술 도입과 데이터 활용 기반을 강화하고, 첨단기술과 농생명산업의 융합을 통한 미래 성장동력 확보에 나설 계획이다. 민선식 전북자치도...",
-          "src": "jeollailbo",
-          "date": "12/13",
-          "url": "http://www.jeollailbo.com/news/articleView.html?idxno=819602",
-          "img": "https://cdn.jeollailbo.com/news/thumbnail/202612/819602_207052_4354_v150.jpg"
+          "title": "“AI확산으로, 기업의 장기적 가치 높일 ‘브랜드 마케팅’ 부활중”",
+          "desc": "실제로 코카콜라는 지난 2년간 크리스마스 광고에 루마의 기술을 활용했다. 다만 소비자들의 불만이 제기된 이후 올해는 다시 인간 제작진이 참여하는 방식으로 돌아가고 있다. AI는 광고 제작비를 낮춤으로써...",
+          "src": "datanews",
+          "date": "12/14",
+          "url": "http://www.datanews.co.kr/news/article.html?no=148115",
+          "img": ""
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성 글로벌 전략회의 개막…말 안 해도 알아서 척척 AI 승부수",
-      "url": "https://n.news.naver.com/mnews/article/025/0003572112?sid=101",
-      "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/13/92b07fef-95c8-4b2b-b9ed-a195ae329755.jpg"
+      "title": "\"금요일마다 왜 이래\"…亞 반도체주, 동반 '폭락' [기업이슈]",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549112?sid=101",
+      "img": "https://img.biz.sbs.co.kr/upload/2026/12/14/vf41797204354109.jpg"
     },
     {
-      "title": "피지컬 AI 로봇 시대…엔비디아·삼성·LG 공략법 갈렸다",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612130008",
-      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/08/sentv20261208000011.jpg"
-    },
-    {
-      "title": "아마존, 다시 가정용 휴머노이드 눈독...승부수 통할까",
-      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173986",
-      "img": "https://cdn.choicenews.co.kr/news/thumbnail/202612/173986_133581_379_v150.jpg"
+      "title": "CES도 IFA도 반도체에 '러브콜'…달라진 글로벌 전시회",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083562?sid=105",
+      "img": "https://image.inews24.com/v1/d9b9bde7e84c5c.jpg"
     },
     {
       "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
       "url": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101",
       "img": "https://i3n.news1.kr/system/photos/2026/10/23/8175217/high.jpg"
+    },
+    {
+      "title": "[비즈+]현대차·기아 '셔클', 서울 무인 자율주행택시 운영 맡는다",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121380",
+      "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121380_123998_4713_v150.jpg"
     },
     {
       "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
