@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.14 (월) 08:50",
+  "updatedAt": "2026.12.14 (월) 23:14",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "\"금요일마다 왜 이래\"…亞 반도체주, 동반 '폭락' [기업이슈]",
-          "desc": "◇ 코스피 하락에도 AI·로봇주 강세 지속 내년 1월 열리는 세계 최대 가전·IT 전시회 'CES 2027'을 앞두고... 전문가들은 \"CES에서 삼성전자 등 국내외 대기업이 휴머노이드 로봇을 대거 공개할 예정인 데 힘입어 관련 부품...",
-          "src": "biz",
+          "title": "“일반 세제 넣어도 될까”…드럼세탁기 거품이 넘치는 까닭",
+          "desc": "삼성전자서비스는 일반 세탁기용 세제가 드럼 전용 세제보다 거품을 많이 만들 수 있다고 설명한다. 일반·드럼 겸용 제품도 드럼세탁기에서 거품이 많이 생길 수 있어 포장에 표시된 사용 가능 세탁기 종류를 확인해야...",
+          "src": "vegannews",
           "date": "12/14",
-          "url": "https://n.news.naver.com/mnews/article/374/0000549112?sid=101",
-          "img": "https://img.biz.sbs.co.kr/upload/2026/12/14/vf41797204354109.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=422278",
+          "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17972506016364.jpg"
         },
         {
-          "title": "[더벨][thebell desk] \"이봐, 해봤어?\" 정주영의 질문, 정의선의 정면돌파",
-          "desc": "자사 부스에서 휴머노이드 로봇 아틀라스를 살핀 그는 삼성전자 로봇청소기 앞에서 \"저희랑 콜라보 하시죠\"라는 말을 건넸다. 하루 전 공개된 신년회 영상에서 정 회장은 할아버지의 말을 꺼냈다. 길이 없으면 길을...",
-          "src": "더벨",
+          "title": "수면무호흡 잡아내는 머리맡 스마트폰 [내일은 천억클럽]",
+          "desc": "병원에는 처방 검사로, 가전·침구 회사에는 소프트웨어로, 아파트와 호텔에는 침실 단위 기기로 넣는다.... 삼성전자와는 스마트싱스 공식 파트너로 에어컨과 공기청정기 연동을 마쳤다. 세 번째는 슬립허브다. 침실에...",
+          "src": "매일경제",
           "date": "12/14",
-          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612091742192120103467",
-          "img": ""
+          "url": "https://n.news.naver.com/mnews/article/024/0000110316?sid=101",
+          "img": "https://static.mk.co.kr/2025/economy/images/economy600600.png"
         },
         {
-          "title": "CES도 IFA도 반도체에 '러브콜'…달라진 글로벌 전시회",
-          "desc": "삼성전자도 올해 CES에서 윈 호텔에 메모리·시스템LSI·파운드리사업부별 비즈니스 미팅룸을 마련했다.... TV와 냉장고, 세탁기 등 생활가전 중심으로 성장해 온 IFA가 핵심 부품과 기반 기술로 눈을 돌린 것이다....",
-          "src": "아이뉴스24",
+          "title": "[삼성전자 굴기] DX, AI 프리미엄 승부수···TV는 플랫폼·가전은 B2B 방...",
+          "desc": "삼성전자는 비스포크 AI 세탁건조기에 세탁물의 무게와 소재를 감지해 세탁·건조 과정을 최적화하는 기능을 적용하고, AI 냉장고에는 식재료 인식과 에너지 관리 기능 등을 탑재하고 있다. 주요 제품에 AI 기능을...",
+          "src": "그린포스트",
           "date": "12/14",
-          "url": "https://n.news.naver.com/mnews/article/031/0001083562?sid=105",
-          "img": "https://image.inews24.com/v1/d9b9bde7e84c5c.jpg"
+          "url": "https://www.greened.kr/news/articleView.html?idxno=357394",
+          "img": "https://cdn.greened.kr/news/photo/202612/357394_409942_5933.jpg"
         },
         {
-          "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
-          "desc": "강화하면서 삼성전자(005930)와 LG전자(066570)도 자체 보안 기술 고도화와 국제 규제 대응 역량 확보에... 냉장고·세탁기·건조기·에어컨 등 생활가전에 확대 적용하고 있다. 비밀번호와 암호화 키 등 민감한 정보를...",
-          "src": "뉴스1",
-          "date": "12/12",
-          "url": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101",
-          "img": "https://i3n.news1.kr/system/photos/2026/10/23/8175217/high.jpg"
+          "title": "로보락, 글로벌 로봇청소기 시장 1위 수성…드리미 맹추격",
+          "desc": "LG전자는 7월 본체와 스테이션에 스팀 기능을 적용한 '로니'를 출시했다. 중국 기업과 경쟁하기 위해 제품 차별화를 추진하고 있지만, 글로벌 시장에서 입지 확대는 아직 미완의 과제다. IDC는 로봇청소기 시장 경쟁...",
+          "src": "전자신문",
+          "date": "12/14",
+          "url": "https://n.news.naver.com/mnews/article/030/0003496766?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.0bbd55ad90534ebbb06662d58971f45b_P1.png"
         }
       ]
     },
@@ -61,36 +61,36 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
-          "title": "[Who Is ?] 박홍진 현대그린푸드 대표이사 부회장",
-          "desc": "2023년 5월24일 현대차 그룹 부품계열사 현대케피코 군포 사업장 내 현대그린푸드가 운영하는... △현대그린푸드 영양사 \"강제 회식서 술 따르기 강요\" 폭로 기아자동차 화성공장 구내식당에서 근무하던 현대그린푸드...",
-          "src": "비즈니스포스트",
+          "title": "[車산업 HOT 뉴스] 정부·현대차·車협회, '전기차 국내생산세액공제' 시...",
+          "desc": "사진=현대자동차 성 사장은 또 \"산업부가 전북 지역에 로봇 부품 클러스터 조성을 추진하고 있는 만큼, 현대차·기아도 자동차 부품기업의 로봇 산업 진출을 돕고 국내 로봇 부품 생태계 조성에 적극 힘을 보태겠다\"고...",
+          "src": "bizwnews",
           "date": "12/14",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452495",
-          "img": ""
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=155162",
+          "img": "https://cdn.bizwnews.com/news/thumbnail/202612/155162_173272_422_v150.jpg"
         },
         {
-          "title": "[비즈+]현대차·기아 '셔클', 서울 무인 자율주행택시 운영 맡는다",
-          "desc": "/사진=현대차·기아 현대자동차·기아의 인공지능(AI) 기반 모빌리티 플랫폼 '셔클'(Shucle)이 서울 상암동 일대에서 운행되는 무인 자율주행택시의 호출과 실시간 관제를 총괄하는 통합 운영 시스템으로 상용 서비스에...",
-          "src": "비즈니스플러스",
-          "date": "12/13",
-          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121380",
-          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121380_123998_4713_v150.jpg"
+          "title": "[이슈플러스] “2~3년이 골든타임”…정부·현대차, 전기차 경쟁력 맞손",
+          "desc": "성 김 사장은 정부가 전북 지역에 로봇 부품 클러스터 조성을 추진하고 있는 만큼 현대차·기아도 자동차 부품기업의 로봇 산업 진출과 국내 로봇 부품 생태계 조성에 힘을 보태겠다고 밝혔습니다. [앵커] 네, 잘...",
+          "src": "서울경제TV",
+          "date": "12/14",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612140127",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/14/sentv20261214000350.jpg"
         },
         {
-          "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
-          "desc": "그 눈이 읽은 정보를 믿을 만한 차량의 판단으로 연결하고 두 조직의 역량을 하나의 제품으로 묶어야 했다. 그의 다음 성적표는 과거의 이력서가 아니라 고객이 타게 될 현대차와 기아의 자동차에 남을 것이었다. <계속>",
-          "src": "globale",
-          "date": "12/11",
-          "url": "https://www.globale.co.kr/news/articleView.html?idxno=40941",
-          "img": "https://cdn.globale.co.kr/news/thumbnail/202610/40941_67852_236_v150.jpg"
+          "title": "현대차·기아, EV 구매 부담 낮춘다… 8조원대 상생 협력도",
+          "desc": "김 사장은 \"산업통상부에서 전북 지역에 로봇 부품 클러스터 조성을 추진하고 있는 만큼 현대차·기아도 자동차 부품기업의 로봇 산업 진출을 지원하고 국내 로봇 부품 생태계 조성에 적극 힘을 보내겠다\"고 밝혔다....",
+          "src": "파이낸셜뉴스",
+          "date": "12/14",
+          "url": "https://n.news.naver.com/mnews/article/014/0005619020?sid=103",
+          "img": "https://static.fnnews.com/resources/img/logo/fnnews_og.jpg"
         },
         {
-          "title": "2026년 중대재해를 돌아보며",
-          "desc": "현대차·기아와 자동차부품산업회가 자동차 부품사 안전보건 수준 향상을 위한 공익사업을 수행하고 있음에도 안전보건에 무관심한 경영층의 태도가 결국 화를 불렀다. 절삭유나 윤활유 등의 가연성 물질을 취급·저장...",
-          "src": "labortoday",
-          "date": "12/11",
-          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238207",
-          "img": "https://cdn.labortoday.co.kr/news/thumbnail/202612/238207_116507_1036_v150.jpg"
+          "title": "현대차-산업부-KAMA, '전기차 생태계 경쟁력 강화 이행 MOU' 체결",
+          "desc": "또 \"산업부에서 전북 지역에 로봇 부품 클러스터 조성을 추진하고 있는 만큼, 현대차·기아도 자동차 부품기업의 로봇 산업 진출을 지원하고 국내 로봇 부품 생태계 조성에 적극 힘을 보내겠다\"고 말했습니다. 이번...",
+          "src": "MBN",
+          "date": "12/14",
+          "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983899",
+          "img": "https://imgmmw.mbn.co.kr/storage/news/2026/12/14/965bfdcb3498fdd4fdebe61631951a10.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "[증시키워드] AI 자금난에 반도체 출렁…삼전·SK하닉 관심도↑",
-          "desc": "14일 금융투자업계에 따르면 이날 장 시작 전 네이버페이증권 검색 상위 종목은 삼성전자, SK하이닉스... 현대차그룹이 2030년까지 협력사에 8조5000억원을 지원하는 미래차 상생협력 방안을 발표하고 로봇 양산...",
-          "src": "이투데이",
+          "title": "CES 온다… 휴머노이드 ETF 한달새 30% 수익률",
+          "desc": "증권가에서는 CES를 앞두고 삼성전자와 LG전자 등의 휴머노이드 공개 기대감과 대기업들의 부품 협력사 확보 경쟁이 로봇주 투자심리를 자극했다고 분석했다. 내년 CES 로보틱스 부문 참가 기업 674개사 중...",
+          "src": "파이낸셜뉴스",
           "date": "12/14",
-          "url": "https://www.etoday.co.kr/news/view/2660261",
-          "img": "https://img.etoday.co.kr/pto_db/2026/12/20261214081251_2432790_1198_425.png"
+          "url": "https://n.news.naver.com/mnews/article/014/0005619000?sid=101",
+          "img": "https://static.fnnews.com/resources/img/logo/fnnews_og.jpg"
         },
         {
-          "title": "[재계 핫이슈] 이재용 딸 이원주가 입사한 구글과 삼성전자, 누가 갑인...",
-          "desc": "기술 협력사이다. 또 삼성전자로부터 메모리 반도체와 스마트기기 부품 등을 공급받는 주요 고객사이기도 하다. 그렇다면 삼성전자와 구글 중 누가 갑이고 누가 을일까. 세계 스마트폰 시장을 양분하고 있는...",
-          "src": "pennmike",
+          "title": "​[2026 산업결산] 해외 생산 확대 속 K자동차…국내 생산·수출 경쟁력...",
+          "desc": "납품하는 부품의 가격과 수량이 달라지는 만큼 협력사의 수익성은 다른 양상을 보일 수 있다. 국내 공장의... 이항구 남서울대 특임교수(전 자동차융합기술원장)는 완성차업체의 부품 조달처 개방으로 삼성전자와 LG전자...",
+          "src": "g-enews",
           "date": "12/14",
-          "url": "https://www.pennmike.com/news/articleView.html?idxno=134246",
-          "img": "https://cdn.pennmike.com/news/thumbnail/202612/134246_181187_519_v150.jpg"
+          "url": "https://www.g-enews.com/view.php?ud=202612141332196522112616b072_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121413371000960112616b072123074209.jpg"
         },
         {
-          "title": "[더벨][동운아나텍 포스트 모바일 전략] 스마트폰 카메라에서 자동차·...",
-          "desc": "(OIS) 부품을 제어하는 드라이버 집적회로(IC)다. 반도체를 직접 설계하고 위탁생산 기업(파운드리)을 통해 생산해 고객사에 공급하는 구조다. 주요 고객사는 삼성전자와 화웨이, 샤오미 등이다. 국내외 스마트폰...",
-          "src": "더벨",
+          "title": "CES 기대감에 로봇 ETF 날았다…한 달 새 30% 안팎 급등",
+          "desc": "증권가에서는 CES를 앞두고 삼성전자와 LG전자 등의 휴머노이드 공개 기대감과 대기업들의 부품 협력사 확보 경쟁이 로봇주 투자심리를 자극했다고 분석했다. 내년 CES 로보틱스 부문 참가 기업 674개사 중...",
+          "src": "파이낸셜뉴스",
           "date": "12/14",
-          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612110953201520104735",
-          "img": ""
+          "url": "https://n.news.naver.com/mnews/article/014/0005618921?sid=101",
+          "img": "https://image.fnnews.com/resource/media/image/2026/12/10/202612100956137446_e.jpg"
         },
         {
-          "title": "[박근종 칼럼] 국민소득 4.5만 달러의 착시, '서비스업 빗장' 풀고 경제...",
-          "desc": "반도체 소재·부품·장비(소부장) 분야의 원천 기술 자립을 위한 연구개발(R&D) 세액공제와 테스트베드(Test... 그래야만 삼성전자와 SK하이닉스 등 소수 대기업에 집중된 기록적 영업이익이 협력사의 설비투자와 고용...",
-          "src": "mhns",
+          "title": "[현대차그룹 역할추적]① 정의선 미래산업 투자·장재훈 새만금 금융협...",
+          "desc": "삼성에서는 전영현 삼성전자 부회장과 노태문 삼성전자 사장, 최주선 삼성SDI 사장, 이청 삼성디스플레이 사장, 장덕현 삼성전기 사장 등 주요 경영진이 자리했다. 장 부회장은 이날 답례사에서 전장부품과 오디오...",
+          "src": "newsclaim",
           "date": "12/14",
-          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772553",
-          "img": "https://www.mhns.co.kr/image/logo/snslogo_20251204040314.jpg"
+          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086780",
+          "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3086780_129534_838_v150.jpg"
         }
       ]
     },
@@ -221,70 +221,70 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[2026 더파워 연말결산②] 해킹에 멈춰선 공장…산업 경쟁력의 새 기준...",
-          "desc": "데 활용된다. 정부는 SBOM 기반 관리체계 확대와 함께 취약점 발굴 채널 확충, AI 기반 보안 자동화 기술 연구... AI 기술 자체를 도입하는 것과 해당 기술을 안전하게 운용하기 위한 관리체계를 갖추는 것을 구분해...",
-          "src": "thepowernews",
+          "title": "경기도교육청, '교육 AX 대전환 웰컴투 NEW 경기교육'·'2027 정시 박람회...",
+          "desc": "아울러 디지털 미디어 문해력과 AI·디지털 역량 체계 등을 다루는 정책 세미나도 함께 열려 교육 정책과 학교 현장을 연결하는 소통의 장 역할을 했다. 안민석 교육감은 \"교육 AX 대전환은 단순한 기술의 도입이 아니라...",
+          "src": "cstimes",
           "date": "12/14",
-          "url": "https://www.thepowernews.co.kr/view.php?ud=202612111418017498de3f0aa1be_7",
-          "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261211142052062580de3f0aa1be2208661207.jpg&nmt=7"
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=731881",
+          "img": "https://www.cstimes.com/news/photo/202612/731881_653867_3720.jpg"
         },
         {
-          "title": "AI·현장 제보로 불만 싹부터 잡았다…코웨이, '소비자중심경영' 3연속 ...",
-          "desc": "디지털과 AI 기술을 활용해 고객의 행정적 불편을 덜어낸 서비스 혁신도 뚜렷한 성과를 냈다. 지난 2024년 12월 도입한 양도양수 원스톱 모바일 서비스는 기존 현장에서 대행하던 렌탈 계약 명의 이전 절차를 고객이...",
-          "src": "thefairnews",
+          "title": "암묵지 활용 특강부터 AI 채용 에이전트 구축까지…서울청년센터 마포서...",
+          "desc": "및 활용 시연, 학술연구·특허·문화콘텐츠 분야 융합 사례 분석, 개인 암묵지 도출 및 AI 기반 아이디어 구체화 실습, 결과물 발표와 피드백 순으로 이어진다. 과학기술과 인문사회, 문화예술의 경계를 넘나들며 연구...",
+          "src": "ttlnews",
           "date": "12/14",
-          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97494",
-          "img": "https://cdn.thefairnews.co.kr/news/thumbnail/202612/97494_145086_4930_v150.jpg"
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172090",
+          "img": "https://cdn.ttlnews.com/news/photo/202612/3172090_814804_1753.png"
         },
         {
-          "title": "신세계면세점, AI로 고객 서비스 혁신…소비자중심경영 4회 연속 인증",
-          "desc": "이번 평가에서는 AI 기술을 접목한 고객 응대 시스템과 외국인·정보 취약계층의 서비스 접근성을 높인 점이 좋은 평가를 받았다. 신세계면세점은 38개 언어를 지원하는 AI 통번역 솔루션을 도입해 외국인 고객과 직원...",
-          "src": "peoplewatch",
+          "title": "광주환경공단 제10대 이성수 이사장 취임…반도체 산업용수·AI 환경관리...",
+          "desc": "이 이사장은 취임과 함께 안전 최우선 현장 중심 책임경영, 디지털·AI 기술 활용 경영혁신, 통합특별시 선도... 공단은 이미 광주제1하수처리장 총인처리시설에 인공지능(AI) 기반 자동제어 실증을 도입해 약품 사용량을 11...",
+          "src": "ttlnews",
           "date": "12/14",
-          "url": "https://www.peoplewatch.co.kr/article/view/ppw202612140005",
-          "img": "https://www.peoplewatch.co.kr/data/ppw/image/2026/12/14/ppw20261214000004.jpg"
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172202",
+          "img": "https://cdn.ttlnews.com/news/photo/202612/3172202_815037_1148.jpg"
         },
         {
-          "title": "“AI확산으로, 기업의 장기적 가치 높일 ‘브랜드 마케팅’ 부활중”",
-          "desc": "실제로 코카콜라는 지난 2년간 크리스마스 광고에 루마의 기술을 활용했다. 다만 소비자들의 불만이 제기된 이후 올해는 다시 인간 제작진이 참여하는 방식으로 돌아가고 있다. AI는 광고 제작비를 낮춤으로써...",
-          "src": "datanews",
+          "title": "[이슈+] 영국 의회, 디지털자산 제도 점검 나서...비트코인은 조사 대상...",
+          "desc": "인공지능(AI)이 스테이블코인에 더할 편익과 위험, 암호 기술을 깨뜨리는 기술이 발전할 경우의 영향도 항목에 들어갔다. 은행권에서 사이버 공격과 전산 장애가 반복되는 상황이 오히려 스테이블코인 도입의 명분을...",
+          "src": "biztribune",
           "date": "12/14",
-          "url": "http://www.datanews.co.kr/news/article.html?no=148115",
-          "img": ""
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364373",
+          "img": "http://www.biztribune.co.kr/news/thumbnail/202612/364373_270782_3918_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "\"금요일마다 왜 이래\"…亞 반도체주, 동반 '폭락' [기업이슈]",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549112?sid=101",
-      "img": "https://img.biz.sbs.co.kr/upload/2026/12/14/vf41797204354109.jpg"
+      "title": "“일반 세제 넣어도 될까”…드럼세탁기 거품이 넘치는 까닭",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=422278",
+      "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17972506016364.jpg"
     },
     {
-      "title": "CES도 IFA도 반도체에 '러브콜'…달라진 글로벌 전시회",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083562?sid=105",
-      "img": "https://image.inews24.com/v1/d9b9bde7e84c5c.jpg"
+      "title": "수면무호흡 잡아내는 머리맡 스마트폰 [내일은 천억클럽]",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110316?sid=101",
+      "img": "https://static.mk.co.kr/2025/economy/images/economy600600.png"
     },
     {
-      "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
-      "url": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101",
-      "img": "https://i3n.news1.kr/system/photos/2026/10/23/8175217/high.jpg"
+      "title": "[삼성전자 굴기] DX, AI 프리미엄 승부수···TV는 플랫폼·가전은 B2B 방...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357394",
+      "img": "https://cdn.greened.kr/news/photo/202612/357394_409942_5933.jpg"
     },
     {
-      "title": "[비즈+]현대차·기아 '셔클', 서울 무인 자율주행택시 운영 맡는다",
-      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121380",
-      "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121380_123998_4713_v150.jpg"
+      "title": "로보락, 글로벌 로봇청소기 시장 1위 수성…드리미 맹추격",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496766?sid=105",
+      "img": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.0bbd55ad90534ebbb06662d58971f45b_P1.png"
     },
     {
-      "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
-      "url": "https://www.globale.co.kr/news/articleView.html?idxno=40941",
-      "img": "https://cdn.globale.co.kr/news/thumbnail/202610/40941_67852_236_v150.jpg"
+      "title": "[車산업 HOT 뉴스] 정부·현대차·車협회, '전기차 국내생산세액공제' 시...",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=155162",
+      "img": "https://cdn.bizwnews.com/news/thumbnail/202612/155162_173272_422_v150.jpg"
     },
     {
-      "title": "2026년 중대재해를 돌아보며",
-      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238207",
-      "img": "https://cdn.labortoday.co.kr/news/thumbnail/202612/238207_116507_1036_v150.jpg"
+      "title": "[이슈플러스] “2~3년이 골든타임”…정부·현대차, 전기차 경쟁력 맞손",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612140127",
+      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/14/sentv20261214000350.jpg"
     }
   ]
 };
