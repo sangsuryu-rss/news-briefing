@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.16 (수) 14:58",
+  "updatedAt": "2026.12.17 (목) 02:17",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자 DX 임원 600여명 연봉 동결… \"내년 흑자 전환 총력\"",
-          "desc": "삼성전자가 반도체 슈퍼사이클에 힘입어 사상 최대 실적을 경신하는 가운데 스마트폰, TV, 생활가전 등 완제품 사업의 수익성이 악화하자 경영진부터 허리띠를 졸라매기로 했다. 16일 삼성전자에 따르면 DX부문 소속...",
-          "src": "the-biz",
-          "date": "12/16",
-          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733564",
-          "img": "https://cdn.the-biz.co.kr/news/photo/202612/733564_941735_4436.jpg"
+          "title": "[뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지",
+          "desc": "◇ 삼성전자, 실적 부진에 DX 임원 600여 명 연봉 동결 삼성전자가 스마트폰과 TV·생활가전 등을 담당하는 DX부문 임원 600여 명 전원의 내년 연봉을 동결하기로 했다고 16일 밝혔다. 회사는 완제품 사업의 실적 부진에...",
+          "src": "issuenbiz",
+          "date": "12/17",
+          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82745",
+          "img": "https://cdn.issuenbiz.com/news/thumbnail/202612/82745_83444_4742_v150.jpg"
         },
         {
-          "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 “시장 탓만 할 수 없...",
-          "desc": "삼성전자 디바이스경험(DX)부문 임원 600여명이 내년 연봉을 동결한다. 메모리 반도체 가격 상승 등으로 스마트폰·TV·가전 사업의 수익성이 악화한 가운데 경영진부터 실적 부진에 책임을 지고 위기 극복에 나서겠다는...",
-          "src": "중앙일보",
-          "date": "12/16",
-          "url": "https://n.news.naver.com/mnews/article/025/0003573005?sid=101",
-          "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/14f87870-af68-43a3-ae89-cac8c92c7e79.jpg"
+          "title": "[최창영의 청년문화 돌아보기] 소유보다 구독… 냉장고도 구독하는 청년...",
+          "desc": "LG전자와 삼성전자는 냉장고, 세탁기, TV 등으로 구독 서비스를 확대하고 있다. 기업 입장에서는 일회성 제품 판매에서 벗어나 안정적인 반복 매출을 확보하고 고객과 지속적인 관계를 형성할 수 있다. 가전산업의 경쟁이...",
+          "src": "m",
+          "date": "12/17",
+          "url": "https://m.skyedaily.com/news_view.html?ID=316287",
+          "img": "https://pds.skyedaily.com/top_image/202612/316287_p.jpg"
         },
         {
-          "title": "삼성·LG, 미국 B2B 가전시장 공략 속도… 현지 공급망 확대",
-          "desc": "삼성전자는 2029년까지 메리티지 홈즈가 건설하는 신규 주택에 냉장고, 세탁기, 건조기, 레인지, 전자레인지, 쿡탑, 빌트인 오븐, 식기세척기 등 생활가전 8종을 공급한다. 삼성전자는 이번 계약을 통해 미국 가전업체...",
-          "src": "the-biz",
+          "title": "삼성전자, 미 주택 건설사 메리티지 홈즈와 2029년까지 가전 독점 공급...",
+          "desc": "이번 계약에 따라 삼성전자는 오는 2029년까지 메리티지 홈즈가 미국 전역에 새롭게 짓는 주거 단지에 주요 생활가전을 단독으로 공급한다. 공급 품목은 냉장고와 세탁기, 건조기, 레인지, 후드 일체형 전자레인지(OTR)...",
+          "src": "ttlnews",
           "date": "12/16",
-          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733558",
-          "img": "https://cdn.the-biz.co.kr/news/photo/202612/733558_941729_2454.jpg"
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172795",
+          "img": "https://cdn.ttlnews.com/news/photo/202612/3172795_816319_233.jpg"
         },
         {
-          "title": "[이영우 칼럼] 이념 투쟁과 노조 리스크에 갇힌 한국, TSMC의 냉혹한 '손...",
-          "desc": "흔한 로봇청소기에 이르기까지 지금의 디지털 모델에서 전부 AI를 장착한 신모델로 바뀌어야 한다. 여기에... 2026년 3분기 TSMC의 글로벌 파운드리 점유율은 74.0%(트렌드포스 기준)로 5.4%에 그친 삼성전자의 14배에 달한다....",
-          "src": "goodnews1",
+          "title": "2027년 AI 이커머스 전략 보여준 2026 다나와 히트브랜드 시상식",
+          "desc": "전자칠판 부문은 프로젝터매니아가, 김치냉장고 부문은 하이얼이 선정됐다. 주방 가사 노동 부담을 줄여 주는 음식물 처리기 부문은 클라(Klaa)가 차지했다. 치열한 기술 경쟁이 벌어지는 로봇청소기 부문에서는...",
+          "src": "동아일보",
           "date": "12/16",
-          "url": "https://www.goodnews1.com/news/articleView.html?idxno=467526",
-          "img": "https://cdn.goodnews1.com/news/thumbnail/202612/467526_6080651_3432_v150.jpg"
+          "url": "https://it.donga.com/110158/",
+          "img": "https://it.donga.com/media/__sized__/images/2026/12/16/47d520011db841be-thumbnail-1920x1080-70.jpg"
         }
       ]
     },
@@ -74,7 +74,7 @@ window.NEWS_DATA = {
           "src": "그린포스트",
           "date": "12/15",
           "url": "https://www.greened.kr/news/articleView.html?idxno=357449",
-          "img": "https://www.greened.kr/news/photo/202612/357449_409975_289.jpg"
+          "img": "https://cdn.greened.kr/news/photo/202612/357449_409975_289.jpg"
         },
         {
           "title": "현대자동차·기아, '전기차 생태계 경쟁력 강화 이행' 업무협약 체결",
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "인터엑스, 2026 IP-R&D 최우수상 '지식재산처장상' 수상…'풀스택 자율제...",
-          "desc": "산업통상부와 삼성전자의 기술나눔 사업을 통해 삼성전자 보유 특허도 이전받았다. 기술특례 기업 300사... 인터엑스는 대기업에서 검증한 자율제조 아키텍처를 계열사와 협력사로 넓히는 한편, 올해 국가산업단지...",
-          "src": "전자신문",
-          "date": "12/16",
-          "url": "https://n.news.naver.com/mnews/article/030/0003497627?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/12/16/news-p.v1.20261216.ece60cfe5fa54e8c872e4f00ae621de7_P1.png"
+          "title": "호남반도체 팹 들어서도 지역기업 납품 '먼 길'",
+          "desc": "1차 협력사로 성장하려면 한층 높은 수준의 역량이 요구된다. 반작업 공간인 챔버 부품이나 가스 공급용 배관 모듈, 클린룸 등이 지역 기업의 진입 가능 분야로 꼽힌다. 삼성전자와 SK하이닉스, 해외 종합반도체기업(IDM)에...",
+          "src": "gjdream",
+          "date": "12/17",
+          "url": "http://www.gjdream.com/news/articleView.html?idxno=675184",
+          "img": "https://cdn.gjdream.com/news/photo/202612/675184_292881_135.jpg"
         },
         {
-          "title": "\"팹 4기론 부족하다\" 기업 요청에 판 키운 '호남 반도체'… 성패 가를 열...",
-          "desc": "소부장 협력사와 가스·화학물질 공급망이 반경 내에 함께 묶여야 공정 수율과 원가 경쟁력을 확보할 수 있다. 이번 확장부지 169만평 확보로 정부가 기존에 제시한 반도체 팹 4기(삼성전자·SK하이닉스 총 800조원 투자...",
-          "src": "디지털데일리",
+          "title": "미중 악수 뒤 한국엔 '세 장의 청구서'…최병일 원장의 경고",
+          "desc": "그는 “부품의 원산지와 국내에서 창출한 부가가치를 자료로 입증하지 못하면 워싱턴의 의심은 더 까다로운 원산지 규정과 더 높은 관세로 돌아올 수 있다”고 경고했다. 국내 대표 반도체 기업인 삼성전자와...",
+          "src": "이데일리",
           "date": "12/16",
-          "url": "https://n.news.naver.com/mnews/article/138/0002252318?sid=105",
-          "img": "https://www.ddaily.co.kr/photos/2026/12/15/2026121514323708083_l.png"
+          "url": "https://n.news.naver.com/mnews/article/018/0006426636?sid=101",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121601002005700210941.jpg"
         },
         {
-          "title": "[주간 재계동향] 배터리·화학 업종 정보량 96% 늘어...LG에너지솔루션...",
-          "desc": "자동차·부품 업종 집계 대상은 현대자동차, 기아, 현대모비스, KG모빌리티, 한국타이어앤테크놀로지다. ◆ 반도체·전자 삼성전자 정보량은 7만5556건으로 5.7% 늘었고 LG전자도 1만1485건으로 5.7% 증가했다....",
-          "src": "thebigdata",
+          "title": "[수도권 규제의 벽] 같은 반도체 벨트, 다른 규제…엇갈린 성장의 희비",
+          "desc": "평택에서는 삼성전자가 P1부터 P6까지 반도체 생산시설을 단계적으로 확충하고 있다. P5는 이미 착공해... 이와 달리 이천시는 SK하이닉스 인근에 대월산업단지를 추가 조성해 협력사를 유치하는 방안을 모색하고 있지만...",
+          "src": "joongboo",
           "date": "12/16",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202612151950259198d0a8833aad_23",
-          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261215195832095380d0a8833aad1230188205.jpg&nmt=23"
+          "url": "https://www.joongboo.com/news/articleView.html?idxno=363745515",
+          "img": "https://cdn.joongboo.com/news/photo/202612/363745515_2528519_4820.jpg"
         },
         {
-          "title": "[SDV 표준화 시대①] 송창현 떠난 1년…정의선 두 번째 SW 실험은 성공할...",
-          "desc": "플랫폼 사업을 총괄하는 박 사장과 전자제어 부품 양산을 맡은 유 대표가 구현할 개발 체계에서 국가표준과 독자 규격의 관계가 중요하다. API를 공통화하면 협력사가 서로 다른 차종·회사에 맞춰 소프트웨어를 다시...",
-          "src": "srtimes",
+          "title": "개발속도·수율 동시에 잡는다…'삼전·닉스' 소부장 강국 일본에서 '승...",
+          "desc": "삼성전자와 SK하이닉스가 소재·부품·장비(소부장) 강국 일본에서 첨단 패키징과 연구개발(R&D) 보폭을... 최태원 회장은 지난 6월 닛케이포럼 한일특별세션에서 반도체와 AI를 양국의 핵심 협력 산업으로 제시한 바 있다....",
+          "src": "greenpostkorea",
           "date": "12/16",
-          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220457",
-          "img": "https://cdn.srtimes.kr/news/thumbnail/202612/220457_225553_549_v150.jpg"
+          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308379",
+          "img": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308379_312393_3127.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[위클리오늘] 산업일반 소식_온라인팜, GC녹십자웰빙(12.16)",
-          "desc": "▲ 은평성모병원에서 의료기기에 부착된 RFID 태그를 활용해 가납 재고를 실사하고 있다. 온라인팜... 향후 AI 기술을 접목해 재고 관리와 수요예측 기능도 고도화한다는 방침이다. 우기석 온라인팜 대표이사는 \"RFID는...",
-          "src": "weeklytoday",
-          "date": "12/16",
-          "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805756",
-          "img": "https://cdn.weeklytoday.com/news/thumbnail/202612/805756_1010463_466_v150.jpg"
+          "title": "지식노동자의 AI공포[MT시평/이병건]",
+          "desc": "친AI 진영에서는 AI회의론자를 '시대착오적 기술 반대자'로 몰 때 사용한다. 반면, 비판 진영은 러다이트를 '기술의 소유와 도입 조건과 싸운 사람들'로 되살리면서 스스로를 러다이트로 규정하기도 한다. 러다이트 담론은...",
+          "src": "머니투데이",
+          "date": "12/17",
+          "url": "https://n.news.naver.com/mnews/article/008/0005456415?sid=110",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1543,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121408133974194_1.jpg"
         },
         {
-          "title": "대기업 데이터에 스타트업 기술 더해",
-          "desc": "기업 내부에 의존하지 않고 외부 회사 기술과 아이디어를 적극 도입해 혁신을 꾀하는 '오픈이노베이션... 25%는 AI를 활용한 공격인 것으로 나타났다. 4건 중 1건은 AI공격인 셈이다. 평균 피해액은 604만 달러(약 81억 2277만...",
-          "src": "idomin",
-          "date": "12/16",
-          "url": "https://www.idomin.com/news/articleView.html?idxno=2022380",
-          "img": ""
+          "title": "경과원, ‘제3회 판다포럼’ 개최… 중소기업 AI 전략 모색",
+          "desc": "김현곤 경과원장은 “AI 전환기에는 단순한 기술 도입을 넘어 일하는 방식 자체를 혁신하는 것이 핵심”이라며 “도내 기업들이 AI를 주도적으로 활용해 실질적인 성과를 내도록 현장 지원을 이어가겠다”고 말했다.",
+          "src": "segye",
+          "date": "12/17",
+          "url": "https://n.news.naver.com/mnews/article/022/0004183695?sid=102",
+          "img": "https://www.segye.com/content/image/2026/12/17/20261217500654.jpg"
         },
         {
-          "title": "‘제각각 바이오’ 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정",
-          "desc": "평가자료 활용 ▴바이오의약품 원료 물질 제조‧품질 인증제 도입 추진 등 제조 및 시장 진입 과정의 불합리한 규제와 제도적 부담을 완화하였다. 한성숙 총리는 “바이오산업이 글로벌 경쟁력을 갖추기 위해서는 기술개...",
+          "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장...",
+          "desc": "있는 AI 에이전트를 선보였다는 점에 주목했습니다. AI를 활용한 사이버 공격에 대한 우려가 커지고 있지만... 앤트로픽이 기업 고객 58곳을 대상으로 인터뷰한 결과 약 3분의 2가 AI 도입으로 신규 채용을 줄였다고...",
+          "src": "한국경제",
+          "date": "12/17",
+          "url": "https://n.news.naver.com/mnews/article/015/0005366661?sid=104",
+          "img": "https://img.hankyung.com/photo/202612/01.46768855.1.jpg"
+        },
+        {
+          "title": "농진청, ‘2026년 AI 이삭이·애즈티스(ASTIS) 활용 경진대회’ 개최",
+          "desc": "‘AI 이삭이 활용 아이디어’ 분야 대상은 함평군농업기술센터가 받았다. 영농 상담 이후 농가가 실제로... 부여군농업기술센터는 농산물안전분석실에 전국 최초로 애즈티즈 연계 무인 단말기 (키오스크)를 도입했다....",
           "src": "newsam",
-          "date": "12/16",
-          "url": "https://www.newsam.co.kr/news/article.html?no=44732",
-          "img": "https://www.newsam.co.kr/data/design/logo/default_image_share_20200311130113.jpg"
-        },
-        {
-          "title": "군산시 '스마트도시 계획' 국토부 승인",
-          "desc": "인공지능(AI)과 정보통신기술(ICT)을 활용해 도시 경쟁력과 시민 삶의 질을 높이기 위해 이번 계획을 수립했다.... 군산시 스마트도시과 김소영과장은 \"스마트도시는 기술 도입 자체가 목적이 아니라 지역의 현안을 해결하고...",
-          "src": "domin",
-          "date": "12/16",
-          "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579060",
-          "img": "https://www.domin.co.kr/news/thumbnail/202612/1579060_798237_485_v150.jpg"
+          "date": "12/17",
+          "url": "https://www.newsam.co.kr/news/article.html?no=44744",
+          "img": "https://www.newsam.co.kr/data/photos/20261251/art_17974351307094_cbab9e.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자 DX 임원 600여명 연봉 동결… \"내년 흑자 전환 총력\"",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733564",
-      "img": "https://cdn.the-biz.co.kr/news/photo/202612/733564_941735_4436.jpg"
+      "title": "[뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82745",
+      "img": "https://cdn.issuenbiz.com/news/thumbnail/202612/82745_83444_4742_v150.jpg"
     },
     {
-      "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 “시장 탓만 할 수 없...",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573005?sid=101",
-      "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/14f87870-af68-43a3-ae89-cac8c92c7e79.jpg"
+      "title": "[최창영의 청년문화 돌아보기] 소유보다 구독… 냉장고도 구독하는 청년...",
+      "url": "https://m.skyedaily.com/news_view.html?ID=316287",
+      "img": "https://pds.skyedaily.com/top_image/202612/316287_p.jpg"
     },
     {
-      "title": "삼성·LG, 미국 B2B 가전시장 공략 속도… 현지 공급망 확대",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733558",
-      "img": "https://cdn.the-biz.co.kr/news/photo/202612/733558_941729_2454.jpg"
+      "title": "삼성전자, 미 주택 건설사 메리티지 홈즈와 2029년까지 가전 독점 공급...",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172795",
+      "img": "https://cdn.ttlnews.com/news/photo/202612/3172795_816319_233.jpg"
     },
     {
-      "title": "[이영우 칼럼] 이념 투쟁과 노조 리스크에 갇힌 한국, TSMC의 냉혹한 '손...",
-      "url": "https://www.goodnews1.com/news/articleView.html?idxno=467526",
-      "img": "https://cdn.goodnews1.com/news/thumbnail/202612/467526_6080651_3432_v150.jpg"
+      "title": "2027년 AI 이커머스 전략 보여준 2026 다나와 히트브랜드 시상식",
+      "url": "https://it.donga.com/110158/",
+      "img": "https://it.donga.com/media/__sized__/images/2026/12/16/47d520011db841be-thumbnail-1920x1080-70.jpg"
     },
     {
       "title": "키움증권 \"미국은 금리 더 올릴까…달러 강세에 자동차·조선주 주목을...",
@@ -284,7 +284,7 @@ window.NEWS_DATA = {
     {
       "title": "기아에 뒤처진 현대차, 진짜 문제는 어디에?...\"소비자의 마음을 읽어라...",
       "url": "https://www.greened.kr/news/articleView.html?idxno=357449",
-      "img": "https://www.greened.kr/news/photo/202612/357449_409975_289.jpg"
+      "img": "https://cdn.greened.kr/news/photo/202612/357449_409975_289.jpg"
     }
   ]
 };
