@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.15 (화) 20:31",
+  "updatedAt": "2026.12.16 (수) 14:58",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
-          "desc": "대장주 삼성전자와 SK하이닉스의 주가가 큰 폭으로 조정돼 저평가 매력이 커진 데다 주주환원 확대와... 조선과 방산, 원전, 철강·석유화학, 가전·디스플레이에는 '비중축소' 의견을 내놨다. 분기별로는 1분기...",
-          "src": "한국경제",
-          "date": "12/15",
-          "url": "https://n.news.naver.com/mnews/article/015/0005366139?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/01.46753658.1.jpg"
+          "title": "삼성전자 DX 임원 600여명 연봉 동결… \"내년 흑자 전환 총력\"",
+          "desc": "삼성전자가 반도체 슈퍼사이클에 힘입어 사상 최대 실적을 경신하는 가운데 스마트폰, TV, 생활가전 등 완제품 사업의 수익성이 악화하자 경영진부터 허리띠를 졸라매기로 했다. 16일 삼성전자에 따르면 DX부문 소속...",
+          "src": "the-biz",
+          "date": "12/16",
+          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733564",
+          "img": "https://cdn.the-biz.co.kr/news/photo/202612/733564_941735_4436.jpg"
         },
         {
-          "title": "가루세제 쓸 땐 액체세제 컵 빼세요",
-          "desc": "통돌이 세탁기에서 가루세제를 사용할 때는 탈착식 액체세제 컵이나 캡을 빼고, 세제통의 가루세제 투입칸에 세제를 넣는 것이 기본이다. LG전자 고객지원은 가루세제를 넣기 전에 액체세제 컵을 제거하라고 안내한다. 삼성...",
-          "src": "vegannews",
-          "date": "12/15",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=422888",
-          "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17973297988709.jpg"
+          "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 “시장 탓만 할 수 없...",
+          "desc": "삼성전자 디바이스경험(DX)부문 임원 600여명이 내년 연봉을 동결한다. 메모리 반도체 가격 상승 등으로 스마트폰·TV·가전 사업의 수익성이 악화한 가운데 경영진부터 실적 부진에 책임을 지고 위기 극복에 나서겠다는...",
+          "src": "중앙일보",
+          "date": "12/16",
+          "url": "https://n.news.naver.com/mnews/article/025/0003573005?sid=101",
+          "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/14f87870-af68-43a3-ae89-cac8c92c7e79.jpg"
         },
         {
-          "title": "가전접근성 평가와 음성 매뉴얼 구축 경험으로 본 장애인 소비자와 AI 맞...",
-          "desc": "세탁·건조 기능을 선택할 때 나는 실제 소리도 들려준다. 삼성전자가 2025년 세탁·건조 가전 6개 제품에 우선 제공한 '모두를 위한 사용법'은 먼지 필터 덮개의 위치를 제품 정면의 오른쪽 위로 짚고, 덮개의 크기를...",
-          "src": "ablenews",
-          "date": "12/15",
-          "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235133",
-          "img": "https://cdn.ablenews.co.kr/news/thumbnail/202612/235133_132810_1931_v150.jpg"
+          "title": "삼성·LG, 미국 B2B 가전시장 공략 속도… 현지 공급망 확대",
+          "desc": "삼성전자는 2029년까지 메리티지 홈즈가 건설하는 신규 주택에 냉장고, 세탁기, 건조기, 레인지, 전자레인지, 쿡탑, 빌트인 오븐, 식기세척기 등 생활가전 8종을 공급한다. 삼성전자는 이번 계약을 통해 미국 가전업체...",
+          "src": "the-biz",
+          "date": "12/16",
+          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733558",
+          "img": "https://cdn.the-biz.co.kr/news/photo/202612/733558_941729_2454.jpg"
         },
         {
-          "title": "[경제소식] 한화생명, 금융취약계층 보호 캠페인",
-          "desc": "삼성운용, KODEX 주주환원고배당주 삼성전자 편입 / 이미지=삼성자산운용 삼성전자, 고배당 ETF에 신규 편입..... 가수 인순이와 김나희가 축하 무대에 올랐으며 참가자들을 대상으로 무선청소기와 커피머신 등을 증정하는...",
-          "src": "4th",
-          "date": "12/15",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2124172",
-          "img": "https://cdn.4th.kr/news/thumbnail/202612/2124172_227986_4437_v150.jpg"
+          "title": "[이영우 칼럼] 이념 투쟁과 노조 리스크에 갇힌 한국, TSMC의 냉혹한 '손...",
+          "desc": "흔한 로봇청소기에 이르기까지 지금의 디지털 모델에서 전부 AI를 장착한 신모델로 바뀌어야 한다. 여기에... 2026년 3분기 TSMC의 글로벌 파운드리 점유율은 74.0%(트렌드포스 기준)로 5.4%에 그친 삼성전자의 14배에 달한다....",
+          "src": "goodnews1",
+          "date": "12/16",
+          "url": "https://www.goodnews1.com/news/articleView.html?idxno=467526",
+          "img": "https://cdn.goodnews1.com/news/thumbnail/202612/467526_6080651_3432_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "AP시스템, 삼성 반도체 협력사 1300억에 인수",
-          "desc": "함께 삼성전자 반도체 협력사인 우익반도체를 공동 인수한다. 15일 투자은행(IB) 업계에 따르면... 우익반도체는 반도체 모듈 및 전자부품 제조기업이다. 1996년 삼성전자 영상사업부·컴퓨터사업부·모듈사업부와...",
-          "src": "한국경제",
-          "date": "12/15",
-          "url": "https://n.news.naver.com/mnews/article/015/0005366086?sid=101",
-          "img": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
+          "title": "인터엑스, 2026 IP-R&D 최우수상 '지식재산처장상' 수상…'풀스택 자율제...",
+          "desc": "산업통상부와 삼성전자의 기술나눔 사업을 통해 삼성전자 보유 특허도 이전받았다. 기술특례 기업 300사... 인터엑스는 대기업에서 검증한 자율제조 아키텍처를 계열사와 협력사로 넓히는 한편, 올해 국가산업단지...",
+          "src": "전자신문",
+          "date": "12/16",
+          "url": "https://n.news.naver.com/mnews/article/030/0003497627?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/12/16/news-p.v1.20261216.ece60cfe5fa54e8c872e4f00ae621de7_P1.png"
         },
         {
-          "title": "블록레이블 회장에 이기홍 전 참테크 대표 취임",
-          "desc": "이후 이 회장은 휴대전화 부품 제조사 참테크를 창업해 삼성전자 1차 협력사로 키우고 코스닥 상장을 이끌었다. 휴대전화 외장 케이스를 생산한 참테크의 연 매출은 창업 이듬해인 2001년 220억원에서 2004년...",
-          "src": "머니투데이",
-          "date": "12/15",
-          "url": "https://n.news.naver.com/mnews/article/008/0005455770?sid=101",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121514424469542_1.jpg"
+          "title": "\"팹 4기론 부족하다\" 기업 요청에 판 키운 '호남 반도체'… 성패 가를 열...",
+          "desc": "소부장 협력사와 가스·화학물질 공급망이 반경 내에 함께 묶여야 공정 수율과 원가 경쟁력을 확보할 수 있다. 이번 확장부지 169만평 확보로 정부가 기존에 제시한 반도체 팹 4기(삼성전자·SK하이닉스 총 800조원 투자...",
+          "src": "디지털데일리",
+          "date": "12/16",
+          "url": "https://n.news.naver.com/mnews/article/138/0002252318?sid=105",
+          "img": "https://www.ddaily.co.kr/photos/2026/12/15/2026121514323708083_l.png"
         },
         {
-          "title": "[릴레이 인터뷰] 한상원 광주상의 회장 \"기업이 오고 싶고, 청년이 머물...",
-          "desc": "▲삼성전자·SK하이닉스 유치는 ‘호남 기피론’을 걷어낼 중요한 계기다. 군공항 이전부지 선정을 위한... 광주상의는 지역 기업의 역량과 참여 분야를 발굴해 대기업·기존 협력사와의 교류의 장을 마련하고, 기술 개발과...",
-          "src": "mdilbo",
-          "date": "12/15",
-          "url": "http://www.mdilbo.com/detail/0kIA7d/761418",
-          "img": "https://www.mdilbo.com/lib/thumb.html?type=file&src=202612/15/20261215165002418319.jpg&w=1200&h=630&webp=0"
+          "title": "[주간 재계동향] 배터리·화학 업종 정보량 96% 늘어...LG에너지솔루션...",
+          "desc": "자동차·부품 업종 집계 대상은 현대자동차, 기아, 현대모비스, KG모빌리티, 한국타이어앤테크놀로지다. ◆ 반도체·전자 삼성전자 정보량은 7만5556건으로 5.7% 늘었고 LG전자도 1만1485건으로 5.7% 증가했다....",
+          "src": "thebigdata",
+          "date": "12/16",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612151950259198d0a8833aad_23",
+          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261215195832095380d0a8833aad1230188205.jpg&nmt=23"
         },
         {
-          "title": "[단독] AP시스템·제이앤PE, ‘삼성전자 1차 협력사’ 우익반도체 품는...",
-          "desc": "(PE)가 삼성전자 반도체 협력사인 우익반도체를 공동 인수한다. AP시스템은 반도체 사업 확장을 위해 오랜... 우익반도체는 반도체 모듈 및 전자부품 제조기업이다. 메모리 칩을 인쇄회로기판(PCB)과 연결하고 최종...",
-          "src": "한국경제",
-          "date": "12/15",
-          "url": "https://n.news.naver.com/mnews/article/015/0005365953?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/01.46753611.1.jpg"
+          "title": "[SDV 표준화 시대①] 송창현 떠난 1년…정의선 두 번째 SW 실험은 성공할...",
+          "desc": "플랫폼 사업을 총괄하는 박 사장과 전자제어 부품 양산을 맡은 유 대표가 구현할 개발 체계에서 국가표준과 독자 규격의 관계가 중요하다. API를 공통화하면 협력사가 서로 다른 차종·회사에 맞춰 소프트웨어를 다시...",
+          "src": "srtimes",
+          "date": "12/16",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220457",
+          "img": "https://cdn.srtimes.kr/news/thumbnail/202612/220457_225553_549_v150.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "철강·전자 넘어 AI 로봇으로…경북 산업체질 혁신",
-          "desc": "전자·반도체와 철강 생산현장에 AI 기술을 도입해 공정 효율과 제조 경쟁력을 높이는 것이 핵심이다.... 산업현장 AI 솔루션 개발을 비롯해 철강 제조공정 개선, 드론과 CCTV를 활용한 도로시설물 관리 등 현장 적용...",
-          "src": "ksmnews",
-          "date": "12/15",
-          "url": "https://www.ksmnews.co.kr/news/view.php?idx=633667",
-          "img": "https://www.ksmnews.co.kr/data/newsThumb/1797321515ADD_thumb580.jpg"
+          "title": "[위클리오늘] 산업일반 소식_온라인팜, GC녹십자웰빙(12.16)",
+          "desc": "▲ 은평성모병원에서 의료기기에 부착된 RFID 태그를 활용해 가납 재고를 실사하고 있다. 온라인팜... 향후 AI 기술을 접목해 재고 관리와 수요예측 기능도 고도화한다는 방침이다. 우기석 온라인팜 대표이사는 \"RFID는...",
+          "src": "weeklytoday",
+          "date": "12/16",
+          "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805756",
+          "img": "https://cdn.weeklytoday.com/news/thumbnail/202612/805756_1010463_466_v150.jpg"
         },
         {
-          "title": "그래파이, AI 경영시스템 국제표준 ‘ISO/IEC 42001’ 인증 획득",
-          "desc": "이번에 획득한 인증은 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 2023년 제정한 AI 분야 첫 경영시스템 국제표준이다. ISO·IEC 42001은 AI 성능이 아니라 AI를 개발하거나 활용하는 조직이 위험을 체계적으로...",
-          "src": "byline",
-          "date": "12/15",
-          "url": "https://byline.network/?p=9004111222632197",
-          "img": "https://cdn.byline.network/wp-content/uploads/2026/12/GraphAI-3.jpg"
+          "title": "대기업 데이터에 스타트업 기술 더해",
+          "desc": "기업 내부에 의존하지 않고 외부 회사 기술과 아이디어를 적극 도입해 혁신을 꾀하는 '오픈이노베이션... 25%는 AI를 활용한 공격인 것으로 나타났다. 4건 중 1건은 AI공격인 셈이다. 평균 피해액은 604만 달러(약 81억 2277만...",
+          "src": "idomin",
+          "date": "12/16",
+          "url": "https://www.idomin.com/news/articleView.html?idxno=2022380",
+          "img": ""
         },
         {
-          "title": "홍성군, 발로 뛰는 현장 복지·AI 안전망 통했다...",
-          "desc": "첨단 디지털 기술을 접목한 선제적 고독사 예방 시스템도 빛을 발했다. 중앙 발굴 대상자 2,065명 중 64.5%(1,332건)에 AI 초기상담을 도입해 복지 욕구를 신속히...",
-          "src": "breaknews",
-          "date": "12/15",
-          "url": "http://www.breaknews.com/1260393",
-          "img": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/8094_2026101330368716.jpg"
+          "title": "‘제각각 바이오’ 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정",
+          "desc": "평가자료 활용 ▴바이오의약품 원료 물질 제조‧품질 인증제 도입 추진 등 제조 및 시장 진입 과정의 불합리한 규제와 제도적 부담을 완화하였다. 한성숙 총리는 “바이오산업이 글로벌 경쟁력을 갖추기 위해서는 기술개...",
+          "src": "newsam",
+          "date": "12/16",
+          "url": "https://www.newsam.co.kr/news/article.html?no=44732",
+          "img": "https://www.newsam.co.kr/data/design/logo/default_image_share_20200311130113.jpg"
         },
         {
-          "title": "HDC현대산업개발, 기업혁신대상 산업부 장관상 수상",
-          "desc": "IPARK현대산업개발은 안전·리스크 관리 중심의 ESG 경영과 AI·드론·로보틱스 등 스마트건설 기술을 활용한... 주거상품에도 안면인식 기반 비접촉 출입 시스템과 AI 월패드, 디지털 헬스케어 등을 도입했다. 임직원...",
-          "src": "동아일보",
-          "date": "12/15",
-          "url": "https://n.news.naver.com/mnews/article/020/0003770027?sid=101",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135207131.2.jpg"
+          "title": "군산시 '스마트도시 계획' 국토부 승인",
+          "desc": "인공지능(AI)과 정보통신기술(ICT)을 활용해 도시 경쟁력과 시민 삶의 질을 높이기 위해 이번 계획을 수립했다.... 군산시 스마트도시과 김소영과장은 \"스마트도시는 기술 도입 자체가 목적이 아니라 지역의 현안을 해결하고...",
+          "src": "domin",
+          "date": "12/16",
+          "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579060",
+          "img": "https://www.domin.co.kr/news/thumbnail/202612/1579060_798237_485_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366139?sid=101",
-      "img": "https://img.hankyung.com/photo/202612/01.46753658.1.jpg"
+      "title": "삼성전자 DX 임원 600여명 연봉 동결… \"내년 흑자 전환 총력\"",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733564",
+      "img": "https://cdn.the-biz.co.kr/news/photo/202612/733564_941735_4436.jpg"
     },
     {
-      "title": "가루세제 쓸 땐 액체세제 컵 빼세요",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=422888",
-      "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17973297988709.jpg"
+      "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 “시장 탓만 할 수 없...",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573005?sid=101",
+      "img": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/14f87870-af68-43a3-ae89-cac8c92c7e79.jpg"
     },
     {
-      "title": "가전접근성 평가와 음성 매뉴얼 구축 경험으로 본 장애인 소비자와 AI 맞...",
-      "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235133",
-      "img": "https://cdn.ablenews.co.kr/news/thumbnail/202612/235133_132810_1931_v150.jpg"
+      "title": "삼성·LG, 미국 B2B 가전시장 공략 속도… 현지 공급망 확대",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733558",
+      "img": "https://cdn.the-biz.co.kr/news/photo/202612/733558_941729_2454.jpg"
     },
     {
-      "title": "[경제소식] 한화생명, 금융취약계층 보호 캠페인",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2124172",
-      "img": "https://cdn.4th.kr/news/thumbnail/202612/2124172_227986_4437_v150.jpg"
+      "title": "[이영우 칼럼] 이념 투쟁과 노조 리스크에 갇힌 한국, TSMC의 냉혹한 '손...",
+      "url": "https://www.goodnews1.com/news/articleView.html?idxno=467526",
+      "img": "https://cdn.goodnews1.com/news/thumbnail/202612/467526_6080651_3432_v150.jpg"
     },
     {
       "title": "키움증권 \"미국은 금리 더 올릴까…달러 강세에 자동차·조선주 주목을...",
