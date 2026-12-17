@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.17 (목) 02:17",
+  "updatedAt": "2026.12.17 (목) 09:09",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지",
-          "desc": "◇ 삼성전자, 실적 부진에 DX 임원 600여 명 연봉 동결 삼성전자가 스마트폰과 TV·생활가전 등을 담당하는 DX부문 임원 600여 명 전원의 내년 연봉을 동결하기로 했다고 16일 밝혔다. 회사는 완제품 사업의 실적 부진에...",
-          "src": "issuenbiz",
+          "title": "삼성전자, AI로 북미 주방 공략…CES 2027서 맞춤형 가전 공개",
+          "desc": "삼성전자가 인공지능(AI)과 현지 소비자의 생활 방식을 반영한 주방가전으로 북미 시장 공략을 강화한다. 삼성전자는 내년 1월 6~9일(현지시간) 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 'CES 2027'을...",
+          "src": "뉴스인사이드",
           "date": "12/17",
-          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82745",
-          "img": "https://cdn.issuenbiz.com/news/thumbnail/202612/82745_83444_4742_v150.jpg"
+          "url": "https://www.newsinside.kr/news/articleView.html?idxno=5073501",
+          "img": "https://cdn.newsinside.kr/news/photo/202612/5073501_944209_42.jpg"
         },
         {
-          "title": "[최창영의 청년문화 돌아보기] 소유보다 구독… 냉장고도 구독하는 청년...",
-          "desc": "LG전자와 삼성전자는 냉장고, 세탁기, TV 등으로 구독 서비스를 확대하고 있다. 기업 입장에서는 일회성 제품 판매에서 벗어나 안정적인 반복 매출을 확보하고 고객과 지속적인 관계를 형성할 수 있다. 가전산업의 경쟁이...",
-          "src": "m",
+          "title": "식재료 챙기는 냉장고, 화력 조절하는 인덕션…CES 2027 삼성관 미리 보...",
+          "desc": "삼성전자는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 북미 시장에 특화된 냉장고와 인덕션 신제품을 공개한다고 17일 밝혔다. 2027년형 ‘비스포크 AI 3도어...",
+          "src": "매일경제",
           "date": "12/17",
-          "url": "https://m.skyedaily.com/news_view.html?ID=316287",
-          "img": "https://pds.skyedaily.com/top_image/202612/316287_p.jpg"
+          "url": "https://n.news.naver.com/mnews/article/009/0005779026?sid=101",
+          "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.22d51646313040e884441f1b7a59d353_R.jpg"
         },
         {
-          "title": "삼성전자, 미 주택 건설사 메리티지 홈즈와 2029년까지 가전 독점 공급...",
-          "desc": "이번 계약에 따라 삼성전자는 오는 2029년까지 메리티지 홈즈가 미국 전역에 새롭게 짓는 주거 단지에 주요 생활가전을 단독으로 공급한다. 공급 품목은 냉장고와 세탁기, 건조기, 레인지, 후드 일체형 전자레인지(OTR)...",
-          "src": "ttlnews",
-          "date": "12/16",
-          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172795",
-          "img": "https://cdn.ttlnews.com/news/photo/202612/3172795_816319_233.jpg"
+          "title": "삼성전자, 미국 5위 주택 건설사 메리티지 홈즈 가전 독점 공급",
+          "desc": "이번 계약에 따라 삼성전자는 메리티지 홈즈가 미국 전역에 건설하는 신규 주택에 설치될 냉장고, 세탁기, 건조기, 레인지, OTR 전자레인지, 쿡탑, 빌트인 오븐, 식기세척기 등을 공급합니다. 특히 삼성전자는 메리티지...",
+          "src": "news",
+          "date": "12/17",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125379",
+          "img": "https://cdn.news.bbsi.co.kr/news/thumbnail/202612/4125379_794728_3614_v150.jpg"
         },
         {
           "title": "2027년 AI 이커머스 전략 보여준 2026 다나와 히트브랜드 시상식",
@@ -61,6 +61,14 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
+          "title": "[Who Is ?] 이지열 디케이티 대표이사",
+          "desc": "△현대·기아차 보조배터리 모듈용 BMS 납품 개시 디케이티가 현대자동차와 기아자동차로부터 차량용 보조배터리 모듈인 P-LBM용 배터리관리시스템(BMS) 납품 자격을 따냈다. 디케이티는 2025년 3월 현대차와 기아차...",
+          "src": "비즈니스포스트",
+          "date": "12/17",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454129",
+          "img": "https://www.businesspost.co.kr/news/photo/202612/20261210102034_34504.jpg"
+        },
+        {
           "title": "키움증권 \"미국은 금리 더 올릴까…달러 강세에 자동차·조선주 주목을...",
           "desc": "자동차 분야에서는 현대차와 기아, 자동차 부품업체인 현대모비스와 한국타이어앤테크놀로지가 환율 변화에 따른 실적 영향을 살펴볼 종목으로 꼽힌다. 조선업에서는 HD한국조선해양과 삼성중공업, 한화오션 등이 달러...",
           "src": "핀포인트뉴스",
@@ -74,7 +82,7 @@ window.NEWS_DATA = {
           "src": "그린포스트",
           "date": "12/15",
           "url": "https://www.greened.kr/news/articleView.html?idxno=357449",
-          "img": "https://cdn.greened.kr/news/photo/202612/357449_409975_289.jpg"
+          "img": "https://www.greened.kr/news/photo/202612/357449_409975_289.jpg"
         },
         {
           "title": "현대자동차·기아, '전기차 생태계 경쟁력 강화 이행' 업무협약 체결",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "12/15",
           "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028290",
           "img": "https://cdn.cnbnews.com/news/photo/202612/1028290_531546_1122.jpg"
-        },
-        {
-          "title": "현대차·기아, 산업부·KAMA와 전기차 생태계 경쟁력 강화…부품업계 AX...",
-          "desc": "이어 \"산업통상부에서 전북 지역에 로봇 부품 클러스터 조성을 추진하고 있는 만큼 현대차·기아도 자동차 부품기업의 로봇 산업 진출을 지원하고 국내 로봇 부품 생태계 조성에 적극 힘을 보내겠다\"고 덧붙였다.",
-          "src": "epnc",
-          "date": "12/15",
-          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411194",
-          "img": "https://cdn.epnc.co.kr/news/photo/202612/411194_412030_2647.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "호남반도체 팹 들어서도 지역기업 납품 '먼 길'",
-          "desc": "1차 협력사로 성장하려면 한층 높은 수준의 역량이 요구된다. 반작업 공간인 챔버 부품이나 가스 공급용 배관 모듈, 클린룸 등이 지역 기업의 진입 가능 분야로 꼽힌다. 삼성전자와 SK하이닉스, 해외 종합반도체기업(IDM)에...",
-          "src": "gjdream",
+          "title": "\"삼성전자, 美텍사스 투자 180조로 확대해 공장 더 짓는다\"",
+          "desc": "여기서 고대역폭 메모리(HBM) 아래 핵심 부품인 베이스다이 등 로직 반도체를 생산할 것으로 보고 있다. 이... 텍사스에 삼성전자 반도체 사업장은 고객과 협력사, 지역사회와 성장해왔다\"고 전했다. 이어 \"이번 투자를...",
+          "src": "daily",
           "date": "12/17",
-          "url": "http://www.gjdream.com/news/articleView.html?idxno=675184",
-          "img": "https://cdn.gjdream.com/news/photo/202612/675184_292881_135.jpg"
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436372",
+          "img": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1436372_1613846_60_v150.jpg"
         },
         {
-          "title": "미중 악수 뒤 한국엔 '세 장의 청구서'…최병일 원장의 경고",
-          "desc": "그는 “부품의 원산지와 국내에서 창출한 부가가치를 자료로 입증하지 못하면 워싱턴의 의심은 더 까다로운 원산지 규정과 더 높은 관세로 돌아올 수 있다”고 경고했다. 국내 대표 반도체 기업인 삼성전자와...",
-          "src": "이데일리",
-          "date": "12/16",
-          "url": "https://n.news.naver.com/mnews/article/018/0006426636?sid=101",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121601002005700210941.jpg"
+          "title": "삼성전자, 美 반도체 투자 181조원으로 확대…첨단 팹 3곳 추가 건설",
+          "desc": "미국 현지 협력업체와 국내 반도체 소재·부품·장비 기업들의 동반 진출 효과도 예상된다. 삼성전자의 생산시설 확대에 맞춰 현지 협력사들이 사업장을 확충하고 있으며, 국내 협력업체들도 미국 시장 진출을 추진하고...",
+          "src": "asiatoday",
+          "date": "12/17",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007056",
+          "img": "https://img.asiatoday.co.kr/file/2026y/12m/17d/2026121701001293400070601.jpg"
         },
         {
-          "title": "[수도권 규제의 벽] 같은 반도체 벨트, 다른 규제…엇갈린 성장의 희비",
-          "desc": "평택에서는 삼성전자가 P1부터 P6까지 반도체 생산시설을 단계적으로 확충하고 있다. P5는 이미 착공해... 이와 달리 이천시는 SK하이닉스 인근에 대월산업단지를 추가 조성해 협력사를 유치하는 방안을 모색하고 있지만...",
-          "src": "joongboo",
-          "date": "12/16",
-          "url": "https://www.joongboo.com/news/articleView.html?idxno=363745515",
-          "img": "https://cdn.joongboo.com/news/photo/202612/363745515_2528519_4820.jpg"
+          "title": "삼성전자, 美 테일러 투자 확대…파운드리 팹 총 4개에 첨단패키징까지",
+          "desc": "차세대  고대역폭메모리(HBM)의 핵심 부품인 베이스다이 등도 생산할 계획인다. 테일러에서 첨단 로직... 텍사스의 삼성전자 반도체 제조 사업장은 고객, 협력사, 지역사회와 함께 성장해왔다\"며 \"이번 투자를 통해 미국...",
+          "src": "thelec",
+          "date": "12/17",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66964",
+          "img": "https://cdn.thelec.kr/news/photo/202612/66964_52717_1917.png"
         },
         {
-          "title": "개발속도·수율 동시에 잡는다…'삼전·닉스' 소부장 강국 일본에서 '승...",
-          "desc": "삼성전자와 SK하이닉스가 소재·부품·장비(소부장) 강국 일본에서 첨단 패키징과 연구개발(R&D) 보폭을... 최태원 회장은 지난 6월 닛케이포럼 한일특별세션에서 반도체와 AI를 양국의 핵심 협력 산업으로 제시한 바 있다....",
-          "src": "greenpostkorea",
-          "date": "12/16",
-          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308379",
-          "img": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308379_312393_3127.jpg"
+          "title": "삼성전자, 美 텍사스에 180조원 승부수…반도체 공장 3곳 더 짓는다",
+          "desc": "핵심 부품이다. 삼성전자는 테일러 사업장을 중심으로 로직 반도체와 메모리 반도체의 통합 역량을... 텍사스의 삼성전자 반도체 제조 사업장은 고객, 협력사, 지역사회와 함께 성장해왔다\"며 \"이번 투자를 통해...",
+          "src": "joongangenews",
+          "date": "12/17",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=571625",
+          "img": "https://cdn.joongangenews.com/news/photo/202612/571625_379944_3947.jpg"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "지식노동자의 AI공포[MT시평/이병건]",
-          "desc": "친AI 진영에서는 AI회의론자를 '시대착오적 기술 반대자'로 몰 때 사용한다. 반면, 비판 진영은 러다이트를 '기술의 소유와 도입 조건과 싸운 사람들'로 되살리면서 스스로를 러다이트로 규정하기도 한다. 러다이트 담론은...",
-          "src": "머니투데이",
+          "title": "의사과학자 103명 배출…바이오헬스 미래인재 육성",
+          "desc": "예측하는 AI 모델을 개발했다. 해당 기술은 혈당 조절 악화 위험이 높은 환자를 조기에 선별하고 진료 일정을 효율적으로 조정하는 등 맞춤형 의료서비스 제공에 활용될 것으로 기대된다. 바이오헬스 아카데미...",
+          "src": "whosaeng",
           "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/008/0005456415?sid=110",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1543,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121408133974194_1.jpg"
+          "url": "http://www.whosaeng.com/176265",
+          "img": ""
         },
         {
-          "title": "경과원, ‘제3회 판다포럼’ 개최… 중소기업 AI 전략 모색",
-          "desc": "김현곤 경과원장은 “AI 전환기에는 단순한 기술 도입을 넘어 일하는 방식 자체를 혁신하는 것이 핵심”이라며 “도내 기업들이 AI를 주도적으로 활용해 실질적인 성과를 내도록 현장 지원을 이어가겠다”고 말했다.",
-          "src": "segye",
+          "title": "국산 AI반도체 성능 객관적으로 검증…TTA 인증 서비스 시작",
+          "desc": "기업들은 국산 AI반도체 도입에 앞서 실제 서비스 환경에서의 응답 속도와 전력 효율 등을 검증한 데이터를 활용할 수 있다. 한국정보통신기술협회(TTA)는 국산 AI반도체 성능 인증 서비스 'K-Perf TTA Verified'를...",
+          "src": "뉴시스",
           "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/022/0004183695?sid=102",
-          "img": "https://www.segye.com/content/image/2026/12/17/20261217500654.jpg"
+          "url": "https://n.news.naver.com/mnews/article/003/0014388659?sid=105",
+          "img": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322095_web.jpg"
         },
         {
-          "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장...",
-          "desc": "있는 AI 에이전트를 선보였다는 점에 주목했습니다. AI를 활용한 사이버 공격에 대한 우려가 커지고 있지만... 앤트로픽이 기업 고객 58곳을 대상으로 인터뷰한 결과 약 3분의 2가 AI 도입으로 신규 채용을 줄였다고...",
-          "src": "한국경제",
+          "title": "법무법인 바른 “ESG 의무공시 대비, 데이터 추적·검증 체계 갖춰야”",
+          "desc": "방안, AI 활용 과정에서의 정보 보안 문제 등이 논의됐다. 발표자들은 “플랫폼 도입 자체보다 회사의 사업 구조와 해외 사업장에 맞는 데이터 기준을 먼저 정립하는 것이 중요하다”며 ESG·준법감시·정보기술(IT)·재무...",
+          "src": "조선일보",
           "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/015/0005366661?sid=104",
-          "img": "https://img.hankyung.com/photo/202612/01.46768855.1.jpg"
+          "url": "https://n.news.naver.com/mnews/article/366/0001212227?sid=102",
+          "img": "https://biz.chosun.com/resizer/v2/E3KBFQPKZRHKDBBOOOICWSZEU4.jpg?auth=b45dea39cead4640baade08e706ffc81df29830026e22a5ce475ae8d261651b8&width=1200&height=630&smart=true"
         },
         {
-          "title": "농진청, ‘2026년 AI 이삭이·애즈티스(ASTIS) 활용 경진대회’ 개최",
-          "desc": "‘AI 이삭이 활용 아이디어’ 분야 대상은 함평군농업기술센터가 받았다. 영농 상담 이후 농가가 실제로... 부여군농업기술센터는 농산물안전분석실에 전국 최초로 애즈티즈 연계 무인 단말기 (키오스크)를 도입했다....",
-          "src": "newsam",
+          "title": "삼일PwC “AI 투자 시대 금융사 경쟁력, 고유 투자전략 개발 역량에 달려...",
+          "desc": "기준으로 AI 도입 효과를 검증해야 한다. 핵심 기술을 자체 구축할 영역과 외부 솔루션을 활용할 영역을 구분하고, 특정 AI 서비스에 대한 과도한 의존도도 관리할 필요가 있다고 덧붙였다. 황학순 PwC컨설팅 파트너는...",
+          "src": "joseilbo",
           "date": "12/17",
-          "url": "https://www.newsam.co.kr/news/article.html?no=44744",
-          "img": "https://www.newsam.co.kr/data/photos/20261251/art_17974351307094_cbab9e.jpg"
+          "url": "https://n.news.naver.com/mnews/article/123/0002396354?sid=101",
+          "img": "https://www.joseilbo.com/gisa_img/17832985931783298593_rozzhj.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지",
-      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82745",
-      "img": "https://cdn.issuenbiz.com/news/thumbnail/202612/82745_83444_4742_v150.jpg"
+      "title": "삼성전자, AI로 북미 주방 공략…CES 2027서 맞춤형 가전 공개",
+      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5073501",
+      "img": "https://cdn.newsinside.kr/news/photo/202612/5073501_944209_42.jpg"
     },
     {
-      "title": "[최창영의 청년문화 돌아보기] 소유보다 구독… 냉장고도 구독하는 청년...",
-      "url": "https://m.skyedaily.com/news_view.html?ID=316287",
-      "img": "https://pds.skyedaily.com/top_image/202612/316287_p.jpg"
+      "title": "식재료 챙기는 냉장고, 화력 조절하는 인덕션…CES 2027 삼성관 미리 보...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779026?sid=101",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.22d51646313040e884441f1b7a59d353_R.jpg"
     },
     {
-      "title": "삼성전자, 미 주택 건설사 메리티지 홈즈와 2029년까지 가전 독점 공급...",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172795",
-      "img": "https://cdn.ttlnews.com/news/photo/202612/3172795_816319_233.jpg"
+      "title": "삼성전자, 미국 5위 주택 건설사 메리티지 홈즈 가전 독점 공급",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125379",
+      "img": "https://cdn.news.bbsi.co.kr/news/thumbnail/202612/4125379_794728_3614_v150.jpg"
     },
     {
       "title": "2027년 AI 이커머스 전략 보여준 2026 다나와 히트브랜드 시상식",
@@ -277,14 +277,14 @@ window.NEWS_DATA = {
       "img": "https://it.donga.com/media/__sized__/images/2026/12/16/47d520011db841be-thumbnail-1920x1080-70.jpg"
     },
     {
+      "title": "[Who Is ?] 이지열 디케이티 대표이사",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454129",
+      "img": "https://www.businesspost.co.kr/news/photo/202612/20261210102034_34504.jpg"
+    },
+    {
       "title": "키움증권 \"미국은 금리 더 올릴까…달러 강세에 자동차·조선주 주목을...",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514398",
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/514398_498633_1148_v150.jpg"
-    },
-    {
-      "title": "기아에 뒤처진 현대차, 진짜 문제는 어디에?...\"소비자의 마음을 읽어라...",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=357449",
-      "img": "https://cdn.greened.kr/news/photo/202612/357449_409975_289.jpg"
     }
   ]
 };
