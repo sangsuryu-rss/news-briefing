@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.17 (목) 22:13",
+  "updatedAt": "2026.12.18 (금) 04:02",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동",
-          "desc": "원해” △삼성전자, TSMC 美독주 제동 -HBM 핵심부품 美생산, 첨단 패키징 투자…빅테크 고객 확보에... 인덕션…삼성 ‘북미 맞춤 가전’ CES서 첫선 -게임하다 막히면 공략법 알려주는 모니터 △산업 -이재현 “향후...",
-          "src": "이데일리",
-          "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/018/0006427283?sid=105",
-          "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
+          "title": "\"물 끓어 넘치면 알아서 불 줄인다\"… 삼성전자, CES 2027서 AI 주방가전...",
+          "desc": "삼성전자가 2027년 1월 미국 라스베이거스에서 열리는 CES 2027에 앞서 4일(현지시간) 단독 전시관에서 '더 퍼스트룩(The First Look)' 행사를 열고 북미 시장에 특화된 주방가전 라인업을 선보인다. 삼성전자는 전시관에...",
+          "src": "woodkorea",
+          "date": "12/18",
+          "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93279",
+          "img": "https://cdn.woodkorea.co.kr/news/photo/202612/93279_106878_3323.jpg"
         },
         {
-          "title": "[증권픽] 한국투자증권, ELW 236종목 신규 상장 외",
-          "desc": "이번 상장 종목은 코스피200을 기초자산으로 하는 지수형 ELW 76종목과 삼성전자, SK하이닉스, 현대차... 세계 최대 IT·가전 전시회 'CES 2027' 개최를 앞두고 국내 로봇 관련주가 상승세를 이어가는 가운데 KODEX...",
-          "src": "newsian",
+          "title": "“담요는 왜 한 장씩 말아 넣을까?” 세탁기 균형 때문",
+          "desc": "삼성전자서비스의 일부 세탁기 안내에 따르면 담요와 이불은 물을 흡수하면서 무게가 늘 수 있어 한 번에 한 장씩 이불 코스로 세탁하는 것이 좋다. 담요를 접어 둥글게 말아 넣으면 무게 중심을 고르게 하는 데 도움이...",
+          "src": "vegannews",
           "date": "12/17",
-          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103442",
-          "img": "https://cdn.newsian.co.kr/news/photo/202612/103442_104496_5845.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=424382",
+          "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17975144328918.jpg"
         },
         {
           "title": "삼성전자, CES 2027에서 북미 겨냥 AI 냉장고·인덕션 공개",
@@ -66,7 +66,7 @@ window.NEWS_DATA = {
           "src": "비즈니스플러스",
           "date": "12/17",
           "url": "https://www.businessplus.kr/news/articleView.html?idxno=121661",
-          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121661_124427_292_v150.jpg"
+          "img": ""
         },
         {
           "title": "미중 휴전 연장 손잡나…반도체·자동차·배터리 판 뒤집기 뇌관 되나",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "공장 자동화 도와주고 첨단 설비도 함께 개발… 대기업·中企 협업 주목",
+          "desc": "전장용 부품 협력사 성우의 협업을 꼽았다. 성우는 지난해 부품 세척 공정에 쓰는 화학약품 단가가 3년 새... 중소벤처기업부는 지난달 삼성전자·현대차·LG전자·포스코 등 11개 대기업 및 중소기업중앙회 등 5개 유관...",
+          "src": "조선일보",
+          "date": "12/18",
+          "url": "https://n.news.naver.com/mnews/article/023/0004016093?sid=101",
+          "img": "https://image.chosun.com/thumb_meta.png"
+        },
+        {
           "title": "삼성, 美 텍사스에 180조 투자… “반도체 공장 3곳 더 짓기로”",
           "desc": "이곳에서는 고대역폭메모리(HBM)의 핵심 부품인 베이스 다이 등 2나노미터(㎚·10억분의 1m) 이하 공정을... 텍사스의 삼성전자 반도체 제조 사업장은 고객, 협력사, 지역사회와 함께 성장해왔다”며 “이번 투자를 통해...",
           "src": "sportsworldi",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/17",
           "url": "https://n.news.naver.com/mnews/article/031/0001085077?sid=105",
           "img": "https://image.inews24.com/v1/ea5a0b80801958.jpg"
-        },
-        {
-          "title": "갤S26·A 물량 감소...삼성MX·디스플레이 1분기 실적 고민",
-          "desc": "삼성전자가 지난 10월 부품협력사에 제시한 올해 4분기 스마트폰 부품 발주량 전망치는 추석 연휴(9월 24~27일) 이전에 제시한 것보다 20~30% 줄어든 바 있다. 4분기 스마트폰 생산량을 당초 목표보다 20~30% 줄였는데...",
-          "src": "ZDNet코리아",
-          "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450078?sid=105",
-          "img": "https://image.zdnet.co.kr/2026/09/04/aef7917962c9fe9534d25ce4c15a156b.png"
         }
       ]
     },
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "종로구, 구정 전 분야에 인공지능 심는다",
-          "desc": "종로구(구청장 유찬종)는 2027년 구정 전반에 인공지능(AI) 기술을 도입해 건강, 복지, 안전, 교육 등 19개... 인공지능과 사물인터넷(IoT)을 활용해 건강 관리와 개선이 필요한 65세 이상 2,000명을 지원하는 사업이다. 고혈압...",
-          "src": "enewstoday",
-          "date": "12/17",
-          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505535",
-          "img": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2505535_1353897_023_v150.jpg"
+          "title": "김현철 클라이브 대표 “'AI 예지보전'으로 설비 고장 사전 대응 추진”",
+          "desc": "AI를 적용하는 기술도 고도화하고 있다. 검증 과제는 다양한 설비와 현장에서 예측 정확도를 유지하는 것이다. 해외 적용을 위해 UL(미국 안전 인증기관) 등 추가 인증을 확보하는 작업도 추진할 계획이다. 통합관제 도입...",
+          "src": "전자신문",
+          "date": "12/18",
+          "url": "https://n.news.naver.com/mnews/article/030/0003498366?sid=102",
+          "img": "https://img.etnews.com/news/article/2026/12/17/news-p.v1.20261217.bb1da76c5cef48c38901ace8f0c553f6_P1.png"
         },
         {
-          "title": "봉화군, 국회서 산림치유 2.0 세미나…암치유 산림회복센터 제안",
-          "desc": "전제로 AI 기반 건강 모니터링과 원격진료를 도입하는 방안도 모색 중이다. 국가암등록통계상 2023년 국내 암유병자는 약 273만 명이다. 조기 발견과 치료기술의 발전으로 암 생존자가 증가하면서 치료 뒤 신체·심리 회복과...",
-          "src": "gukjenews",
-          "date": "12/17",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785731",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3785731_3973413_3151.jpg"
+          "title": "충남도의회, '충남 화재예방을 위한 AI 시스템 활용 방안 연구모임' 제4...",
+          "desc": "충남도의회(의장 조철기)는 17일 의회에서 '충남 화재예방을 위한 AI 시스템 활용 방안 연구모임(대표 정근수... 단순히 AI라는 새로운 기술을 도입하는 데 있는 것이 아니라 화재 위험을 한발 앞서 발견하고 도민의 생명과...",
+          "src": "newstnt",
+          "date": "12/18",
+          "url": "https://www.newstnt.com/news/articleView.html?idxno=734798",
+          "img": "https://cdn.newstnt.com/news/photo/202612/734798_741354_5034.png"
         },
         {
-          "title": "12조 원전 유치부터 지역별 전기요금까지…경북도, 에너지 대전환 결실",
-          "desc": "지난 11월 5일 예비타당성조사를 통과한 해양용 K-MSR 기술개발사업에는 2027년부터 2030년까지 3,173억 원이... 에너지를 활용해 에너지 분권시대를 열고 AI·반도체·수소환원제철이 경북에 뿌리내리도록 하겠다\"는...",
-          "src": "gukjenews",
-          "date": "12/17",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784798",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3784798_3973410_2537.jpg"
+          "title": "韓·페루, 방산 넘어 조선·핵심광물 협력 확대…FTA 고위급 채널 재가동...",
+          "desc": "우선 양 정상은 방산·조선 분야의 협력을 단순한 무기체계 도입을 넘어 산업 전반을 아우르는 중장기... 인공지능(AI)과 디지털 기술을 활용한 민생 분야의 협력도 확대된다. 한국의 첨단 기상·기후 감시 및 예측 기술을...",
+          "src": "news",
+          "date": "12/18",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450206",
+          "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4450206_364438_592_v150.jpg"
         },
         {
-          "title": "충남도, ‘AI 수도’ 비전 선포…2029년까지 3조 4436억 원 투입",
-          "desc": "농어촌 고령화와 인력 부족 문제 해결에도 AI 기술을 활용한다. 작물 생육과 병해충 예측, 축산·수산업의 생산환경 관리에 AI를 도입하고, AI·로봇 농기계 임대사업소를 내년 2곳에서 시범 운영한 뒤 2030년까지 8개...",
-          "src": "서울신문",
-          "date": "12/17",
-          "url": "https://www.metroseoul.co.kr/article/20261217501171",
-          "img": "https://cdn.emetro.co.kr/data2/content/image/2026/12/17/.cache/512/20261217501169.jpg"
+          "title": "공공CCTV 1.7만대 '국산 NPU' 탑재",
+          "desc": "국산 AI반도체의 공공부문 활용확대를 추진한다. 과학기술정보통신부는 한국지능정보사회진흥원(NIA)... 이번 사업은 공공 CCTV 관제현장에 국산 NPU(신경망처리장치)를 대규모로 도입한 첫 사례다....",
+          "src": "머니투데이",
+          "date": "12/18",
+          "url": "https://n.news.naver.com/mnews/article/008/0005457107?sid=105",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=900,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121719570820380_1.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427283?sid=105",
-      "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
+      "title": "\"물 끓어 넘치면 알아서 불 줄인다\"… 삼성전자, CES 2027서 AI 주방가전...",
+      "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93279",
+      "img": "https://cdn.woodkorea.co.kr/news/photo/202612/93279_106878_3323.jpg"
     },
     {
-      "title": "[증권픽] 한국투자증권, ELW 236종목 신규 상장 외",
-      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103442",
-      "img": "https://cdn.newsian.co.kr/news/photo/202612/103442_104496_5845.jpg"
+      "title": "“담요는 왜 한 장씩 말아 넣을까?” 세탁기 균형 때문",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=424382",
+      "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17975144328918.jpg"
     },
     {
       "title": "삼성전자, CES 2027에서 북미 겨냥 AI 냉장고·인덕션 공개",
@@ -277,14 +277,14 @@ window.NEWS_DATA = {
       "img": "https://cdn.newsworks.co.kr/news/photo/202612/907094_910384_5242.png"
     },
     {
-      "title": "[비즈+]현대차·기아, 광주 자율주행 실증에 차량 200대 공급…'아트리...",
-      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121661",
-      "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121661_124427_292_v150.jpg"
-    },
-    {
       "title": "미중 휴전 연장 손잡나…반도체·자동차·배터리 판 뒤집기 뇌관 되나",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515388",
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515388_499569_913_v150.jpg"
+    },
+    {
+      "title": "현대차·기아, 내비로 도로 위 사고 전파…2차 교통사고 예방 맞손",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307461",
+      "img": "https://cdn.financialpost.co.kr/news/photo/202612/307461_415515_282.jpg"
     }
   ]
 };
