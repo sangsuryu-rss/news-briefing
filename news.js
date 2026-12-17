@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.17 (목) 14:57",
+  "updatedAt": "2026.12.17 (목) 22:13",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "OLED 세대교체 바람 탔다…웰킵스하이텍·원익IPS·디바이스 치고 나간다",
-          "desc": "프리미엄 OLED TV와 차량용 디스플레이, 가전 사업의 경쟁력이 부각되면서 관련 테마의 상승 흐름에 힘을 보태고 있다. 디스플레이 패널 분야에서는 삼성전자와 LG디스플레이가 오름세를 보이고 있다. 덕산네오룩스와...",
-          "src": "핀포인트뉴스",
+          "title": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동",
+          "desc": "원해” △삼성전자, TSMC 美독주 제동 -HBM 핵심부품 美생산, 첨단 패키징 투자…빅테크 고객 확보에... 인덕션…삼성 ‘북미 맞춤 가전’ CES서 첫선 -게임하다 막히면 공략법 알려주는 모니터 △산업 -이재현 “향후...",
+          "src": "이데일리",
           "date": "12/17",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515280",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515280_499470_5413_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/018/0006427283?sid=105",
+          "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
         },
         {
-          "title": "다나와, 하반기 히트브랜드 선정…삼성전자·LG전자 등 31개사 수상",
-          "desc": "PC 저장장치 분야에서는 씨게이트가 하드디스크드라이브(HDD)와 외장 HDD, 삼성전자가... 디지털 가전 분야에서는 루메나(가습기·온풍기), 캐논(디지털카메라), 하이얼(김치냉장고) 등이 선정됐다. 다나와는 이날 김정남...",
-          "src": "전자신문",
+          "title": "[증권픽] 한국투자증권, ELW 236종목 신규 상장 외",
+          "desc": "이번 상장 종목은 코스피200을 기초자산으로 하는 지수형 ELW 76종목과 삼성전자, SK하이닉스, 현대차... 세계 최대 IT·가전 전시회 'CES 2027' 개최를 앞두고 국내 로봇 관련주가 상승세를 이어가는 가운데 KODEX...",
+          "src": "newsian",
           "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/030/0003498090?sid=101",
-          "img": "https://img.etnews.com/news/article/2026/12/17/news-p.v1.20261217.fcc2e04b162e4e5896f5cd8e14dbde70_P1.jpg"
+          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103442",
+          "img": "https://cdn.newsian.co.kr/news/photo/202612/103442_104496_5845.jpg"
         },
         {
-          "title": "월풀 텃밭 파고드는 삼성·LG, 美 건설사 손잡고 B2B 가전 공략",
-          "desc": "17일 업계에 따르면 삼성전자는 최근 미국 대형 주택 건설사 메리티지 홈즈와 가전 독점 계약을 체결했다. 계약 기간은 내년부터 2029년까지이며, 공급 품목은 냉장고와 세탁기, 건조기, 레인지, 전자레인지, 쿡탑, 빌트인...",
-          "src": "g-enews",
+          "title": "삼성전자, CES 2027에서 북미 겨냥 AI 냉장고·인덕션 공개",
+          "desc": "삼성전자는 기존 계약업체를 대체, 단독 공급사로 선정됐으며 공급 품목은 냉장고·세탁기·건조기·레인지·OTR 전자레인지·쿡탑·빌트인 오븐·식기세척기 등 8종이다. 특히 CES 2027에서 관련 연결 솔루션을 선보일...",
+          "src": "ngonews",
           "date": "12/17",
-          "url": "https://www.g-enews.com/view.php?ud=202612171338232028b90aa72290_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20260222091616026656ed0c62d4917511780242.jpg"
+          "url": "https://www.ngonews.kr/news/articleView.html?idxno=246308",
+          "img": "https://cdn.ngonews.kr/news/photo/202612/246308_252001_543.jpg"
         },
         {
-          "title": "옵티 AI, '2026 AI 검색 결산 벤치마크' 공개",
-          "desc": "로봇청소기 분야에서는 로보락(75%), 드리미(63%), 삼성전자(56%)가 선두권을 형성했으며, 공기청정기 분야에서는 LG전자(64%)와 삼성전자(58%)가 상위권에 올랐다. 특히 AI 서비스별 추천 결과를 비교한 점도 눈에...",
-          "src": "sisunnews",
+          "title": "삼성 휴머노이드, 엔비디아 아닌 독자 플랫폼 채택…2030년 상용화 목표",
+          "desc": "세탁기·청소기·냉장고·TV 제조, 배를 만드는 작업까지 학습이 가능해 '범용성 있는 로봇'을 개발할 수 있다\"고 강조했다. 크리스 하우저 삼성전자 RX(로보틱스경험) 사업추진실 로보틱스랩장은 \"먼저 제조 현장에서...",
+          "src": "뉴스웍스",
           "date": "12/17",
-          "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251830",
-          "img": "https://cdn.sisunnews.co.kr/news/thumbnail/202612/251830_481639_3838_v150.jpg"
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907094",
+          "img": "https://cdn.newsworks.co.kr/news/photo/202612/907094_910384_5242.png"
         }
       ]
     },
@@ -61,36 +61,36 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
-          "title": "[Who Is ?] 이지열 디케이티 대표이사",
-          "desc": "△현대·기아차 보조배터리 모듈용 BMS 납품 개시 디케이티가 현대자동차와 기아자동차로부터 차량용 보조배터리 모듈인 P-LBM용 배터리관리시스템(BMS) 납품 자격을 따냈다. 디케이티는 2025년 3월 현대차와 기아차...",
-          "src": "비즈니스포스트",
+          "title": "[비즈+]현대차·기아, 광주 자율주행 실증에 차량 200대 공급…'아트리...",
+          "desc": "/사진=현대차·기아 현대자동차와 기아가 광주광역시에서 추진되는 자율주행 실증사업에 차량 200대를 투입하고 자체 인공지능(AI) 기술 검증과 통합 호출 플랫폼 운영을 맡는다. 현대차·기아는 17일...",
+          "src": "비즈니스플러스",
           "date": "12/17",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454129",
-          "img": ""
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121661",
+          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121661_124427_292_v150.jpg"
         },
         {
-          "title": "키움증권 \"미국은 금리 더 올릴까…달러 강세에 자동차·조선주 주목을...",
-          "desc": "자동차 분야에서는 현대차와 기아, 자동차 부품업체인 현대모비스와 한국타이어앤테크놀로지가 환율 변화에 따른 실적 영향을 살펴볼 종목으로 꼽힌다. 조선업에서는 HD한국조선해양과 삼성중공업, 한화오션 등이 달러...",
+          "title": "미중 휴전 연장 손잡나…반도체·자동차·배터리 판 뒤집기 뇌관 되나",
+          "desc": "미국과 중국의 관세 갈등이 완화되면 현대차와 기아 등 자동차 기업은 글로벌 수요와 생산·판매 계획을 둘러싼 불확실성을 일부 덜 수 있다. 다만 미국의 별도 산업정책과 현지 생산 요건, 중국 시장의 경쟁 환경은 여전히...",
           "src": "핀포인트뉴스",
-          "date": "12/15",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514398",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/514398_498633_1148_v150.jpg"
+          "date": "12/17",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515388",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515388_499569_913_v150.jpg"
         },
         {
-          "title": "기아에 뒤처진 현대차, 진짜 문제는 어디에?...\"소비자의 마음을 읽어라...",
-          "desc": "현대차와 기아의 자동차 누적 판매 대수 격차가 줄어들면서 두 기업 간 경쟁이 부각되고 있다. 기아차의 예상을 뛰어넘은 성공...PBV·카니발은 실용성에서 소비자들의 마음을 잡아 기아의 선전사례중 대표적인 것은...",
-          "src": "그린포스트",
-          "date": "12/15",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=357449",
-          "img": "https://www.greened.kr/news/photo/202612/357449_409975_289.jpg"
+          "title": "현대차·기아, 내비로 도로 위 사고 전파…2차 교통사고 예방 맞손",
+          "desc": "것\"이라며 \"산업통상부에서 전북 지역에 로봇 부품 클러스터 조성을 추진하고 있는 만큼, 현대차·기아도 자동차 부품기업의 로봇 산업 진출을 지원하고 국내 로봇 부품 생태계 조성에 적극 힘을 보낼 것\"이라고 전했다.",
+          "src": "financialpost",
+          "date": "12/17",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307461",
+          "img": "https://cdn.financialpost.co.kr/news/photo/202612/307461_415515_282.jpg"
         },
         {
-          "title": "현대자동차·기아, '전기차 생태계 경쟁력 강화 이행' 업무협약 체결",
-          "desc": "만큼 현대차·기아도 자동차 부품 기업의 로봇 산업 진출을 지원하고 국내 로봇 부품 생태계 조성에 적극적으로 힘을 보내겠다\"고 전했다. 이번 협약은 내년부터 시행되는 전기차 국내 생산 세액공제를 마중물로 국내...",
-          "src": "CNB뉴스",
-          "date": "12/15",
-          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028290",
-          "img": "https://cdn.cnbnews.com/news/photo/202612/1028290_531546_1122.jpg"
+          "title": "현대차·기아, 내비게이션 연계 2차 교통사고 예방 추진",
+          "desc": "/사진=현대차·기아  현대자동차와 기아가 경찰이 확인한 도로 사고·위험정보를 차량 내비게이션으로 제공하는 시스템 구축에 나선다. 후방 운전자의 사전 감속을 유도해 2차 교통사고를 예방한다는 취지다. 현대차...",
+          "src": "issuenbiz",
+          "date": "12/17",
+          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82792",
+          "img": "https://cdn.issuenbiz.com/news/thumbnail/202612/82792_83501_3443_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "美 투자 180조 시대 연 삼성전자···국내 '마더팹' 전략은",
-          "desc": "국내 소재·부품·장비 업계에 미칠 영향도 주목된다. 삼성전자의 미국 생산시설 확대는 국내 협력사에 신규 수주와 글로벌 고객사 확보 기회가 될 수 있다. 반면 현지 생산시설 구축에 따른 비용 증가와 전문인력...",
-          "src": "pointdaily",
+          "title": "삼성, 美 텍사스에 180조 투자… “반도체 공장 3곳 더 짓기로”",
+          "desc": "이곳에서는 고대역폭메모리(HBM)의 핵심 부품인 베이스 다이 등 2나노미터(㎚·10억분의 1m) 이하 공정을... 텍사스의 삼성전자 반도체 제조 사업장은 고객, 협력사, 지역사회와 함께 성장해왔다”며 “이번 투자를 통해...",
+          "src": "sportsworldi",
           "date": "12/17",
-          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330394",
-          "img": "https://cdn.pointdaily.co.kr/news/thumbnail/202612/330394_327861_2622_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/396/0000764036?sid=103",
+          "img": "https://www.sportsworldi.com/content/image/2026/12/17/20261217518482.jpg"
         },
         {
-          "title": "삼성전자, 텍사스 공장 3곳 추가 건설…투자 181조원으로 확대",
-          "desc": "팹에서 고대역폭 메모리(HBM) 맨 아래에 있는 핵심 부품인 '베이스 다이' 등 2나노미터(㎚·10억분의 1m) 이하... 텍사스의 삼성전자 반도체 제조 사업장은 고객, 협력사, 지역사회와 함께 성장해왔다”며 “투자 확대를...",
-          "src": "전자신문",
+          "title": "삼성, 美 텍사스 반도체 투자 181조로 확대…이재용, 韓美 반도체 동맹...",
+          "desc": "텍사스주의 삼성전자 반도체 공장은 고객, 협력사, 지역 사회와 함께 성장해 왔다”며 “이번 투자를 통해... 주목할 점은 AI 메모리인 HBM의 핵심 부품인 베이스 다이가 파운드리 공장에서 양산되는 시스템 반도체라는...",
+          "src": "ceoscoredaily",
           "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/030/0003498043?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.7ef6cc95f46f42bc8b18666b5f317d81_P1.png"
+          "url": "https://www.ceoscoredaily.com/page/view/2026121711465085584",
+          "img": "https://www.ceoscoredaily.com/2026/12/17/2026121717274669339_l.jpeg"
         },
         {
-          "title": "삼성, 美 반도체 투자 180조로 확대…\"공장 3곳 추가 건설\"(종합)",
-          "desc": "신규 공장에서는 2나노미터(㎚·10억분의 1m) 이하 첨단 공정을 기반으로 고대역폭메모리(HBM)의 핵심 부품인... 삼성전자는 미국 현지 협력사와의 협업을 확대하는 한편 국내 협력사들의 미국 진출과 현지 반도체...",
-          "src": "뉴스1",
+          "title": "삼성 '턴키'vsTSMC·SK하이닉스 '협업'…美 AI 반도체 경쟁 새 국면",
+          "desc": "첨단 메모리는 한국서…고객사·협력사 따라 해외 거점 확대 삼성전자와 SK하이닉스 모두 첨단 메모리... 일본의 반도체 소재·부품·장비 기업과의 접근성 등이 투자 검토 배경으로 꼽힌다. 다만 일본 투자 여부는...",
+          "src": "아이뉴스24",
           "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/421/0009350867?sid=101",
-          "img": "https://i3n.news1.kr/system/photos/2026/12/17/8268624/high.jpg"
+          "url": "https://n.news.naver.com/mnews/article/031/0001085077?sid=105",
+          "img": "https://image.inews24.com/v1/ea5a0b80801958.jpg"
         },
         {
-          "title": "수익률 상위 대거 등극...2주 남았는데 담아볼까",
-          "desc": "보스턴다이내믹스의 2028년 양산 목표에 앞서 내년부터 국내 부품 협력사에 대한 발주가 본격화할 것으로... 삼성전자 역시 CES 2027에서 첫 자체 휴머노이드를 공개할 예정으로, 제조 현장에서 물체를 집고 조작하는...",
-          "src": "wowtv",
+          "title": "갤S26·A 물량 감소...삼성MX·디스플레이 1분기 실적 고민",
+          "desc": "삼성전자가 지난 10월 부품협력사에 제시한 올해 4분기 스마트폰 부품 발주량 전망치는 추석 연휴(9월 24~27일) 이전에 제시한 것보다 20~30% 줄어든 바 있다. 4분기 스마트폰 생산량을 당초 목표보다 20~30% 줄였는데...",
+          "src": "ZDNet코리아",
           "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/215/0001276551?sid=101",
-          "img": ""
+          "url": "https://n.news.naver.com/mnews/article/092/0002450078?sid=105",
+          "img": "https://image.zdnet.co.kr/2026/09/04/aef7917962c9fe9534d25ce4c15a156b.png"
         }
       ]
     },
@@ -221,70 +221,70 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "우리銀, 'AI 서비스어워드 2026' 시상식서 최고대상 수상",
-          "desc": "우리은행은 은행권 최초로 해외송금 심사 과정에 AI를 도입한 점이 높은 평가를 받았다. AI 도입으로 업무... AI를 활용한 외환 업무 혁신과 내부통제 강화 성과를 인정받은 것\"라며 \"앞으로도 외환 업무 전반에 AI 기술을...",
-          "src": "jasm",
+          "title": "종로구, 구정 전 분야에 인공지능 심는다",
+          "desc": "종로구(구청장 유찬종)는 2027년 구정 전반에 인공지능(AI) 기술을 도입해 건강, 복지, 안전, 교육 등 19개... 인공지능과 사물인터넷(IoT)을 활용해 건강 관리와 개선이 필요한 65세 이상 2,000명을 지원하는 사업이다. 고혈압...",
+          "src": "enewstoday",
           "date": "12/17",
-          "url": "https://www.jasm.co.kr/news/view/328509/?sc=Naver",
-          "img": "https://cdn.jasm.co.kr/news/photo/202612/save_328509_b79954e0-0981-4937-9b94-f7e729ff8353_1.png"
+          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505535",
+          "img": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2505535_1353897_023_v150.jpg"
         },
         {
-          "title": "우리은행, 해외송금 AI 심사 시스템으로 ‘AI 서비스어워드’ 최고대상",
-          "desc": "심사에 AI를 도입했다. 기존에는 직원이 해외송금 증빙서류를 일일이 대조해야 했으나 해당 시스템을 활용... 시스템에는 광학문자인식(OCR) 기술과 대규모언어모델(LLM)이 적용됐으며 송금 정보를 전산에 자동으로...",
-          "src": "socialvalue",
+          "title": "봉화군, 국회서 산림치유 2.0 세미나…암치유 산림회복센터 제안",
+          "desc": "전제로 AI 기반 건강 모니터링과 원격진료를 도입하는 방안도 모색 중이다. 국가암등록통계상 2023년 국내 암유병자는 약 273만 명이다. 조기 발견과 치료기술의 발전으로 암 생존자가 증가하면서 치료 뒤 신체·심리 회복과...",
+          "src": "gukjenews",
           "date": "12/17",
-          "url": "https://www.socialvalue.kr/news/view/1065592405126655",
-          "img": "http://www.socialvalue.kr/news/data/20261217/p1065592405126655_313_thum.png"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785731",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3785731_3973413_3151.jpg"
         },
         {
-          "title": "우리은행, 'AI 서비스어워드 2026' 최고대상…은행권 첫 외화송금 심사...",
-          "desc": "AI 내부통제 시스템을 고도화할 기술적 기반을 마련했다는 설명이다. 강엄필 우리은행 외환사업부장은 \"이번 수상은 AI를 활용한 외환 업무 혁신과 내부통제 강화 성과를 대외적으로 인정받은 결과\"라며 \"앞으로도...",
-          "src": "nextdaily",
+          "title": "12조 원전 유치부터 지역별 전기요금까지…경북도, 에너지 대전환 결실",
+          "desc": "지난 11월 5일 예비타당성조사를 통과한 해양용 K-MSR 기술개발사업에는 2027년부터 2030년까지 3,173억 원이... 에너지를 활용해 에너지 분권시대를 열고 AI·반도체·수소환원제철이 경북에 뿌리내리도록 하겠다\"는...",
+          "src": "gukjenews",
           "date": "12/17",
-          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256128",
-          "img": "https://cdn.nextdaily.co.kr/news/photo/202612/256128_355616_5518.png"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784798",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3784798_3973410_2537.jpg"
         },
         {
-          "title": "대구시, ‘동대구 AI 창업허브’ 개관",
-          "desc": "이들 시설과 장비를 활용해 지역 제조기업의 인공지능(AI) 도입을 돕고, 창업기업이 아이디어를 기술·제품으로 개발해 현장에서 검증하도록 지원한다.대구시는 과학기술정보통신부의 ‘AI테크포트 사업’과 연계해...",
-          "src": "kbsm",
+          "title": "충남도, ‘AI 수도’ 비전 선포…2029년까지 3조 4436억 원 투입",
+          "desc": "농어촌 고령화와 인력 부족 문제 해결에도 AI 기술을 활용한다. 작물 생육과 병해충 예측, 축산·수산업의 생산환경 관리에 AI를 도입하고, AI·로봇 농기계 임대사업소를 내년 2곳에서 시범 운영한 뒤 2030년까지 8개...",
+          "src": "서울신문",
           "date": "12/17",
-          "url": "https://www.kbsm.net/news/view.php?idx=546513",
-          "img": "https://www.kbsm.net/data/newsThumb/1797486883ADD_thumb780.jpg"
+          "url": "https://www.metroseoul.co.kr/article/20261217501171",
+          "img": "https://cdn.emetro.co.kr/data2/content/image/2026/12/17/.cache/512/20261217501169.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "OLED 세대교체 바람 탔다…웰킵스하이텍·원익IPS·디바이스 치고 나간다",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515280",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515280_499470_5413_v150.jpg"
+      "title": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427283?sid=105",
+      "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
     },
     {
-      "title": "다나와, 하반기 히트브랜드 선정…삼성전자·LG전자 등 31개사 수상",
-      "url": "https://n.news.naver.com/mnews/article/030/0003498090?sid=101",
-      "img": "https://img.etnews.com/news/article/2026/12/17/news-p.v1.20261217.fcc2e04b162e4e5896f5cd8e14dbde70_P1.jpg"
+      "title": "[증권픽] 한국투자증권, ELW 236종목 신규 상장 외",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103442",
+      "img": "https://cdn.newsian.co.kr/news/photo/202612/103442_104496_5845.jpg"
     },
     {
-      "title": "월풀 텃밭 파고드는 삼성·LG, 美 건설사 손잡고 B2B 가전 공략",
-      "url": "https://www.g-enews.com/view.php?ud=202612171338232028b90aa72290_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20260222091616026656ed0c62d4917511780242.jpg"
+      "title": "삼성전자, CES 2027에서 북미 겨냥 AI 냉장고·인덕션 공개",
+      "url": "https://www.ngonews.kr/news/articleView.html?idxno=246308",
+      "img": "https://cdn.ngonews.kr/news/photo/202612/246308_252001_543.jpg"
     },
     {
-      "title": "옵티 AI, '2026 AI 검색 결산 벤치마크' 공개",
-      "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251830",
-      "img": "https://cdn.sisunnews.co.kr/news/thumbnail/202612/251830_481639_3838_v150.jpg"
+      "title": "삼성 휴머노이드, 엔비디아 아닌 독자 플랫폼 채택…2030년 상용화 목표",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907094",
+      "img": "https://cdn.newsworks.co.kr/news/photo/202612/907094_910384_5242.png"
     },
     {
-      "title": "키움증권 \"미국은 금리 더 올릴까…달러 강세에 자동차·조선주 주목을...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514398",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/514398_498633_1148_v150.jpg"
+      "title": "[비즈+]현대차·기아, 광주 자율주행 실증에 차량 200대 공급…'아트리...",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121661",
+      "img": "https://cdn.businessplus.kr/news/thumbnail/202612/121661_124427_292_v150.jpg"
     },
     {
-      "title": "기아에 뒤처진 현대차, 진짜 문제는 어디에?...\"소비자의 마음을 읽어라...",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=357449",
-      "img": "https://www.greened.kr/news/photo/202612/357449_409975_289.jpg"
+      "title": "미중 휴전 연장 손잡나…반도체·자동차·배터리 판 뒤집기 뇌관 되나",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515388",
+      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515388_499569_913_v150.jpg"
     }
   ]
 };
