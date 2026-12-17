@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.18 (금) 04:02",
+  "updatedAt": "2026.12.18 (금) 08:39",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "\"물 끓어 넘치면 알아서 불 줄인다\"… 삼성전자, CES 2027서 AI 주방가전...",
-          "desc": "삼성전자가 2027년 1월 미국 라스베이거스에서 열리는 CES 2027에 앞서 4일(현지시간) 단독 전시관에서 '더 퍼스트룩(The First Look)' 행사를 열고 북미 시장에 특화된 주방가전 라인업을 선보인다. 삼성전자는 전시관에...",
-          "src": "woodkorea",
+          "title": "\"삼성전자, 멕시코서 오븐 생산 이달 말까지 중단키로\"",
+          "desc": "클라우디아 셰인바움 대통령은 이중과세가 아니며 투자에도 영향이 없다고 진화에 나섰으나, 국경 지대 가전 공장들의 타격 우려는 여전하다. 삼성전자는 이와 별도로 멕시코 국세청(SAT)과 약 96억 페소(약 6,465억 6...",
+          "src": "뉴스핌",
           "date": "12/18",
-          "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93279",
-          "img": "https://cdn.woodkorea.co.kr/news/photo/202612/93279_106878_3323.jpg"
+          "url": "https://www.newspim.com/news/view/20261218000120",
+          "img": "https://img.newspim.com/news/2026/12/18/2612180835412580_632_tc.jpg"
         },
         {
-          "title": "“담요는 왜 한 장씩 말아 넣을까?” 세탁기 균형 때문",
-          "desc": "삼성전자서비스의 일부 세탁기 안내에 따르면 담요와 이불은 물을 흡수하면서 무게가 늘 수 있어 한 번에 한 장씩 이불 코스로 세탁하는 것이 좋다. 담요를 접어 둥글게 말아 넣으면 무게 중심을 고르게 하는 데 도움이...",
-          "src": "vegannews",
-          "date": "12/17",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=424382",
-          "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17975144328918.jpg"
+          "title": "삼성전자, CES 2027서 북미 특화 냉장고·인덕션 공개",
+          "desc": "삼성전자가 세계 최대 전자·IT 전시회 개막에 앞서 자체 행사를 열고 북미 특화 신제품을 선보인다. 이를... 먼저 2027년형 '비스포크 AI 3도어 프렌치도어'는 'AI 비전'이 적용돼 냉장고 내부 카메라를 통해 식재료의...",
+          "src": "thepublic",
+          "date": "12/18",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=332125",
+          "img": "https://cdn.thepublic.kr/news/photo/202612/332125_336666_4223.jpg"
+        },
+        {
+          "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
+          "desc": "▲ 생성형 AI로 제작한 이미지 ◆ AS 지연·반복 고장에 로봇청소기 누수 피해까지 가전에서는 삼성전자, LG전자, 위니아, 오텍캐리어 등 주요 제조사에서 제품 품질과 AS 분쟁이 끊이질 않았다. 제품 성능이 기대에 미치지...",
+          "src": "소비자가만드는신문",
+          "date": "12/18",
+          "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770730",
+          "img": "https://www.consumernews.co.kr/news/thumbnail/202612/770730_322923_3421_v150.jpg"
         },
         {
           "title": "삼성전자, CES 2027에서 북미 겨냥 AI 냉장고·인덕션 공개",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "12/17",
           "url": "https://www.ngonews.kr/news/articleView.html?idxno=246308",
           "img": "https://cdn.ngonews.kr/news/photo/202612/246308_252001_543.jpg"
-        },
-        {
-          "title": "삼성 휴머노이드, 엔비디아 아닌 독자 플랫폼 채택…2030년 상용화 목표",
-          "desc": "세탁기·청소기·냉장고·TV 제조, 배를 만드는 작업까지 학습이 가능해 '범용성 있는 로봇'을 개발할 수 있다\"고 강조했다. 크리스 하우저 삼성전자 RX(로보틱스경험) 사업추진실 로보틱스랩장은 \"먼저 제조 현장에서...",
-          "src": "뉴스웍스",
-          "date": "12/17",
-          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907094",
-          "img": "https://cdn.newsworks.co.kr/news/photo/202612/907094_910384_5242.png"
         }
       ]
     },
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "안랩, 보안 수요 확대 기대에 급등 [애프터마켓 리뷰]",
+          "desc": "북미 휴머노이드 제조사에는 로봇을 움직이는 구동 부품 샘플을 협력사를 통해 공급하는 단계라고... 마감 상황도 살펴보시면, 삼성전자 4% 가까이 오르면서 18만 원선 회복해냈고요. SK하이닉스는 5.78% 오른 124만 원에...",
+          "src": "biz",
+          "date": "12/18",
+          "url": "https://n.news.naver.com/mnews/article/374/0000550102?sid=101",
+          "img": "https://img.biz.sbs.co.kr/upload/2026/12/18/ghx1797547666447.jpg"
+        },
+        {
+          "title": "삼성전자, 美 반도체 투자 대폭 늘려 '181조원'…첨단 패키징까지 구축",
+          "desc": "국내 소재·부품·장비 협력사들의 미국 동반 진출을 촉진하고 양국 간 산업 협력의 저변을 넓히는 효과도 기대된다. 삼성전자는 생산 인프라 확충과 함께 미국 현지 반도체 인력 양성에도 힘을 쏟을 계획이다....",
+          "src": "머니투데이",
+          "date": "12/18",
+          "url": "https://n.news.naver.com/mnews/article/008/0005457130?sid=101",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=795,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121722051491545_1.jpg"
+        },
+        {
           "title": "공장 자동화 도와주고 첨단 설비도 함께 개발… 대기업·中企 협업 주목",
           "desc": "전장용 부품 협력사 성우의 협업을 꼽았다. 성우는 지난해 부품 세척 공정에 쓰는 화학약품 단가가 3년 새... 중소벤처기업부는 지난달 삼성전자·현대차·LG전자·포스코 등 11개 대기업 및 중소기업중앙회 등 5개 유관...",
           "src": "조선일보",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "12/17",
           "url": "https://n.news.naver.com/mnews/article/396/0000764036?sid=103",
           "img": "https://www.sportsworldi.com/content/image/2026/12/17/20261217518482.jpg"
-        },
-        {
-          "title": "삼성, 美 텍사스 반도체 투자 181조로 확대…이재용, 韓美 반도체 동맹...",
-          "desc": "텍사스주의 삼성전자 반도체 공장은 고객, 협력사, 지역 사회와 함께 성장해 왔다”며 “이번 투자를 통해... 주목할 점은 AI 메모리인 HBM의 핵심 부품인 베이스 다이가 파운드리 공장에서 양산되는 시스템 반도체라는...",
-          "src": "ceoscoredaily",
-          "date": "12/17",
-          "url": "https://www.ceoscoredaily.com/page/view/2026121711465085584",
-          "img": "https://www.ceoscoredaily.com/2026/12/17/2026121717274669339_l.jpeg"
-        },
-        {
-          "title": "삼성 '턴키'vsTSMC·SK하이닉스 '협업'…美 AI 반도체 경쟁 새 국면",
-          "desc": "첨단 메모리는 한국서…고객사·협력사 따라 해외 거점 확대 삼성전자와 SK하이닉스 모두 첨단 메모리... 일본의 반도체 소재·부품·장비 기업과의 접근성 등이 투자 검토 배경으로 꼽힌다. 다만 일본 투자 여부는...",
-          "src": "아이뉴스24",
-          "date": "12/17",
-          "url": "https://n.news.naver.com/mnews/article/031/0001085077?sid=105",
-          "img": "https://image.inews24.com/v1/ea5a0b80801958.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "김현철 클라이브 대표 “'AI 예지보전'으로 설비 고장 사전 대응 추진”",
-          "desc": "AI를 적용하는 기술도 고도화하고 있다. 검증 과제는 다양한 설비와 현장에서 예측 정확도를 유지하는 것이다. 해외 적용을 위해 UL(미국 안전 인증기관) 등 추가 인증을 확보하는 작업도 추진할 계획이다. 통합관제 도입...",
-          "src": "전자신문",
+          "title": "LS일렉트릭, 반도체 변압기 美 특허…북미 DC 배전 시장 공략",
+          "desc": "반도체 변압기는 전력반도체를 활용해 전압을 조절하고 교류(AC)를 직류(DC)로 변환하는 차세대 전력기기다.... 축적하고 기술 완성도를 높이고 있다. LS일렉트릭 관계자는 \"AI 데이터센터 확산으로 고효율·소형 직류 배전...",
+          "src": "g-enews",
           "date": "12/18",
-          "url": "https://n.news.naver.com/mnews/article/030/0003498366?sid=102",
-          "img": "https://img.etnews.com/news/article/2026/12/17/news-p.v1.20261217.bb1da76c5cef48c38901ace8f0c553f6_P1.png"
+          "url": "https://www.g-enews.com/view.php?ud=202612180816496292b90aa72290_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121808205907926b90aa72290210113349.jpg"
         },
         {
-          "title": "충남도의회, '충남 화재예방을 위한 AI 시스템 활용 방안 연구모임' 제4...",
-          "desc": "충남도의회(의장 조철기)는 17일 의회에서 '충남 화재예방을 위한 AI 시스템 활용 방안 연구모임(대표 정근수... 단순히 AI라는 새로운 기술을 도입하는 데 있는 것이 아니라 화재 위험을 한발 앞서 발견하고 도민의 생명과...",
-          "src": "newstnt",
+          "title": "스페이스린텍·JW중외제약, 첫 ‘우주 CRO’ 상업계약…230억 우주의약 ...",
+          "desc": "설계에 활용할 수 있도록 제공한다. 우주에서는 중력에 의한 침강과 대류가 줄어 지상보다 크고 균일한... ‘피지컬 AI’ 사업화를 공식화한 바 있다. 올해 국내 제약사 최초로 해당 시스템을 연구 현장에 도입한 만큼...",
+          "src": "헤럴드경제",
           "date": "12/18",
-          "url": "https://www.newstnt.com/news/articleView.html?idxno=734798",
-          "img": "https://cdn.newstnt.com/news/photo/202612/734798_741354_5034.png"
+          "url": "https://n.news.naver.com/mnews/article/016/0002738712?sid=101",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20251130.fd55c64badd742229a683e5d0e35a2ab_P1.jpg"
         },
         {
-          "title": "韓·페루, 방산 넘어 조선·핵심광물 협력 확대…FTA 고위급 채널 재가동...",
-          "desc": "우선 양 정상은 방산·조선 분야의 협력을 단순한 무기체계 도입을 넘어 산업 전반을 아우르는 중장기... 인공지능(AI)과 디지털 기술을 활용한 민생 분야의 협력도 확대된다. 한국의 첨단 기상·기후 감시 및 예측 기술을...",
-          "src": "news",
+          "title": "[스테이블코인 시대 下] 발행권만으론 부족하다…은행이 빅테크와 손잡...",
+          "desc": "도입 초기 은행권이 과반 지분을 보유한 컨소시엄부터 원화 스테이블코인 발행을 허용하되 핀테크·기술기업... 본 이미지는 생성형 AI를 활용해 제작한 이미지입니다. 이억원 금융위원회 위원장이 지난 11월 24일 서울...",
+          "src": "tfmedia",
           "date": "12/18",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450206",
-          "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4450206_364438_592_v150.jpg"
+          "url": "https://www.tfmedia.co.kr/news/article.html?no=209814",
+          "img": "https://www.tfmedia.co.kr/data/photos/20261251/art_1797408534989_c0f91a.jpg"
         },
         {
-          "title": "공공CCTV 1.7만대 '국산 NPU' 탑재",
-          "desc": "국산 AI반도체의 공공부문 활용확대를 추진한다. 과학기술정보통신부는 한국지능정보사회진흥원(NIA)... 이번 사업은 공공 CCTV 관제현장에 국산 NPU(신경망처리장치)를 대규모로 도입한 첫 사례다....",
-          "src": "머니투데이",
+          "title": "이더리움 재단, 새로운 위협 확인 \"훨씬 치명적\"…비트코인·이더리움 ...",
+          "desc": "이번 경고는 칭화대 카이이 장(Kaiyi Zhang) 연구원이 오픈AI의 GPT-6.3 아스트라를 활용해 제안한 암호 분석... BN254를 활용하는 토네이도 캐시는 이용자의 입출금 내역을 연결하기 어렵게 만드는 영지식증명 기술을...",
+          "src": "digitaltoday",
           "date": "12/18",
-          "url": "https://n.news.naver.com/mnews/article/008/0005457107?sid=105",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=900,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121719570820380_1.jpg"
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723622",
+          "img": "https://cdn.digitaltoday.co.kr/news/photo/202612/723622_670716_192.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "\"물 끓어 넘치면 알아서 불 줄인다\"… 삼성전자, CES 2027서 AI 주방가전...",
-      "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93279",
-      "img": "https://cdn.woodkorea.co.kr/news/photo/202612/93279_106878_3323.jpg"
+      "title": "\"삼성전자, 멕시코서 오븐 생산 이달 말까지 중단키로\"",
+      "url": "https://www.newspim.com/news/view/20261218000120",
+      "img": "https://img.newspim.com/news/2026/12/18/2612180835412580_632_tc.jpg"
     },
     {
-      "title": "“담요는 왜 한 장씩 말아 넣을까?” 세탁기 균형 때문",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=424382",
-      "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17975144328918.jpg"
+      "title": "삼성전자, CES 2027서 북미 특화 냉장고·인덕션 공개",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=332125",
+      "img": "https://cdn.thepublic.kr/news/photo/202612/332125_336666_4223.jpg"
+    },
+    {
+      "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
+      "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770730",
+      "img": "https://www.consumernews.co.kr/news/thumbnail/202612/770730_322923_3421_v150.jpg"
     },
     {
       "title": "삼성전자, CES 2027에서 북미 겨냥 AI 냉장고·인덕션 공개",
       "url": "https://www.ngonews.kr/news/articleView.html?idxno=246308",
       "img": "https://cdn.ngonews.kr/news/photo/202612/246308_252001_543.jpg"
-    },
-    {
-      "title": "삼성 휴머노이드, 엔비디아 아닌 독자 플랫폼 채택…2030년 상용화 목표",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907094",
-      "img": "https://cdn.newsworks.co.kr/news/photo/202612/907094_910384_5242.png"
     },
     {
       "title": "미중 휴전 연장 손잡나…반도체·자동차·배터리 판 뒤집기 뇌관 되나",
