@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.18 (금) 21:52",
+  "updatedAt": "2026.12.19 (토) 03:57",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "애플, 미국산 D램 미리 확보…삼성·SK하이닉스, 美 생산거점이 수주 경...",
+          "desc": "[마이크론] 애플이 미국에서 생산할 저전력 D램을 마이크론으로부터 공급받기로 하면서 삼성전자... 엔비디아는 미국 내 AI 컴퓨팅 인프라 생산을 확대하는 계획을 발표하면서 메모리 분야 공급망 협력사로...",
+          "src": "sateconomy",
+          "date": "12/18",
+          "url": "https://sateconomy.co.kr/news/view/1065623147335175",
+          "img": "https://sateconomy.co.kr/news/data/20261218/p1065623147335175_942_thum.png?12"
+        },
+        {
           "title": "[TOP's Pick] 아이텍, 반도체 넘어 첨단소재 사업 박차 가한다",
           "desc": "글로벌 프리미엄 스마트폰용 고기능성 소재 시장에서 경쟁력을 바탕으로 애플과 삼성전자 등 글로벌 스마트폰 제조사의 부품 협력사를 주요 고객으로 확보하고 있다. 실적 성장세도 가파르다. 지난해 매출액은...",
           "src": "topdaily",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/18",
           "url": "https://n.news.naver.com/mnews/article/215/0001276723?sid=101",
           "img": ""
-        },
-        {
-          "title": "삼성·SK가 그리는 미래 산업지도…반도체·AI '메가프로젝트' 본격화",
-          "desc": "호남과 충청, 영남에도 △AI 반도체 △로봇 △배터리 △정보기술(IT) 부품·소재 등을 중심으로 625조원을 투자할 계획이다. 지역별로는 △호남 425조원 △충청 140조원 △영남 60조원 등이다. 호남에서는 삼성전자가...",
-          "src": "banronbodo",
-          "date": "12/18",
-          "url": "https://www.banronbodo.com/news/articleView.html?idxno=33582",
-          "img": "https://cdn.banronbodo.com/news/photo/202612/33582_50251_5637.jpg"
         }
       ]
     },
@@ -221,36 +221,36 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI로 AI 해킹 막는다…사이버보안 체계 '사후 대응'에서 '선제 방어'로 ...",
-          "desc": "전에 AI로 먼저 찾아내 대응하는 방어체계를 구축하고, 제로트러스트와 양자내성암호(PQC), 양자키분배(QKD) 기술 도입을 확대하겠다\"고 밝혔다. 정부는 이번 종합대책의 실효성을 높이기 위해 관계부처별 세부 이행계획을...",
-          "src": "worktoday",
-          "date": "12/18",
-          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94079",
-          "img": "http://www.worktoday.co.kr/news/thumbnail/202612/94079_135442_3840_v150.jpg"
+          "title": "AI가 결제까지 맡는다…정부, 내년 '에이전트 오픈랩' 가동",
+          "desc": "활용처가 신사업, 제조, 생활 편의로 갈라지는 양상이다. 관건은 내년이다. 정부는 내년 193억원 규모 연구개발(R&D) 사업과 연계해 에이전틱 AI 플랫폼과 통제 기술을 개발하고, 수요·공급 기업 매칭과 안전성 평가·검증...",
+          "src": "goodkyung",
+          "date": "12/19",
+          "url": "https://www.goodkyung.com/news/articleView.html?idxno=294650",
+          "img": "https://cdn.goodkyung.com/news/thumbnail/202612/294650_270106_1923_v150.jpg"
         },
         {
-          "title": "인천대 경영학과, AI 논문 7편 발표…박사과정생 우수논문상",
-          "desc": "최신 기술과 경영 현장에서 독창적인 문제를 찾아 학술 연구로 발전시키도록 한다. 발표 논문이 다룬... 기업의 AI 도입 및 활용 의사결정에 관한 연구', 'AI 추천 시스템: AI 추천 과정에서 사용자의 주체성과 선호...",
-          "src": "gukjenews",
-          "date": "12/18",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786781",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3786781_3974620_3529.png"
+          "title": "한미 민간 원자력 동맹 강화 제언…핵연료·산업 협력 확대",
+          "desc": "원자력 기술의 국제 공급국으로 부상해 미국과 동맹국에 지정학적 위험을 안기고 있다\"며 \"미국과 한국이... 소형모듈원자로와 차세대 원자로는 활용 분야가 더 유연하고 경제성이 높아 원전을 처음 도입하는 국가도 이용할...",
+          "src": "tokenpost",
+          "date": "12/19",
+          "url": "https://www.tokenpost.kr/news/economy/457484",
+          "img": ""
         },
         {
-          "title": "[대학광장] 한양대·상명대·서울시립대·숭실대",
-          "desc": "특히 센서 정보 입력부터 주행 계획과 차량 제어까지 일련의 과정을 인공지능(AI)으로 통합하는 엔드투엔드(End-to-End, E2E) 자율주행 기술을 가상환경에서 검증하고, 상위 팀들이 실제 포뮬러 차량을 활용한 레이싱에...",
-          "src": "m-i",
-          "date": "12/18",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2033017",
-          "img": "https://cdn.m-i.kr/news/photo/202612/2033017_2034259_146.png"
+          "title": "AI 해킹 AI로 막는다‥최대 20년 징역",
+          "desc": "우리 기술로 보안 특화 AI 모델을 개발하고 있습니다. 내년 초부터 이 모델을 활용하여 산업 현장을 사이버... 신고포상금제 도입도 추진됩니다. 정부는 또 개인정보위와 금융위원회 등으로 나뉜 정보 유출 신고 창구를...",
+          "src": "imnews",
+          "date": "12/19",
+          "url": "https://n.news.naver.com/mnews/article/214/0001543171?sid=101",
+          "img": "https://image.imnews.imbc.com/replay/2026/nw2500/article/__icsFiles/afieldfile/2026/12/19/hjs123_20261219_014740_e88a3dc4.jpg"
         },
         {
-          "title": "한난, AI감사위원회 출범…“AI 환경 맞춘 감사 전문성 강화”",
-          "desc": "AI)·스마트안전 및 정보보안 분야 전문가를 AI감사위원으로 위촉했다. 한난은 AI감사위원회를 도입해... 한난은 이를 통해 AX(인공지능 전환) 과정의 위험을 선제적으로 살피고, AI 기술이 활용되는 가운데에서도 독립적인...",
-          "src": "busan",
-          "date": "12/18",
-          "url": "https://n.news.naver.com/mnews/article/082/0001412498?sid=101",
-          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/18/2026121817430315453_l.png"
+          "title": "주간 THE WALL STREET JOURNAL",
+          "desc": "중국의 기술 발전을 뒷받침하는 미국산 인공지능(AI) 모델의 ‘증류’, 다시 말해 ‘절도’를 억제하기... 로보택시와 산업용·가정용 로봇, 기업과 정부를 대상으로 한 우주 자원 활용 서비스 등에 AI를 접목하는...",
+          "src": "한국경제",
+          "date": "12/19",
+          "url": "https://n.news.naver.com/mnews/article/015/0005367557?sid=110",
+          "img": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
         }
       ]
     }
