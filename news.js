@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.18 (금) 14:28",
+  "updatedAt": "2026.12.18 (금) 21:52",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "CES 2027 앞둔 삼성·LG…차세대 '게이밍 모니터' 경쟁 예열",
-          "desc": "삼성전자, 지포스 나우에 HDR10+ 기술 도입 세계 최초 1100㎐ 게이밍 모니터 출시 LG전자, 게임 공략법 알려주는 AI 모니터 공개 [아시아타임즈=김빛나 기자] 세계 최대 가전·IT 전시회 'CES 2027'을 앞두고 삼성전자...",
+          "title": "[주간 거래소 기관] 삼성전자 삼성전기 현대모비스 LG에너지솔루션 SK에...",
+          "desc": "이 밖에 기관은 삼성전자와 삼성전기 외에도 LG전자와 세아베스틸지주 등을 매수했다. LG전자는 가전과 전장, 냉난방공조 사업을 영위하며, 세아베스틸지주는 특수강과 특수합금 소재를 생산한다. 반면 기관이 가장...",
+          "src": "핀포인트뉴스",
+          "date": "12/18",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515926_500079_3637_v150.jpg"
+        },
+        {
+          "title": "진화한 아틀라스 ‘실전 투입’ 준비…LG도 두 발 로봇 공략",
+          "desc": "가전 모터 기술로 로봇 관절 부품을 자체 개발했고, 세탁기 공장에서 클로이드 성능을 시험하고 있습니다. 삼성전자 역시 내년 CES에서 정교한 손동작이 가능한 자체 개발 휴머노이드 로봇을 처음 공개할 것으로...",
+          "src": "서울경제TV",
+          "date": "12/18",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612180110",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/18/sentv20261218000217.jpg"
+        },
+        {
+          "title": "북미 주방 겨냥한 삼성전자…CES 신제품·현지 공급망 확대",
+          "desc": "삼성전자는 최근 미국 대형 주택 건설사 '메리티지 홈즈(Meritage Homes)'의 기존 거래 업체를 제치고 단독 가전 공급사로 선정됐다. 내년부터 2029년까지 신규 주택에 냉장고, 세탁기, 건조기, 레인지, 후드 일체형...",
           "src": "아시아타임즈",
           "date": "12/18",
-          "url": "https://www.asiatime.co.kr/article/20261218500251",
-          "img": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/18/.cache/512/20261218500250.png"
-        },
-        {
-          "title": "LG전자-서울대, '로봇 두뇌' 키운다…실증공간서 클로이드 검증",
-          "desc": "최근에는 미국 테네시 세탁기 공장에서 휴머노이드 '클로이드' 기술검증(PoC)을 진행하며 축적한 데이터를... 삼성전자는 대표이사 직속 RX(로보틱스경험)사업추진실을 신설하고 자회사 레인보우로보틱스와 협업해...",
-          "src": "financialpost",
-          "date": "12/18",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307599",
-          "img": "https://cdn.financialpost.co.kr/news/photo/202612/307599_415896_3628.jpg"
-        },
-        {
-          "title": "'투자환경 악화' 삼성전자 멕시코 공장, 오븐 생산 중단…신규투자 전면...",
-          "desc": "공급하는 것은 물론 미국과 중남미 등지에 수출한다. 멕시코 중부 케레타로에는 냉장고와 세탁기, 건조기 등을 생산하는 생활가전 공장을 두고 있다. 멕시코 티후아나 소재 삼성전자 공장 내부 모습. (사진=삼성전자)",
-          "src": "더구루",
-          "date": "12/18",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111235",
-          "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975518607043_5a9d99.jpg"
+          "url": "https://www.asiatime.co.kr/article/20261218500331",
+          "img": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/18/.cache/512/20261218500330.jpg"
         },
         {
           "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
@@ -61,36 +61,36 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
+          "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
+          "desc": "현대차와 기아 등 자동차주도 강세를 나타냈다. 업종별로는 운송장비와 건설, 기계·장비가 오른 반면 전기·가스와 비금속, 종이·목재 업종은 내렸다. 코스닥 지수는 전장보다 3.46포인트(0.47%) 오른 746.92로 장을...",
+          "src": "고코리아",
+          "date": "12/18",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889784",
+          "img": "https://cdn.gokorea.kr/news/thumbnail/202612/889784_167651_1122_v150.jpg"
+        },
+        {
+          "title": "하나은행·현대차·기아, 해외 협력업체에 4000억원 금융지원",
+          "desc": "이번 협약으로 하나은행과 현대차·기아의 자동차 협력업체 금융지원 범위도 확대된다. 앞서 하나은행은 지난해 8월 현대차·기아, 한국무역보험공사와 '자동차 산업 수출 공급망 강화를 위한 금융지원' 업무협약을...",
+          "src": "safetynews",
+          "date": "12/18",
+          "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252217",
+          "img": "https://cdn.safetynews.co.kr/news/thumbnail/202612/252217_252915_345_v150.jpg"
+        },
+        {
+          "title": "하나은행, 현대차·기아와 자동차 산업 해외진출에 4,000억 원 금융지원",
+          "desc": "한편 하나은행은 지난해 8월에도 현대차·기아, 한국무역보험공사와 자동차 산업 수출 공급망 강화를 위한 금융지원 업무협약을 체결한 바 있다. 하나은행은 이번 협약을 계기로 국내 협력업체에 한정됐던 금융지원...",
+          "src": "factin",
+          "date": "12/18",
+          "url": "https://www.factin.co.kr/news/articleView.html?idxno=7584",
+          "img": "https://cdn.factin.co.kr/news/thumbnail/202612/7584_6372_5327_v150.jpg"
+        },
+        {
           "title": "기아 오토랜드 화성, 2년 연속 ‘폐기물 매립 제로’ 골드 획득",
           "desc": "기아가 자동차 생산 과정에서 발생하는 폐기물의 재활용을 확대하며 자원순환 경영에 속도를 내고 있다.... ▲기아 오토랜드 화성 전경/사진=현대차 제공 폐기물 매립 제로 인증은 사업장에서 발생하는 폐기물의...",
           "src": "socialvalue",
           "date": "12/18",
           "url": "https://www.socialvalue.kr/news/view/1065576438787609",
           "img": "http://www.socialvalue.kr/news/data/20261218/p1065576438787609_654_thum.jpg"
-        },
-        {
-          "title": "기아 오토랜드 화성, 폐기물 매립 제로 2년 연속 골드 인증",
-          "desc": "[사진=현대차·기아] 자동차 생산공정에서 발생하는 폐기물을 얼마나 다시 자원으로 활용하느냐가 제조업의 환경 관리 역량을 가늠하는 요소로 자리 잡고 있다. 기아 오토랜드 화성이 생산 과정에서 나오는...",
-          "src": "straightnews",
-          "date": "12/18",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317993",
-          "img": "https://cdn.straightnews.co.kr/news/thumbnail/202612/317993_232003_217_v150.jpg"
-        },
-        {
-          "title": "[비즈+]현대차·기아, 광주 자율주행 실증에 차량 200대 공급…'아트리...",
-          "desc": "/사진=현대차·기아 현대자동차와 기아가 광주광역시에서 추진되는 자율주행 실증사업에 차량 200대를 투입하고 자체 인공지능(AI) 기술 검증과 통합 호출 플랫폼 운영을 맡는다. 현대차·기아는 17일...",
-          "src": "비즈니스플러스",
-          "date": "12/17",
-          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121661",
-          "img": ""
-        },
-        {
-          "title": "미중 휴전 연장 손잡나…반도체·자동차·배터리 판 뒤집기 뇌관 되나",
-          "desc": "미국과 중국의 관세 갈등이 완화되면 현대차와 기아 등 자동차 기업은 글로벌 수요와 생산·판매 계획을 둘러싼 불확실성을 일부 덜 수 있다. 다만 미국의 별도 산업정책과 현지 생산 요건, 중국 시장의 경쟁 환경은 여전히...",
-          "src": "핀포인트뉴스",
-          "date": "12/17",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515388",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515388_499569_913_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "삼성전자, 美서 'AI 반도체 원스톱' 승부수…대규모 투자의 향방은",
-          "desc": "HBM 베이스다이는 여러 층으로 쌓인 D램의 하단에서 데이터 전송과 제어를 담당하는 핵심 부품이다. 차세대 HBM으로 갈수록 베이스다이에 적용되는 파운드리 기술의 중요성도 커지고 있다. 삼성전자는 국내에서 생산한...",
-          "src": "ekoreanews",
+          "title": "[TOP's Pick] 아이텍, 반도체 넘어 첨단소재 사업 박차 가한다",
+          "desc": "글로벌 프리미엄 스마트폰용 고기능성 소재 시장에서 경쟁력을 바탕으로 애플과 삼성전자 등 글로벌 스마트폰 제조사의 부품 협력사를 주요 고객으로 확보하고 있다. 실적 성장세도 가파르다. 지난해 매출액은...",
+          "src": "topdaily",
           "date": "12/18",
-          "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89786",
-          "img": "https://cdn.ekoreanews.co.kr/news/photo/202612/89786_112778_133.jpg"
+          "url": "https://www.topdaily.kr/articles/113547",
+          "img": "https://assets.repress.co.kr/photos/39cd2fd7a58fc1e762a2780cec57c636/thumb.jpg"
         },
         {
-          "title": "[아듀2026] 기술 탈취부터 특허 역공…韓 산업 덮친 中 '편법 굴기'",
-          "desc": "삼성전자가 1조6000억원을 들여 개발한 18나노(㎚) D램 기술이 유출된 창신메모리(CXMT)가 대표적이다. CXMT는... 기존 협력사인 SK온이 올해 5월 포드와 합작법인 '블루오벌SK' 체제를 정리하고 테네시 공장을...",
-          "src": "조선일보",
+          "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 '연결 함정...",
+          "desc": "분석 결과 핵심 키워드인 '협력사해킹' 주변에는 '삼성전자', '삼성', 'lg', '도요타', '재규어랜드로버', '우버' 같은 글로벌 대기업과 함께 '공장', '생산', '제조', '제조업', '반도체', '부품' 등 산업의 근간을 이루는...",
+          "src": "boannews",
           "date": "12/18",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003573",
-          "img": "https://cdn.it.chosun.com/news/photo/202612/3000000003573_504076_67.jpg"
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
+          "img": "https://cdn.boannews.com/news/photo/202612/148106_131148_3213.jpg"
         },
         {
-          "title": "삼성 180조·TSMC 31조·스페이스X 23조…텍사스에 AI 반도체 공급망 집결",
-          "desc": "한국 반도체 소재·부품·장비 기업들의 현지 진출도 가속화되는 가운데 대규모 산업용 전력과 용수... 기존 삼성전자 협력사와 미국 현지 고객사를 확보하려는 신규 기업을 입주 대상으로 삼고 있다. 초순수...",
-          "src": "impacton",
+          "title": "삼성전자 통큰 텍사스 투자…소부장株 웃기 어려운 이유 [B급기자의 B급...",
+          "desc": "삼성전자가 미국 텍사스 반도체 투자 규모를 기존보다 130조원 늘려 최대 181조원까지 확대하기로 했다. 초대형 투자 소식이 전해지자 주식시장에서는 국내 소재·부품·장비(소부장) 기업들의 동반 수혜를 기대하는...",
+          "src": "wowtv",
           "date": "12/18",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=31184",
-          "img": "https://cdn.impacton.net/news/photo/202612/31184_41389_5426.png"
+          "url": "https://n.news.naver.com/mnews/article/215/0001276723?sid=101",
+          "img": ""
         },
         {
-          "title": "삼성전자, 베트남 생산기지 '뿌리' 다진다…푸토성 소부장 기업 체질 개...",
-          "desc": "푸토성은 베트남 북부의 대표적인 전자부품 산업 집적지로 삼성전자 협력사들이 대거 포진해 있다. 지난 8월 기준 전자산업 분야 소재·부품 기업 500곳 가운데 45곳이 삼성전자 1차 협력사다. 2차 협력사도 약 80곳에...",
-          "src": "더구루",
+          "title": "삼성·SK가 그리는 미래 산업지도…반도체·AI '메가프로젝트' 본격화",
+          "desc": "호남과 충청, 영남에도 △AI 반도체 △로봇 △배터리 △정보기술(IT) 부품·소재 등을 중심으로 625조원을 투자할 계획이다. 지역별로는 △호남 425조원 △충청 140조원 △영남 60조원 등이다. 호남에서는 삼성전자가...",
+          "src": "banronbodo",
           "date": "12/18",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111241",
-          "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975566448185_d8fc3b.jpg"
+          "url": "https://www.banronbodo.com/news/articleView.html?idxno=33582",
+          "img": "https://cdn.banronbodo.com/news/photo/202612/33582_50251_5637.jpg"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI기본법 손질…병원·은행·채용기업 'AI 활용' 알려야",
-          "desc": "이진수 국장은 \"내부적으로 방침이 정해진 상황은 아니다\"라며 \"기술 변화와 해외 동향 등을 살피며 이해관계자 의견을 수렴하고 늦지 않은 시기에 밝히겠다\"고 말했다. 연구반 내에서도 금지 AI 도입 여부 등은 끝내...",
-          "src": "조선일보",
+          "title": "AI로 AI 해킹 막는다…사이버보안 체계 '사후 대응'에서 '선제 방어'로 ...",
+          "desc": "전에 AI로 먼저 찾아내 대응하는 방어체계를 구축하고, 제로트러스트와 양자내성암호(PQC), 양자키분배(QKD) 기술 도입을 확대하겠다\"고 밝혔다. 정부는 이번 종합대책의 실효성을 높이기 위해 관계부처별 세부 이행계획을...",
+          "src": "worktoday",
           "date": "12/18",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003727",
-          "img": "https://cdn.it.chosun.com/news/photo/202612/3000000003727_504257_3411.png"
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94079",
+          "img": "http://www.worktoday.co.kr/news/thumbnail/202612/94079_135442_3840_v150.jpg"
         },
         {
-          "title": "AI 일상화에 보안체계 대수술…기업 책임 강화·해킹 처벌 두 배로",
-          "desc": "AI를 의료·금융·행정 등 국민 생활 전반에 도입하는 동시에 기술 활용에 따른 기업의 책임과 안전 기준을 강화한다. 사고 발생 이후 제재하는 기존 방식에서 벗어나 사전 예방부터 피해 확산 차단, 피해자 권리구제까지...",
-          "src": "한스경제",
+          "title": "인천대 경영학과, AI 논문 7편 발표…박사과정생 우수논문상",
+          "desc": "최신 기술과 경영 현장에서 독창적인 문제를 찾아 학술 연구로 발전시키도록 한다. 발표 논문이 다룬... 기업의 AI 도입 및 활용 의사결정에 관한 연구', 'AI 추천 시스템: AI 추천 과정에서 사용자의 주체성과 선호...",
+          "src": "gukjenews",
           "date": "12/18",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896062",
-          "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/896062_923491_272_v150.jpg"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786781",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3786781_3974620_3529.png"
         },
         {
-          "title": "SK하이닉스, TSMC·ASML과 반도체 기술 동맹…차세대 EUV 공정 혁신 가속",
-          "desc": "TSMC는 2030년 첨단 파운드리 공정에 해당 기술을 도입할 계획이다. 대형 포토마스크의 시험 생산시설은 2031년 구축하고, 2033년에는 첨단 반도체 양산에 활용할 수 있는 기술 기반을 마련한다는 것이 협의체의 중장기...",
-          "src": "jemin",
+          "title": "[대학광장] 한양대·상명대·서울시립대·숭실대",
+          "desc": "특히 센서 정보 입력부터 주행 계획과 차량 제어까지 일련의 과정을 인공지능(AI)으로 통합하는 엔드투엔드(End-to-End, E2E) 자율주행 기술을 가상환경에서 검증하고, 상위 팀들이 실제 포뮬러 차량을 활용한 레이싱에...",
+          "src": "m-i",
           "date": "12/18",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852847",
-          "img": "https://cdn.jemin.com/news/thumbnail/202612/852847_440578_2621_v150.jpg"
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2033017",
+          "img": "https://cdn.m-i.kr/news/photo/202612/2033017_2034259_146.png"
         },
         {
-          "title": "정부·산업계, 에이전틱 AI 시장 키운다…내년 1000개 유통 목표",
-          "desc": "미소정보기술, 오브젠, 신한카드, 티냅스 등 4개 기업이 부총리 표창을 받았다. 배경훈 부총리 겸 과기정통부 장관은 \"정부가 지향하는 것은 개별 AI 서비스 성공을 넘어 국민의 AI 활용이 기업의 성장 기회로 이어지고...",
-          "src": "ZDNet코리아",
+          "title": "한난, AI감사위원회 출범…“AI 환경 맞춘 감사 전문성 강화”",
+          "desc": "AI)·스마트안전 및 정보보안 분야 전문가를 AI감사위원으로 위촉했다. 한난은 AI감사위원회를 도입해... 한난은 이를 통해 AX(인공지능 전환) 과정의 위험을 선제적으로 살피고, AI 기술이 활용되는 가운데에서도 독립적인...",
+          "src": "busan",
           "date": "12/18",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450191?sid=105",
-          "img": "https://image.zdnet.co.kr/2026/12/18/8c36a1b91a79ea737cb0ca20adf2e527.png"
+          "url": "https://n.news.naver.com/mnews/article/082/0001412498?sid=101",
+          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/18/2026121817430315453_l.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "CES 2027 앞둔 삼성·LG…차세대 '게이밍 모니터' 경쟁 예열",
-      "url": "https://www.asiatime.co.kr/article/20261218500251",
-      "img": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/18/.cache/512/20261218500250.png"
+      "title": "[주간 거래소 기관] 삼성전자 삼성전기 현대모비스 LG에너지솔루션 SK에...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926",
+      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515926_500079_3637_v150.jpg"
     },
     {
-      "title": "LG전자-서울대, '로봇 두뇌' 키운다…실증공간서 클로이드 검증",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307599",
-      "img": "https://cdn.financialpost.co.kr/news/photo/202612/307599_415896_3628.jpg"
+      "title": "진화한 아틀라스 ‘실전 투입’ 준비…LG도 두 발 로봇 공략",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612180110",
+      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/18/sentv20261218000217.jpg"
     },
     {
-      "title": "'투자환경 악화' 삼성전자 멕시코 공장, 오븐 생산 중단…신규투자 전면...",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111235",
-      "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975518607043_5a9d99.jpg"
+      "title": "북미 주방 겨냥한 삼성전자…CES 신제품·현지 공급망 확대",
+      "url": "https://www.asiatime.co.kr/article/20261218500331",
+      "img": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/18/.cache/512/20261218500330.jpg"
     },
     {
       "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
@@ -277,14 +277,14 @@ window.NEWS_DATA = {
       "img": "https://www.consumernews.co.kr/news/thumbnail/202612/770730_322923_3421_v150.jpg"
     },
     {
-      "title": "기아 오토랜드 화성, 2년 연속 ‘폐기물 매립 제로’ 골드 획득",
-      "url": "https://www.socialvalue.kr/news/view/1065576438787609",
-      "img": "http://www.socialvalue.kr/news/data/20261218/p1065576438787609_654_thum.jpg"
+      "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889784",
+      "img": "https://cdn.gokorea.kr/news/thumbnail/202612/889784_167651_1122_v150.jpg"
     },
     {
-      "title": "기아 오토랜드 화성, 폐기물 매립 제로 2년 연속 골드 인증",
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317993",
-      "img": "https://cdn.straightnews.co.kr/news/thumbnail/202612/317993_232003_217_v150.jpg"
+      "title": "하나은행·현대차·기아, 해외 협력업체에 4000억원 금융지원",
+      "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252217",
+      "img": "https://cdn.safetynews.co.kr/news/thumbnail/202612/252217_252915_345_v150.jpg"
     }
   ]
 };
