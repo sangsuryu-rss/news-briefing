@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.19 (토) 03:57",
+  "updatedAt": "2026.12.19 (토) 08:43",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[주간 거래소 기관] 삼성전자 삼성전기 현대모비스 LG에너지솔루션 SK에...",
-          "desc": "이 밖에 기관은 삼성전자와 삼성전기 외에도 LG전자와 세아베스틸지주 등을 매수했다. LG전자는 가전과 전장, 냉난방공조 사업을 영위하며, 세아베스틸지주는 특수강과 특수합금 소재를 생산한다. 반면 기관이 가장...",
-          "src": "핀포인트뉴스",
-          "date": "12/18",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515926_500079_3637_v150.jpg"
+          "title": "[단독] 삼성, 가전 적자 메우기? 수리비 이어 이전비 인상 [많이 본 경제...",
+          "desc": "삼성전자가 새해부터 가전제품 설치, 관리 비용을 인상합니다. 구체적으로 뭐가 어떻게 오르는 건지, 기사 보고 오겠습니다. 이번 가격 인상, 잘 나가는 반도체와 달리 찬바람이 불고 있는 삼성전자 완제품 부문 실적과...",
+          "src": "biz",
+          "date": "12/19",
+          "url": "https://n.news.naver.com/mnews/article/374/0000550300?sid=101",
+          "img": "https://img.biz.sbs.co.kr/upload/2026/12/17/Usp1797495443159.jpg"
         },
         {
-          "title": "진화한 아틀라스 ‘실전 투입’ 준비…LG도 두 발 로봇 공략",
-          "desc": "가전 모터 기술로 로봇 관절 부품을 자체 개발했고, 세탁기 공장에서 클로이드 성능을 시험하고 있습니다. 삼성전자 역시 내년 CES에서 정교한 손동작이 가능한 자체 개발 휴머노이드 로봇을 처음 공개할 것으로...",
-          "src": "서울경제TV",
-          "date": "12/18",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612180110",
-          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/18/sentv20261218000217.jpg"
+          "title": "[르포] 수출은 웃는데 골목은 운다…팔면 손해, 접으면 빚",
+          "desc": "거리엔 냉장고·조리대 쌓이고 손님 뜸해 ● “2026년 들어 경기 급하강…지하로 내려가는 기분”... 삼성전자의 2026년 3분기 영업이익은 107조4000억 원에 달했다. 반도체 생산시설이 들어선 일부 지역에서는 호황의...",
+          "src": "동아일보",
+          "date": "12/19",
+          "url": "https://n.news.naver.com/mnews/article/262/0000019936?sid=101",
+          "img": "https://dimg.donga.com/ugc/CDB/SHINDONGA/Article/6b/24/de/35/6b24de351ecda0a0a0a.png"
         },
         {
-          "title": "북미 주방 겨냥한 삼성전자…CES 신제품·현지 공급망 확대",
-          "desc": "삼성전자는 최근 미국 대형 주택 건설사 '메리티지 홈즈(Meritage Homes)'의 기존 거래 업체를 제치고 단독 가전 공급사로 선정됐다. 내년부터 2029년까지 신규 주택에 냉장고, 세탁기, 건조기, 레인지, 후드 일체형...",
-          "src": "아시아타임즈",
-          "date": "12/18",
-          "url": "https://www.asiatime.co.kr/article/20261218500331",
-          "img": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/18/.cache/512/20261218500330.jpg"
+          "title": "삼성 스마트싱스 유료화 후폭풍…홈 어시스턴트 측, 직접 연동 권고",
+          "desc": "다만 스마트싱스 클라우드에 의존하는 일부 삼성전자 세탁기와 건조기, 냉장고 등은 기존 기능을 그대로 구현하기 어려워 별도의 대체 기술이 필요하다. 삼성전자는 이번 유료화가 스마트싱스 플랫폼의 안정성과...",
+          "src": "kpinews",
+          "date": "12/19",
+          "url": "https://www.kpinews.kr/newsView/1065561767739733",
+          "img": "https://kpinews.kr/data/upi/image/2026/12/19/p1065561767739733_748_thum.jpg"
         },
         {
           "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI가 결제까지 맡는다…정부, 내년 '에이전트 오픈랩' 가동",
-          "desc": "활용처가 신사업, 제조, 생활 편의로 갈라지는 양상이다. 관건은 내년이다. 정부는 내년 193억원 규모 연구개발(R&D) 사업과 연계해 에이전틱 AI 플랫폼과 통제 기술을 개발하고, 수요·공급 기업 매칭과 안전성 평가·검증...",
-          "src": "goodkyung",
+          "title": "정부, '해커 무력화 협의체' 구성···처벌 2배 강화 추진",
+          "desc": "해킹 범죄에 대한 법정형을 현행의 두 배로 높이고 과학기술정보통신부와 한국인터넷진흥원(KISA)에... 갖추겠다\"며 \"AI를 활용한 공격에 대비해 제로트러스트, 양자내성암호(PQC), 양자키분배(QKD) 시스템 도입을 적극...",
+          "src": "seoulfn",
           "date": "12/19",
-          "url": "https://www.goodkyung.com/news/articleView.html?idxno=294650",
-          "img": "https://cdn.goodkyung.com/news/thumbnail/202612/294650_270106_1923_v150.jpg"
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646251",
+          "img": "https://cdn.seoulfn.com/news/photo/202612/646251_451728_1226.jpg"
         },
         {
-          "title": "한미 민간 원자력 동맹 강화 제언…핵연료·산업 협력 확대",
-          "desc": "원자력 기술의 국제 공급국으로 부상해 미국과 동맹국에 지정학적 위험을 안기고 있다\"며 \"미국과 한국이... 소형모듈원자로와 차세대 원자로는 활용 분야가 더 유연하고 경제성이 높아 원전을 처음 도입하는 국가도 이용할...",
-          "src": "tokenpost",
+          "title": "기업은 6개월 만에 날리는데 정부는 '사타' 1년… K-드론, 전력화 속도 ...",
+          "desc": "검증기를 활용한 기술검증에 들어갔다. KAI-LUCAS(루카스)는 개전 초기 적 방공망에 대응하기 위한 장거리... 신규 무기 체계 도입을 위해선 예산 편성 전 사업타당성 조사가 이뤄져야 하기 때문이다. 사업타당성 조사는...",
+          "src": "조선일보",
           "date": "12/19",
-          "url": "https://www.tokenpost.kr/news/economy/457484",
-          "img": ""
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003750",
+          "img": "https://cdn.it.chosun.com/news/photo/202612/3000000003750_504299_2127.jpg"
         },
         {
-          "title": "AI 해킹 AI로 막는다‥최대 20년 징역",
-          "desc": "우리 기술로 보안 특화 AI 모델을 개발하고 있습니다. 내년 초부터 이 모델을 활용하여 산업 현장을 사이버... 신고포상금제 도입도 추진됩니다. 정부는 또 개인정보위와 금융위원회 등으로 나뉜 정보 유출 신고 창구를...",
-          "src": "imnews",
+          "title": "[통신리뷰] LG유플러스, 고객 추천 조사 IPTV·초고속인터넷 2년 연속 1위...",
+          "desc": "홈서비스 설치와 사후관리 현장에는 AI 업무 비서를 도입했다. 설치기사가 현장에서 장비별 점검 방법과... 효과적으로 활용해 추천 정확도를 높이는 AI 기술에 관한 논문이 각각 'NeurIPS(신경정보처리시스템학회) 2026...",
+          "src": "더구루",
           "date": "12/19",
-          "url": "https://n.news.naver.com/mnews/article/214/0001543171?sid=101",
-          "img": "https://image.imnews.imbc.com/replay/2026/nw2500/article/__icsFiles/afieldfile/2026/12/19/hjs123_20261219_014740_e88a3dc4.jpg"
+          "url": "https://www.theguru.co.kr/news/article.html?no=111290",
+          "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975994149818_1240bd.jpg"
         },
         {
-          "title": "주간 THE WALL STREET JOURNAL",
-          "desc": "중국의 기술 발전을 뒷받침하는 미국산 인공지능(AI) 모델의 ‘증류’, 다시 말해 ‘절도’를 억제하기... 로보택시와 산업용·가정용 로봇, 기업과 정부를 대상으로 한 우주 자원 활용 서비스 등에 AI를 접목하는...",
-          "src": "한국경제",
+          "title": "현대차 '새만금 투자' 약속에서 실행으로",
+          "desc": "GPU 도입을 담당하는 HMG AI 팩토리㈜는 지난달 국민성장펀드로부터 출자와 대출을... 피지컬 AI 기술개발의 핵심 거점으로 활용될 예정이다. 레벨4 이상 자율주행...",
+          "src": "breaknews",
           "date": "12/19",
-          "url": "https://n.news.naver.com/mnews/article/015/0005367557?sid=110",
-          "img": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
+          "url": "http://www.breaknews.com/1261864",
+          "img": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/2026121917115844.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[주간 거래소 기관] 삼성전자 삼성전기 현대모비스 LG에너지솔루션 SK에...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/515926_500079_3637_v150.jpg"
+      "title": "[단독] 삼성, 가전 적자 메우기? 수리비 이어 이전비 인상 [많이 본 경제...",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550300?sid=101",
+      "img": "https://img.biz.sbs.co.kr/upload/2026/12/17/Usp1797495443159.jpg"
     },
     {
-      "title": "진화한 아틀라스 ‘실전 투입’ 준비…LG도 두 발 로봇 공략",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612180110",
-      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/18/sentv20261218000217.jpg"
+      "title": "[르포] 수출은 웃는데 골목은 운다…팔면 손해, 접으면 빚",
+      "url": "https://n.news.naver.com/mnews/article/262/0000019936?sid=101",
+      "img": "https://dimg.donga.com/ugc/CDB/SHINDONGA/Article/6b/24/de/35/6b24de351ecda0a0a0a.png"
     },
     {
-      "title": "북미 주방 겨냥한 삼성전자…CES 신제품·현지 공급망 확대",
-      "url": "https://www.asiatime.co.kr/article/20261218500331",
-      "img": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/18/.cache/512/20261218500330.jpg"
+      "title": "삼성 스마트싱스 유료화 후폭풍…홈 어시스턴트 측, 직접 연동 권고",
+      "url": "https://www.kpinews.kr/newsView/1065561767739733",
+      "img": "https://kpinews.kr/data/upi/image/2026/12/19/p1065561767739733_748_thum.jpg"
     },
     {
       "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
