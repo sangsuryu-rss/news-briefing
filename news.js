@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.19 (토) 14:18",
+  "updatedAt": "2026.12.19 (토) 21:17",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
+          "title": "삼성전자, 엔비디아 지포스 나우에 'HDR10+ 게이밍' 세계 첫 적용",
+          "desc": "삼성전자는 내년 1월 미국 라스베이거스에서 개최되는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027' 개막에 앞서 현지 시각으로 4일 단독 전시관을 마련해 '더 퍼스트룩(The First Look)'을 열고 HDR10+ 게이밍을 비롯한...",
+          "src": "apnews",
+          "date": "12/19",
+          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054375",
+          "img": "https://cdn.apnews.kr/news/thumbnail/202612/3054375_89244_1341_v150.jpg"
+        },
+        {
           "title": "안경에 꽂힌 삼성, 화장품에 빠진 엔비디아…왜?",
           "desc": "아모레퍼시픽은 올해 1월 미국 라스베이거스에서 열린 세계 최대 IT·가전 전시회 CES 2026에서 삼성전자와 협업한 AI 피부 분석 및 케어 솔루션을 선보였다. 같은 행사에서는 미국 매사추세츠공대(MIT) 연구팀과 공동 개발한...",
           "src": "한스경제",
           "date": "12/19",
           "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896279",
           "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/896279_923718_1457_v150.jpg"
-        },
-        {
-          "title": "현금 쌓은 삼성, 증자한 인텔…1143조 원 美 반도체 공장, 누구 돈인가",
-          "desc": "삼성전자는 12월 16일(현지시각) 텍사스 투자 상한을 1330억 달러(약 178조 9000억 원)로 올렸고, TSMC는 17일... 두 전망을 나란히 놓으면 AI 칩에 쓰이는 첨단 공정은 미국의 몫이, 자동차와 가전에 두루 들어가는 범용...",
-          "src": "g-enews",
-          "date": "12/19",
-          "url": "https://www.g-enews.com/view.php?ud=202612190945292051fbbec65dfb_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121910211502713fbbec65dfb211211153121.jpg"
         },
         {
           "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주...",
+          "desc": "삼성전자는 지난 16일 미국 텍사스주 반도체 투자 규모를 기존 370억달러 이상에서 최대 1330억달러로 확대한다고 발표했다. 반도체 생산시설 3곳을 추가로 건설해 고대역폭 메모리(HBM)의 핵심 부품인 베이스 다이 등을...",
+          "src": "sisajournal-e",
+          "date": "12/19",
+          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425900",
+          "img": "https://cdn.sisajournal-e.com/news/thumbnail/202612/425900_243780_437_v150.jpg"
+        },
+        {
           "title": "삼성전자, 30년 텍사스 여정 새 장 ‘181조 베팅’… 갈 길 바쁜 국내 규...",
           "desc": "신규 팹에서는 2나노미터 이하 최첨단 로직 반도체와 고대역폭메모리(HBM)의 맨 아래에 탑재되는 핵심 부품... 역시 “삼성전자는 30년 넘게 텍사스에서 반도체를 생산하며 고객사, 협력사, 지역사회와 함께 성장해 왔다”...",
           "src": "mediapen",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/18",
           "url": "https://www.topdaily.kr/articles/113547",
           "img": "https://assets.repress.co.kr/photos/39cd2fd7a58fc1e762a2780cec57c636/thumb.jpg"
-        },
-        {
-          "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 '연결 함정...",
-          "desc": "분석 결과 핵심 키워드인 '협력사해킹' 주변에는 '삼성전자', '삼성', 'lg', '도요타', '재규어랜드로버', '우버' 같은 글로벌 대기업과 함께 '공장', '생산', '제조', '제조업', '반도체', '부품' 등 산업의 근간을 이루는...",
-          "src": "boannews",
-          "date": "12/18",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
-          "img": "https://cdn.boannews.com/news/photo/202612/148106_131148_3213.jpg"
         }
       ]
     },
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[서울, 언박싱] 기후위기 시대, 지하수부터 폐열까지…진화하는 제설작...",
-          "desc": "◇곽자연: 그래서 이제 근본적으로 극한 상황에 대응하는 새로운 대책과 기술이 많이 나오고 있는데요. 먼저... 많이 도입될지는 지켜봐야겠습니다. ◆조주연: AI를 활용하면 사람 눈에 보이지 않는 결빙, 이런 것들을 좀 더...",
-          "src": "tbs",
+          "title": "AI·양자컴 시대…비트코인은 안전할까 [홍익희의 비트코인 이야기]",
+          "desc": "양자컴퓨터로도 빠르게 푸는 방법이 아직 알려지지 않은 수학 문제를 활용한다. 미국 국립표준기술연구소... BIP-361은 양자내성 서명이 도입된 뒤 기존 방식의 사용을 단계적으로 제한하자는 제안이다. 시행된다면 약 3년...",
+          "src": "매일경제",
           "date": "12/19",
-          "url": "http://tbs.seoul.kr/news/newsView.do?typ_800=5&idx_800=3539026&seq_800=20531918",
-          "img": ""
+          "url": "https://n.news.naver.com/mnews/article/024/0000110456?sid=110",
+          "img": "https://static.mk.co.kr/2025/economy/images/economy600600.png"
         },
         {
-          "title": "[2026결산/카드] 비용 압박 속 결제 경쟁 본격화···과제 산적한 카드...",
-          "desc": "■ 결제시장 경쟁 본격화···신기술 도입도 준비 올해 지급결제 시장에서는 간편결제 이용 확대와 새로운... 인공지능(AI)을 활용한 결제 서비스 개발도 이어가고 있다. ■ 반복되는 정보 유출···카드사, 금융보안 강화...",
-          "src": "smartbizn",
+          "title": "의료데이터 활용의 문 넓힌다…디지털 헬스케어법 제정 추진",
+          "desc": "권리를 도입하는 것으로, 의료정보를 보유하고 있는 기관뿐 아니라 개인도 정보 활용의 주체가 될 수 있도록 했다. 이를 통해 개인의 건강정보를 연속적으로 관리할 수 있는 환경이 조성될 경우 디지털 기술을 접목한...",
+          "src": "medipana",
           "date": "12/19",
-          "url": "https://www.smartbizn.com/news/articleView.html?idxno=162929",
-          "img": "https://cdn.smartbizn.com/news/photo/202612/162929_271585_1249.jpeg"
+          "url": "https://www.medipana.com/news/articleView.html?idxno=424596",
+          "img": "https://cdn.medipana.com/news/photo/202612/424596_333155_207.jpg"
         },
         {
-          "title": "광진구, '인공지능(AI)챔피언'에서 최고 등급인 '블랙' 인증자 1명을 포...",
-          "desc": "올해 신설된 최고 등급 '블랙'은 기관 내 인공지능(AI) 활용 확산을 이끌 전문성을 평가하는 등급으로, 전국에서 108명이 인증을 받았다. 광진구가 전국 최초로 도입한 인공지능(AI) 전문관으로 활동하는 류승인 주무관은...",
-          "src": "cnbizm",
+          "title": "고물가에 가성비·프리미엄 소비 양극화… “식품·외식업계, 푸드테크...",
+          "desc": "풀무원은 AI로 급식 인원을 예측하고 고객 리뷰를 분석하며, CJ제일제당은 김치 제조에 AI 배추 선별 기술을 활용하고 있다. 외식업체의 디지털 주문 시스템 도입률도 2021년 4.5%에서 지난해 13.0%로 높아졌다. 국민...",
+          "src": "segye",
           "date": "12/19",
-          "url": "https://www.cnbizm.com/news/articleView.html?idxno=325392",
-          "img": "https://cdn.cnbizm.com/news/photo/202612/325392_237183_41.jpg"
+          "url": "https://n.news.naver.com/mnews/article/022/0004184309?sid=101",
+          "img": "https://www.segye.com/content/image/2026/12/18/20261218513803.jpg"
         },
         {
-          "title": "동아제약, '소비자 ESG 혁신대상'서 서비스혁신상 받아",
-          "desc": "회사 측은 인공지능 컨택센터(AI Contact Center, 이하 AICC)를 도입해 고객 상담 서비스의 품질을 향상시키고... 강보성 동아제약 최고고객책임자(상무)는 \"이번 수상은 AI 기술을 활용해 고객 서비스의 품질을 높이고...",
-          "src": "bizwnews",
+          "title": "넥슨 '던파' DDC, \"득템의 도파민을 끝까지 지킨다\"",
+          "desc": "상급 던전과 레기온에는 장비점수 구간별 매칭이 도입된다. 같은 명성이라도 실제 대미지 격차가 크다는... 강규성 스토리 기획 담당은 강화된 몬스터를 두고 제국이 천계와 마계를 거치며 얻은 기술력과 테라나이트 등을...",
+          "src": "gamevu",
           "date": "12/19",
-          "url": "http://www.bizwnews.com/news/articleView.html?idxno=155817",
-          "img": "https://cdn.bizwnews.com/news/thumbnail/202612/155817_174057_425_v150.jpg"
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63387",
+          "img": "https://cdn.gamevu.co.kr/news/photo/202612/63387_109407_3532.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
+      "title": "삼성전자, 엔비디아 지포스 나우에 'HDR10+ 게이밍' 세계 첫 적용",
+      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054375",
+      "img": "https://cdn.apnews.kr/news/thumbnail/202612/3054375_89244_1341_v150.jpg"
+    },
+    {
       "title": "안경에 꽂힌 삼성, 화장품에 빠진 엔비디아…왜?",
       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896279",
       "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/896279_923718_1457_v150.jpg"
-    },
-    {
-      "title": "현금 쌓은 삼성, 증자한 인텔…1143조 원 美 반도체 공장, 누구 돈인가",
-      "url": "https://www.g-enews.com/view.php?ud=202612190945292051fbbec65dfb_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121910211502713fbbec65dfb211211153121.jpg"
     },
     {
       "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
