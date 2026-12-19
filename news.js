@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.19 (토) 21:17",
+  "updatedAt": "2026.12.20 (일) 03:28",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, 엔비디아 지포스 나우에 'HDR10+ 게이밍' 세계 첫 적용",
-          "desc": "삼성전자는 내년 1월 미국 라스베이거스에서 개최되는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027' 개막에 앞서 현지 시각으로 4일 단독 전시관을 마련해 '더 퍼스트룩(The First Look)'을 열고 HDR10+ 게이밍을 비롯한...",
-          "src": "apnews",
-          "date": "12/19",
-          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054375",
-          "img": "https://cdn.apnews.kr/news/thumbnail/202612/3054375_89244_1341_v150.jpg"
+          "title": "800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달...",
+          "desc": "삼성전자와 SK하이닉스가 광주·전남을 비롯한 서남권에 제시한 800조원 규모의 반도체 투자 구상이... 광주·전남에는 자동차·가전·전기·기계·금속·에너지 분야 기업들이 자리 잡고 있어 관련 기술과 생산 역량을 반도체...",
+          "src": "jnilbo",
+          "date": "12/20",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095250",
+          "img": "https://cdn.jnilbo.com/news/photo/202612/90000095250_635039_1332.jpg"
         },
         {
-          "title": "안경에 꽂힌 삼성, 화장품에 빠진 엔비디아…왜?",
-          "desc": "아모레퍼시픽은 올해 1월 미국 라스베이거스에서 열린 세계 최대 IT·가전 전시회 CES 2026에서 삼성전자와 협업한 AI 피부 분석 및 케어 솔루션을 선보였다. 같은 행사에서는 미국 매사추세츠공대(MIT) 연구팀과 공동 개발한...",
-          "src": "한스경제",
-          "date": "12/19",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896279",
-          "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/896279_923718_1457_v150.jpg"
+          "title": "[비즈토크<하>] 내년 사업 밑그림 그린 삼성 DX…당면 과제 '수익성 개선...",
+          "desc": "삼성전자 글로벌전략회의 시작 스마트폰·가전 점검…반도체 회의 23일 ☞<상>편에 이어 [더팩트ㅣ정리=이윤경 기자] -다음은 삼성전자 소식을 들어보겠습니다. 삼성전자가 16일부터 사흘간 글로벌전략회의를...",
+          "src": "더팩트",
+          "date": "12/20",
+          "url": "https://n.news.naver.com/mnews/article/629/0000563451?sid=101",
+          "img": "https://img.tf.co.kr/article/home/2026/12/18/202685931797580662.jpg"
         },
         {
           "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달...",
+          "desc": "삼성전자와 SK하이닉스가 광주·전남을 비롯한 서남권에 제시한 800조원 규모의 반도체 투자 구상이... 지역기업의 기술 수준과 생산능력을 조사해 대기업 협력사와 연결하고, 품질 인증과 기술 개발, 설비 투자 등을...",
+          "src": "jnilbo",
+          "date": "12/20",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095250",
+          "img": "https://cdn.jnilbo.com/news/photo/202612/90000095250_635039_1332.jpg"
+        },
+        {
           "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주...",
           "desc": "삼성전자는 지난 16일 미국 텍사스주 반도체 투자 규모를 기존 370억달러 이상에서 최대 1330억달러로 확대한다고 발표했다. 반도체 생산시설 3곳을 추가로 건설해 고대역폭 메모리(HBM)의 핵심 부품인 베이스 다이 등을...",
           "src": "sisajournal-e",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/18",
           "url": "https://sateconomy.co.kr/news/view/1065623147335175",
           "img": "https://sateconomy.co.kr/news/data/20261218/p1065623147335175_942_thum.png?12"
-        },
-        {
-          "title": "[TOP's Pick] 아이텍, 반도체 넘어 첨단소재 사업 박차 가한다",
-          "desc": "글로벌 프리미엄 스마트폰용 고기능성 소재 시장에서 경쟁력을 바탕으로 애플과 삼성전자 등 글로벌 스마트폰 제조사의 부품 협력사를 주요 고객으로 확보하고 있다. 실적 성장세도 가파르다. 지난해 매출액은...",
-          "src": "topdaily",
-          "date": "12/18",
-          "url": "https://www.topdaily.kr/articles/113547",
-          "img": "https://assets.repress.co.kr/photos/39cd2fd7a58fc1e762a2780cec57c636/thumb.jpg"
         }
       ]
     },
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI·양자컴 시대…비트코인은 안전할까 [홍익희의 비트코인 이야기]",
-          "desc": "양자컴퓨터로도 빠르게 푸는 방법이 아직 알려지지 않은 수학 문제를 활용한다. 미국 국립표준기술연구소... BIP-361은 양자내성 서명이 도입된 뒤 기존 방식의 사용을 단계적으로 제한하자는 제안이다. 시행된다면 약 3년...",
-          "src": "매일경제",
-          "date": "12/19",
-          "url": "https://n.news.naver.com/mnews/article/024/0000110456?sid=110",
-          "img": "https://static.mk.co.kr/2025/economy/images/economy600600.png"
+          "title": "[패트롤] 고양시-김포시-남양주시-양주시-파주시",
+          "desc": "본격 도입해 시민이 더욱 편리하게 통행료 지원 혜택을 받을 수 있도록 추진할 계획이다. 남양주... 또한 시설별 인공지능(AI) 활용 방안을 발굴해 주민 편의와 공공서비스의 질을 높일 계획이다. 이를 위해 관련 부서 간...",
+          "src": "ekn",
+          "date": "12/20",
+          "url": "https://www.ekn.kr/web/view.php?key=20261220022518213",
+          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261219.c66f7569870c4092907bc91a12ba9309_R.jpg"
         },
         {
-          "title": "의료데이터 활용의 문 넓힌다…디지털 헬스케어법 제정 추진",
-          "desc": "권리를 도입하는 것으로, 의료정보를 보유하고 있는 기관뿐 아니라 개인도 정보 활용의 주체가 될 수 있도록 했다. 이를 통해 개인의 건강정보를 연속적으로 관리할 수 있는 환경이 조성될 경우 디지털 기술을 접목한...",
-          "src": "medipana",
-          "date": "12/19",
-          "url": "https://www.medipana.com/news/articleView.html?idxno=424596",
-          "img": "https://cdn.medipana.com/news/photo/202612/424596_333155_207.jpg"
+          "title": "[패트롤] 고양시-김포시-남양주시-양주시-파주시",
+          "desc": "본격 도입해 시민이 더욱 편리하게 통행료 지원 혜택을 받을 수 있도록 추진할 계획이다. 남양주... 또한 시설별 인공지능(AI) 활용 방안을 발굴해 주민 편의와 공공서비스의 질을 높일 계획이다. 이를 위해 관련 부서 간...",
+          "src": "ekn",
+          "date": "12/20",
+          "url": "https://www.ekn.kr/web/view.php?key=20261219025365646",
+          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261219.c66f7569870c4092907bc91a12ba9309_R.jpg"
         },
         {
-          "title": "고물가에 가성비·프리미엄 소비 양극화… “식품·외식업계, 푸드테크...",
-          "desc": "풀무원은 AI로 급식 인원을 예측하고 고객 리뷰를 분석하며, CJ제일제당은 김치 제조에 AI 배추 선별 기술을 활용하고 있다. 외식업체의 디지털 주문 시스템 도입률도 2021년 4.5%에서 지난해 13.0%로 높아졌다. 국민...",
-          "src": "segye",
-          "date": "12/19",
-          "url": "https://n.news.naver.com/mnews/article/022/0004184309?sid=101",
-          "img": "https://www.segye.com/content/image/2026/12/18/20261218513803.jpg"
+          "title": "[추미애 경기도정 대해부⑫] 늘어난 예산, 줄어든 가용재원…경기도 새...",
+          "desc": "경기도는 지방채와 기금을 활용해 민생·복지·교통사업을 우선 반영했으나 공무원 인건비 등 2,424억 원은... 반도체 기술센터 운영 21억 원, 반도체 기술개발 23억 원, 자율주행 광역버스 도입 30억 원, 경기 AI...",
+          "src": "newstown",
+          "date": "12/20",
+          "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726185",
+          "img": "https://cdn.newstown.co.kr/news/thumbnail/202612/726185_683099_268_v150.jpg"
         },
         {
-          "title": "넥슨 '던파' DDC, \"득템의 도파민을 끝까지 지킨다\"",
-          "desc": "상급 던전과 레기온에는 장비점수 구간별 매칭이 도입된다. 같은 명성이라도 실제 대미지 격차가 크다는... 강규성 스토리 기획 담당은 강화된 몬스터를 두고 제국이 천계와 마계를 거치며 얻은 기술력과 테라나이트 등을...",
-          "src": "gamevu",
-          "date": "12/19",
-          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63387",
-          "img": "https://cdn.gamevu.co.kr/news/photo/202612/63387_109407_3532.jpg"
+          "title": "마이크로소프트, 암호화 전환 2년 앞당겨…AI 안전법도 촉구",
+          "desc": "폭넓게 도입하려 했으나, AI가 이 일정을 앞당겼다고 설명했다. 그는 최근 몇 달간 나온 AI 모델의 수학... 유럽에서는 AI와 자율적으로 작동하는 에이전트를 활용한 공격으로 식료품점의 냉동식품 판매에 차질이 생긴...",
+          "src": "tokenpost",
+          "date": "12/20",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/457683",
+          "img": ""
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, 엔비디아 지포스 나우에 'HDR10+ 게이밍' 세계 첫 적용",
-      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054375",
-      "img": "https://cdn.apnews.kr/news/thumbnail/202612/3054375_89244_1341_v150.jpg"
+      "title": "800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달...",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095250",
+      "img": "https://cdn.jnilbo.com/news/photo/202612/90000095250_635039_1332.jpg"
     },
     {
-      "title": "안경에 꽂힌 삼성, 화장품에 빠진 엔비디아…왜?",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896279",
-      "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/896279_923718_1457_v150.jpg"
+      "title": "[비즈토크<하>] 내년 사업 밑그림 그린 삼성 DX…당면 과제 '수익성 개선...",
+      "url": "https://n.news.naver.com/mnews/article/629/0000563451?sid=101",
+      "img": "https://img.tf.co.kr/article/home/2026/12/18/202685931797580662.jpg"
     },
     {
       "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
