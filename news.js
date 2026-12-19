@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.20 (일) 03:28",
+  "updatedAt": "2026.12.20 (일) 08:04",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달...",
-          "desc": "삼성전자와 SK하이닉스가 광주·전남을 비롯한 서남권에 제시한 800조원 규모의 반도체 투자 구상이... 광주·전남에는 자동차·가전·전기·기계·금속·에너지 분야 기업들이 자리 잡고 있어 관련 기술과 생산 역량을 반도체...",
-          "src": "jnilbo",
+          "title": "삼성전자, UAE 정부와 '고객 확보' 맞손…현지 근로자에 최대 30% 할인",
+          "desc": "생활가전 등 주력 제품의 판매 증대를 꾀할 것으로 기대된다. 20일 UAE 연방정부 산하 인재경쟁력위원회(ETCC)에 따르면 삼성전자 걸프법인은 최근 두바이에서 열린 중동 최대 정보통신기술(ICT) 전시회 '지텍스...",
+          "src": "더구루",
           "date": "12/20",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095250",
-          "img": "https://cdn.jnilbo.com/news/photo/202612/90000095250_635039_1332.jpg"
+          "url": "https://www.theguru.co.kr/news/article.html?no=111286",
+          "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975777127245_1d6c70.jpg"
         },
         {
-          "title": "[비즈토크<하>] 내년 사업 밑그림 그린 삼성 DX…당면 과제 '수익성 개선...",
-          "desc": "삼성전자 글로벌전략회의 시작 스마트폰·가전 점검…반도체 회의 23일 ☞<상>편에 이어 [더팩트ㅣ정리=이윤경 기자] -다음은 삼성전자 소식을 들어보겠습니다. 삼성전자가 16일부터 사흘간 글로벌전략회의를...",
-          "src": "더팩트",
+          "title": "AI가전 고객선호 1위는 LG…\"삼성은 효도용·LG는 신혼부부용\"",
+          "desc": "품목별로는 LG전자가 AI 냉장고와 AI 세탁기에서 우위였고, 삼성전자는 AI TV 제품 수에서 LG전자를 앞섰다. 소비자 만족도를 보여주는 평균 별점(5점 만점)도 LG전자가 4.87점으로 가장 높았고, 다음 삼성전자가 4....",
+          "src": "연합뉴스",
           "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/629/0000563451?sid=101",
-          "img": "https://img.tf.co.kr/article/home/2026/12/18/202685931797580662.jpg"
+          "url": "https://n.news.naver.com/mnews/article/001/0016509376?sid=101",
+          "img": "https://img0.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090401420001300_P4.jpg"
         },
         {
           "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "반도체 너머로 향하는 AI…'CES 2027' 증시 새 동력 될까",
+          "desc": "국내에서도 현대차그룹에 이어 삼성전자와 LG전자가 휴머노이드 사업을 구체화하면서 부품 업체의... 보스턴다이내믹스의 2028년 양산을 앞두고 \"27년부터 국내 부품 협력사들에 대한 발주 본격화를 예상한다\"고 말했다.",
+          "src": "newsway",
+          "date": "12/20",
+          "url": "https://www.newsway.co.kr/news/view?ud=2026121817263778501",
+          "img": "https://nimage.newsway.co.kr/photo/2026/01/07/20260107000001_1200.jpg"
+        },
+        {
+          "title": "삼성전자, 멕시코 오븐 35만 대 접고 TV 택했다…1심 승소한 부가세 판결...",
+          "desc": "협력사도 영향권에 있다. 현지 매체 엘세오는 소식통을 인용해 삼성전자와 함께 진출한 현지와 아시아 부품사가 오븐 부품을 공급하지 못하게 되며, 증설과 채용 계획이 취소될 위험이 있다고 보도했다. 업체 이름과...",
+          "src": "g-enews",
+          "date": "12/20",
+          "url": "https://www.g-enews.com/view.php?ud=202612191851176609fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121919004101539fbbec65dfb1241113231.jpg"
+        },
+        {
           "title": "800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달...",
           "desc": "삼성전자와 SK하이닉스가 광주·전남을 비롯한 서남권에 제시한 800조원 규모의 반도체 투자 구상이... 지역기업의 기술 수준과 생산능력을 조사해 대기업 협력사와 연결하고, 품질 인증과 기술 개발, 설비 투자 등을...",
           "src": "jnilbo",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "12/19",
           "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425900",
           "img": "https://cdn.sisajournal-e.com/news/thumbnail/202612/425900_243780_437_v150.jpg"
-        },
-        {
-          "title": "삼성전자, 30년 텍사스 여정 새 장 ‘181조 베팅’… 갈 길 바쁜 국내 규...",
-          "desc": "신규 팹에서는 2나노미터 이하 최첨단 로직 반도체와 고대역폭메모리(HBM)의 맨 아래에 탑재되는 핵심 부품... 역시 “삼성전자는 30년 넘게 텍사스에서 반도체를 생산하며 고객사, 협력사, 지역사회와 함께 성장해 왔다”...",
-          "src": "mediapen",
-          "date": "12/19",
-          "url": "https://www.mediapen.com/news/view/1145927",
-          "img": "https://image.mediapen.com/news/202612/news_1145927_1797633845_m.jpg"
-        },
-        {
-          "title": "애플, 미국산 D램 미리 확보…삼성·SK하이닉스, 美 생산거점이 수주 경...",
-          "desc": "[마이크론] 애플이 미국에서 생산할 저전력 D램을 마이크론으로부터 공급받기로 하면서 삼성전자... 엔비디아는 미국 내 AI 컴퓨팅 인프라 생산을 확대하는 계획을 발표하면서 메모리 분야 공급망 협력사로...",
-          "src": "sateconomy",
-          "date": "12/18",
-          "url": "https://sateconomy.co.kr/news/view/1065623147335175",
-          "img": "https://sateconomy.co.kr/news/data/20261218/p1065623147335175_942_thum.png?12"
         }
       ]
     },
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[패트롤] 고양시-김포시-남양주시-양주시-파주시",
-          "desc": "본격 도입해 시민이 더욱 편리하게 통행료 지원 혜택을 받을 수 있도록 추진할 계획이다. 남양주... 또한 시설별 인공지능(AI) 활용 방안을 발굴해 주민 편의와 공공서비스의 질을 높일 계획이다. 이를 위해 관련 부서 간...",
-          "src": "ekn",
+          "title": "[영상]아틀라스, 이제 돈 벌 차례…보스턴다이내믹스의 '리스' 승부수",
+          "desc": "서비스 도입을 검토하고 있습니다. 로히트 프라사드 신임 CEO는 기업들의 초기 도입 부담을 낮추고 지속적인... 효율적인 AI 처리 기술을 적용해 유지보수 비용을 줄이고 산업 현장 활용도를 높인다는 전략입니다....",
+          "src": "더구루",
           "date": "12/20",
-          "url": "https://www.ekn.kr/web/view.php?key=20261220022518213",
-          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261219.c66f7569870c4092907bc91a12ba9309_R.jpg"
+          "url": "https://www.theguru.co.kr/news/article.html?no=111199",
+          "img": "https://www.theguru.co.kr/data/photos/20261251/art_1797566466.jpg"
         },
         {
-          "title": "[패트롤] 고양시-김포시-남양주시-양주시-파주시",
-          "desc": "본격 도입해 시민이 더욱 편리하게 통행료 지원 혜택을 받을 수 있도록 추진할 계획이다. 남양주... 또한 시설별 인공지능(AI) 활용 방안을 발굴해 주민 편의와 공공서비스의 질을 높일 계획이다. 이를 위해 관련 부서 간...",
-          "src": "ekn",
+          "title": "“AI 해킹은 AI로 막는다” … 해킹 범죄 최대 20년 징역 등 정부대응 강...",
+          "desc": "개인정보보호위원회와 과학기술정보통신부를 비롯한 관계부처는 지난 16~17일 열린... 시범 도입하고 이를 단계적으로 확대한다. 기업과 기관이 AI를 활용해 위협에 대응하는 방어체계를 스스로 갖출 수 있도록 보안 특화...",
+          "src": "biz",
           "date": "12/20",
-          "url": "https://www.ekn.kr/web/view.php?key=20261219025365646",
-          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261219.c66f7569870c4092907bc91a12ba9309_R.jpg"
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850111.html",
+          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/18/2026121850111_0.jpg?u=20261220080000"
         },
         {
-          "title": "[추미애 경기도정 대해부⑫] 늘어난 예산, 줄어든 가용재원…경기도 새...",
-          "desc": "경기도는 지방채와 기금을 활용해 민생·복지·교통사업을 우선 반영했으나 공무원 인건비 등 2,424억 원은... 반도체 기술센터 운영 21억 원, 반도체 기술개발 23억 원, 자율주행 광역버스 도입 30억 원, 경기 AI...",
-          "src": "newstown",
+          "title": "소 도축과정서 분실한 주삿바늘…AI가 찾아낸다",
+          "desc": "이번에 개발한 장비는 세 가지 영상 기술을 활용해 고기의 안팎을 살피고 이물의 재질까지 구분하는 것이... 도입을 지원하는 방안을 검토하고 시설 기준 등 관련 규제도 개선할 방침이다. 오유경 식약처장은 \"AI 기술을...",
+          "src": "뉴시스",
           "date": "12/20",
-          "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726185",
-          "img": "https://cdn.newstown.co.kr/news/thumbnail/202612/726185_683099_268_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/003/0014394340?sid=102",
+          "img": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324312_web.jpg"
         },
         {
-          "title": "마이크로소프트, 암호화 전환 2년 앞당겨…AI 안전법도 촉구",
-          "desc": "폭넓게 도입하려 했으나, AI가 이 일정을 앞당겼다고 설명했다. 그는 최근 몇 달간 나온 AI 모델의 수학... 유럽에서는 AI와 자율적으로 작동하는 에이전트를 활용한 공격으로 식료품점의 냉동식품 판매에 차질이 생긴...",
-          "src": "tokenpost",
+          "title": "안주 없는 이선정…올영, 내년 성장분 78% '온라인'서 나온다",
+          "desc": "여기에 고객 데이터와 인공지능(AI) 기술을 활용한 개인 맞춤형 상품 추천, 리뷰·랭킹 등 온라인 쇼핑... 정부는 글로벌몰 이용 편의성 개선과 라이브커머스 도입, 미국 전용 온라인몰 및 현지 배송 인프라 구축 등을 주요...",
+          "src": "apnews",
           "date": "12/20",
-          "url": "https://www.tokenpost.kr/news/cryptocurrency/457683",
-          "img": ""
+          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054395",
+          "img": "https://cdn.apnews.kr/news/thumbnail/202612/3054395_89280_3451_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달...",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095250",
-      "img": "https://cdn.jnilbo.com/news/photo/202612/90000095250_635039_1332.jpg"
+      "title": "삼성전자, UAE 정부와 '고객 확보' 맞손…현지 근로자에 최대 30% 할인",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111286",
+      "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975777127245_1d6c70.jpg"
     },
     {
-      "title": "[비즈토크<하>] 내년 사업 밑그림 그린 삼성 DX…당면 과제 '수익성 개선...",
-      "url": "https://n.news.naver.com/mnews/article/629/0000563451?sid=101",
-      "img": "https://img.tf.co.kr/article/home/2026/12/18/202685931797580662.jpg"
+      "title": "AI가전 고객선호 1위는 LG…\"삼성은 효도용·LG는 신혼부부용\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016509376?sid=101",
+      "img": "https://img0.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090401420001300_P4.jpg"
     },
     {
       "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
