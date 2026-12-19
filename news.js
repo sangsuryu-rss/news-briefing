@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.19 (토) 08:43",
+  "updatedAt": "2026.12.19 (토) 14:18",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[단독] 삼성, 가전 적자 메우기? 수리비 이어 이전비 인상 [많이 본 경제...",
-          "desc": "삼성전자가 새해부터 가전제품 설치, 관리 비용을 인상합니다. 구체적으로 뭐가 어떻게 오르는 건지, 기사 보고 오겠습니다. 이번 가격 인상, 잘 나가는 반도체와 달리 찬바람이 불고 있는 삼성전자 완제품 부문 실적과...",
-          "src": "biz",
+          "title": "안경에 꽂힌 삼성, 화장품에 빠진 엔비디아…왜?",
+          "desc": "아모레퍼시픽은 올해 1월 미국 라스베이거스에서 열린 세계 최대 IT·가전 전시회 CES 2026에서 삼성전자와 협업한 AI 피부 분석 및 케어 솔루션을 선보였다. 같은 행사에서는 미국 매사추세츠공대(MIT) 연구팀과 공동 개발한...",
+          "src": "한스경제",
           "date": "12/19",
-          "url": "https://n.news.naver.com/mnews/article/374/0000550300?sid=101",
-          "img": "https://img.biz.sbs.co.kr/upload/2026/12/17/Usp1797495443159.jpg"
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896279",
+          "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/896279_923718_1457_v150.jpg"
         },
         {
-          "title": "[르포] 수출은 웃는데 골목은 운다…팔면 손해, 접으면 빚",
-          "desc": "거리엔 냉장고·조리대 쌓이고 손님 뜸해 ● “2026년 들어 경기 급하강…지하로 내려가는 기분”... 삼성전자의 2026년 3분기 영업이익은 107조4000억 원에 달했다. 반도체 생산시설이 들어선 일부 지역에서는 호황의...",
-          "src": "동아일보",
+          "title": "현금 쌓은 삼성, 증자한 인텔…1143조 원 美 반도체 공장, 누구 돈인가",
+          "desc": "삼성전자는 12월 16일(현지시각) 텍사스 투자 상한을 1330억 달러(약 178조 9000억 원)로 올렸고, TSMC는 17일... 두 전망을 나란히 놓으면 AI 칩에 쓰이는 첨단 공정은 미국의 몫이, 자동차와 가전에 두루 들어가는 범용...",
+          "src": "g-enews",
           "date": "12/19",
-          "url": "https://n.news.naver.com/mnews/article/262/0000019936?sid=101",
-          "img": "https://dimg.donga.com/ugc/CDB/SHINDONGA/Article/6b/24/de/35/6b24de351ecda0a0a0a.png"
+          "url": "https://www.g-enews.com/view.php?ud=202612190945292051fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121910211502713fbbec65dfb211211153121.jpg"
         },
         {
-          "title": "삼성 스마트싱스 유료화 후폭풍…홈 어시스턴트 측, 직접 연동 권고",
-          "desc": "다만 스마트싱스 클라우드에 의존하는 일부 삼성전자 세탁기와 건조기, 냉장고 등은 기존 기능을 그대로 구현하기 어려워 별도의 대체 기술이 필요하다. 삼성전자는 이번 유료화가 스마트싱스 플랫폼의 안정성과...",
-          "src": "kpinews",
+          "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
+          "desc": "삼성전자와 LG전자가 국가별 식문화와 주거환경, 생활 습관을 반영한 맞춤형 가전으로 글로벌 시장 공략에... 특성을 고려해 세탁기, 건조기, 워시콤보, 워시타워 등 다양한 세탁가전의 대용량 라인업을 확대한다\"고 밝혔다.",
+          "src": "the-biz",
           "date": "12/19",
-          "url": "https://www.kpinews.kr/newsView/1065561767739733",
-          "img": "https://kpinews.kr/data/upi/image/2026/12/19/p1065561767739733_748_thum.jpg"
+          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733723",
+          "img": "https://cdn.the-biz.co.kr/news/photo/202612/733723_941992_100.jpg"
         },
         {
           "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "삼성전자, 30년 텍사스 여정 새 장 ‘181조 베팅’… 갈 길 바쁜 국내 규...",
+          "desc": "신규 팹에서는 2나노미터 이하 최첨단 로직 반도체와 고대역폭메모리(HBM)의 맨 아래에 탑재되는 핵심 부품... 역시 “삼성전자는 30년 넘게 텍사스에서 반도체를 생산하며 고객사, 협력사, 지역사회와 함께 성장해 왔다”...",
+          "src": "mediapen",
+          "date": "12/19",
+          "url": "https://www.mediapen.com/news/view/1145927",
+          "img": "https://image.mediapen.com/news/202612/news_1145927_1797633845_m.jpg"
+        },
+        {
           "title": "애플, 미국산 D램 미리 확보…삼성·SK하이닉스, 美 생산거점이 수주 경...",
           "desc": "[마이크론] 애플이 미국에서 생산할 저전력 D램을 마이크론으로부터 공급받기로 하면서 삼성전자... 엔비디아는 미국 내 AI 컴퓨팅 인프라 생산을 확대하는 계획을 발표하면서 메모리 분야 공급망 협력사로...",
           "src": "sateconomy",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/18",
           "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
           "img": "https://cdn.boannews.com/news/photo/202612/148106_131148_3213.jpg"
-        },
-        {
-          "title": "삼성전자 통큰 텍사스 투자…소부장株 웃기 어려운 이유 [B급기자의 B급...",
-          "desc": "삼성전자가 미국 텍사스 반도체 투자 규모를 기존보다 130조원 늘려 최대 181조원까지 확대하기로 했다. 초대형 투자 소식이 전해지자 주식시장에서는 국내 소재·부품·장비(소부장) 기업들의 동반 수혜를 기대하는...",
-          "src": "wowtv",
-          "date": "12/18",
-          "url": "https://n.news.naver.com/mnews/article/215/0001276723?sid=101",
-          "img": ""
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "정부, '해커 무력화 협의체' 구성···처벌 2배 강화 추진",
-          "desc": "해킹 범죄에 대한 법정형을 현행의 두 배로 높이고 과학기술정보통신부와 한국인터넷진흥원(KISA)에... 갖추겠다\"며 \"AI를 활용한 공격에 대비해 제로트러스트, 양자내성암호(PQC), 양자키분배(QKD) 시스템 도입을 적극...",
-          "src": "seoulfn",
+          "title": "[서울, 언박싱] 기후위기 시대, 지하수부터 폐열까지…진화하는 제설작...",
+          "desc": "◇곽자연: 그래서 이제 근본적으로 극한 상황에 대응하는 새로운 대책과 기술이 많이 나오고 있는데요. 먼저... 많이 도입될지는 지켜봐야겠습니다. ◆조주연: AI를 활용하면 사람 눈에 보이지 않는 결빙, 이런 것들을 좀 더...",
+          "src": "tbs",
           "date": "12/19",
-          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646251",
-          "img": "https://cdn.seoulfn.com/news/photo/202612/646251_451728_1226.jpg"
+          "url": "http://tbs.seoul.kr/news/newsView.do?typ_800=5&idx_800=3539026&seq_800=20531918",
+          "img": ""
         },
         {
-          "title": "기업은 6개월 만에 날리는데 정부는 '사타' 1년… K-드론, 전력화 속도 ...",
-          "desc": "검증기를 활용한 기술검증에 들어갔다. KAI-LUCAS(루카스)는 개전 초기 적 방공망에 대응하기 위한 장거리... 신규 무기 체계 도입을 위해선 예산 편성 전 사업타당성 조사가 이뤄져야 하기 때문이다. 사업타당성 조사는...",
-          "src": "조선일보",
+          "title": "[2026결산/카드] 비용 압박 속 결제 경쟁 본격화···과제 산적한 카드...",
+          "desc": "■ 결제시장 경쟁 본격화···신기술 도입도 준비 올해 지급결제 시장에서는 간편결제 이용 확대와 새로운... 인공지능(AI)을 활용한 결제 서비스 개발도 이어가고 있다. ■ 반복되는 정보 유출···카드사, 금융보안 강화...",
+          "src": "smartbizn",
           "date": "12/19",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003750",
-          "img": "https://cdn.it.chosun.com/news/photo/202612/3000000003750_504299_2127.jpg"
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=162929",
+          "img": "https://cdn.smartbizn.com/news/photo/202612/162929_271585_1249.jpeg"
         },
         {
-          "title": "[통신리뷰] LG유플러스, 고객 추천 조사 IPTV·초고속인터넷 2년 연속 1위...",
-          "desc": "홈서비스 설치와 사후관리 현장에는 AI 업무 비서를 도입했다. 설치기사가 현장에서 장비별 점검 방법과... 효과적으로 활용해 추천 정확도를 높이는 AI 기술에 관한 논문이 각각 'NeurIPS(신경정보처리시스템학회) 2026...",
-          "src": "더구루",
+          "title": "광진구, '인공지능(AI)챔피언'에서 최고 등급인 '블랙' 인증자 1명을 포...",
+          "desc": "올해 신설된 최고 등급 '블랙'은 기관 내 인공지능(AI) 활용 확산을 이끌 전문성을 평가하는 등급으로, 전국에서 108명이 인증을 받았다. 광진구가 전국 최초로 도입한 인공지능(AI) 전문관으로 활동하는 류승인 주무관은...",
+          "src": "cnbizm",
           "date": "12/19",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111290",
-          "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975994149818_1240bd.jpg"
+          "url": "https://www.cnbizm.com/news/articleView.html?idxno=325392",
+          "img": "https://cdn.cnbizm.com/news/photo/202612/325392_237183_41.jpg"
         },
         {
-          "title": "현대차 '새만금 투자' 약속에서 실행으로",
-          "desc": "GPU 도입을 담당하는 HMG AI 팩토리㈜는 지난달 국민성장펀드로부터 출자와 대출을... 피지컬 AI 기술개발의 핵심 거점으로 활용될 예정이다. 레벨4 이상 자율주행...",
-          "src": "breaknews",
+          "title": "동아제약, '소비자 ESG 혁신대상'서 서비스혁신상 받아",
+          "desc": "회사 측은 인공지능 컨택센터(AI Contact Center, 이하 AICC)를 도입해 고객 상담 서비스의 품질을 향상시키고... 강보성 동아제약 최고고객책임자(상무)는 \"이번 수상은 AI 기술을 활용해 고객 서비스의 품질을 높이고...",
+          "src": "bizwnews",
           "date": "12/19",
-          "url": "http://www.breaknews.com/1261864",
-          "img": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/2026121917115844.jpg"
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=155817",
+          "img": "https://cdn.bizwnews.com/news/thumbnail/202612/155817_174057_425_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[단독] 삼성, 가전 적자 메우기? 수리비 이어 이전비 인상 [많이 본 경제...",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550300?sid=101",
-      "img": "https://img.biz.sbs.co.kr/upload/2026/12/17/Usp1797495443159.jpg"
+      "title": "안경에 꽂힌 삼성, 화장품에 빠진 엔비디아…왜?",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896279",
+      "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/896279_923718_1457_v150.jpg"
     },
     {
-      "title": "[르포] 수출은 웃는데 골목은 운다…팔면 손해, 접으면 빚",
-      "url": "https://n.news.naver.com/mnews/article/262/0000019936?sid=101",
-      "img": "https://dimg.donga.com/ugc/CDB/SHINDONGA/Article/6b/24/de/35/6b24de351ecda0a0a0a.png"
+      "title": "현금 쌓은 삼성, 증자한 인텔…1143조 원 美 반도체 공장, 누구 돈인가",
+      "url": "https://www.g-enews.com/view.php?ud=202612190945292051fbbec65dfb_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121910211502713fbbec65dfb211211153121.jpg"
     },
     {
-      "title": "삼성 스마트싱스 유료화 후폭풍…홈 어시스턴트 측, 직접 연동 권고",
-      "url": "https://www.kpinews.kr/newsView/1065561767739733",
-      "img": "https://kpinews.kr/data/upi/image/2026/12/19/p1065561767739733_748_thum.jpg"
+      "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733723",
+      "img": "https://cdn.the-biz.co.kr/news/photo/202612/733723_941992_100.jpg"
     },
     {
       "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
