@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.20 (일) 08:04",
+  "updatedAt": "2026.12.20 (일) 14:08",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, UAE 정부와 '고객 확보' 맞손…현지 근로자에 최대 30% 할인",
-          "desc": "생활가전 등 주력 제품의 판매 증대를 꾀할 것으로 기대된다. 20일 UAE 연방정부 산하 인재경쟁력위원회(ETCC)에 따르면 삼성전자 걸프법인은 최근 두바이에서 열린 중동 최대 정보통신기술(ICT) 전시회 '지텍스...",
-          "src": "더구루",
+          "title": "노태문의 삼성전자 \"집에서 고급·기능성 의류 관리\"…'비스포크 AI 콤보...",
+          "desc": "마른 의류의 주름을 펴주는 '주름집중케어' 코스도 추가됐습니다. 삼성전자는 CES 개막 전인 내년 1월 4일 라스베이거스에서 '더 퍼스트룩' 행사를 열고, 북미 시장용 주방 가전도 함께 선보일 예정입니다.",
+          "src": "paxetv",
           "date": "12/20",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111286",
-          "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975777127245_1d6c70.jpg"
+          "url": "http://www.paxetv.com/news/articleView.html?idxno=289871",
+          "img": "http://www.paxetv.com/news/thumbnail/202612/289871_265533_2922_v150.jpg"
         },
         {
-          "title": "AI가전 고객선호 1위는 LG…\"삼성은 효도용·LG는 신혼부부용\"",
-          "desc": "품목별로는 LG전자가 AI 냉장고와 AI 세탁기에서 우위였고, 삼성전자는 AI TV 제품 수에서 LG전자를 앞섰다. 소비자 만족도를 보여주는 평균 별점(5점 만점)도 LG전자가 4.87점으로 가장 높았고, 다음 삼성전자가 4....",
-          "src": "연합뉴스",
+          "title": "LG전자, AI 가전 온라인 상위권 ‘3년째 최다’…삼성 ‘AI TV’ 앞세워 ...",
+          "desc": "다만 양사 격차는 빠르게 좁혀지고 있다. 비중 차이는 2024년 28.1%포인트(p)에서 지난해 13.0%p, 올해 9.5%p로 줄었다. 품목별로는 LG전자가 냉장고와 세탁기에서, 삼성전자가 TV에서 우위를 보였다. 이계풍 기자 kplee@",
+          "src": "dnews",
           "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/001/0016509376?sid=101",
-          "img": "https://img0.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090401420001300_P4.jpg"
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201123329390052",
+          "img": "https://image.dnews.co.kr/photo/photo/2026/12/20/202612201123329390052-2-714699.png"
         },
         {
-          "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
-          "desc": "삼성전자와 LG전자가 국가별 식문화와 주거환경, 생활 습관을 반영한 맞춤형 가전으로 글로벌 시장 공략에... 특성을 고려해 세탁기, 건조기, 워시콤보, 워시타워 등 다양한 세탁가전의 대용량 라인업을 확대한다\"고 밝혔다.",
-          "src": "the-biz",
-          "date": "12/19",
-          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733723",
-          "img": "https://cdn.the-biz.co.kr/news/photo/202612/733723_941992_100.jpg"
+          "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
+          "desc": "삼성전자의 경우 상대적으로 비싼 가전인 로봇청소기 구매 고객의 절반 이상이 구독을 선택할 정도입니다. 가구 유형별로 선호하는 구독 품목도 다릅니다. 이렇게 공간을 넘나들며 영상 콘텐츠를 즐길 수 있는 이동형 TV도...",
+          "src": "연합뉴스TV",
+          "date": "12/20",
+          "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
+          "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
         },
         {
           "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "[기획]기업들, 대학·협력사 연계 '기술인력' 직접 키운다",
+          "desc": "대학과 연계해 산업 현장에 필요한 전문인력을 확보하는 동시에 협력사 임직원 교육과 숙련기술 전수 등을... 삼성전자는 성균관대, SK하이닉스는 한양대·서강대, 현대자동차는 고려대 등과 연계해 각 산업에 특화된...",
+          "src": "m-i",
+          "date": "12/20",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2032893",
+          "img": "https://cdn.m-i.kr/news/photo/202612/2032893_2034137_1415.jpeg"
+        },
+        {
           "title": "반도체 너머로 향하는 AI…'CES 2027' 증시 새 동력 될까",
           "desc": "국내에서도 현대차그룹에 이어 삼성전자와 LG전자가 휴머노이드 사업을 구체화하면서 부품 업체의... 보스턴다이내믹스의 2028년 양산을 앞두고 \"27년부터 국내 부품 협력사들에 대한 발주 본격화를 예상한다\"고 말했다.",
           "src": "newsway",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/20",
           "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095250",
           "img": "https://cdn.jnilbo.com/news/photo/202612/90000095250_635039_1332.jpg"
-        },
-        {
-          "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주...",
-          "desc": "삼성전자는 지난 16일 미국 텍사스주 반도체 투자 규모를 기존 370억달러 이상에서 최대 1330억달러로 확대한다고 발표했다. 반도체 생산시설 3곳을 추가로 건설해 고대역폭 메모리(HBM)의 핵심 부품인 베이스 다이 등을...",
-          "src": "sisajournal-e",
-          "date": "12/19",
-          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425900",
-          "img": "https://cdn.sisajournal-e.com/news/thumbnail/202612/425900_243780_437_v150.jpg"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[영상]아틀라스, 이제 돈 벌 차례…보스턴다이내믹스의 '리스' 승부수",
-          "desc": "서비스 도입을 검토하고 있습니다. 로히트 프라사드 신임 CEO는 기업들의 초기 도입 부담을 낮추고 지속적인... 효율적인 AI 처리 기술을 적용해 유지보수 비용을 줄이고 산업 현장 활용도를 높인다는 전략입니다....",
-          "src": "더구루",
+          "title": "책임 커지는 금융사 이사회…“전문성 검증·육성은 여전히 과제”",
+          "desc": "제도 도입 취지에 어긋난다는 게 금감원의 판단이다. 이에 금융위원회는 지난달 12일 발표한 금융회사 지배구조 개선방안을 통해 BSM을 회사별 특성에 맞게 탄력적으로 활용하되 전문분야 판단기준과 충원이 필요한...",
+          "src": "헤럴드경제",
           "date": "12/20",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111199",
-          "img": "https://www.theguru.co.kr/data/photos/20261251/art_1797566466.jpg"
+          "url": "https://n.news.naver.com/mnews/article/016/0002739432?sid=101",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/19/news-p.v1.20261112.e0ce30344ab8415990f6e683bc304b12_P1.jpg"
         },
         {
-          "title": "“AI 해킹은 AI로 막는다” … 해킹 범죄 최대 20년 징역 등 정부대응 강...",
-          "desc": "개인정보보호위원회와 과학기술정보통신부를 비롯한 관계부처는 지난 16~17일 열린... 시범 도입하고 이를 단계적으로 확대한다. 기업과 기관이 AI를 활용해 위협에 대응하는 방어체계를 스스로 갖출 수 있도록 보안 특화...",
-          "src": "biz",
+          "title": "[2026결산/통신] CDMA 성공 신화 꿈꿨던 5G, 韓 현주소는",
+          "desc": "슬라이싱’ 기술을 본격 활용할 수 있어 로봇 제어 등 AI 서비스에 필요한 초저지연과 연결 안정성을... 정부는 보이스피싱 근절을 위해 휴대전화 개통 시 안면인증을 도입한 데 이어 이달에는 부정개통이 일정 기준...",
+          "src": "디지털데일리",
           "date": "12/20",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850111.html",
-          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/18/2026121850111_0.jpg?u=20261220080000"
+          "url": "https://n.news.naver.com/mnews/article/138/0002252733?sid=105",
+          "img": "https://www.ddaily.co.kr/photos/2026/12/14/2026121415523250471_l.png"
         },
         {
-          "title": "소 도축과정서 분실한 주삿바늘…AI가 찾아낸다",
-          "desc": "이번에 개발한 장비는 세 가지 영상 기술을 활용해 고기의 안팎을 살피고 이물의 재질까지 구분하는 것이... 도입을 지원하는 방안을 검토하고 시설 기준 등 관련 규제도 개선할 방침이다. 오유경 식약처장은 \"AI 기술을...",
-          "src": "뉴시스",
+          "title": "최은수 이사장 \"경남 조합별 체감형 AI 보급\"…경남 중소기업 AI 확산 전...",
+          "desc": "체감형 AI 확산 전략’을 발표했다. 최 이사장은 이날 AI가 단순한 기술교육에 머무르지 않고 중소기업의... 함께 활용하는 방식이다. 개별 기업이 AI를 도입할 때 발생하는 모델·서버·보안 관련 중복투자와 운영...",
+          "src": "아주경제",
           "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/003/0014394340?sid=102",
-          "img": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324312_web.jpg"
+          "url": "https://www.ajunews.com/view/20261220133444095",
+          "img": "https://image.ajunews.com/content/image/2026/12/20/20261220134438418582.jpg"
         },
         {
-          "title": "안주 없는 이선정…올영, 내년 성장분 78% '온라인'서 나온다",
-          "desc": "여기에 고객 데이터와 인공지능(AI) 기술을 활용한 개인 맞춤형 상품 추천, 리뷰·랭킹 등 온라인 쇼핑... 정부는 글로벌몰 이용 편의성 개선과 라이브커머스 도입, 미국 전용 온라인몰 및 현지 배송 인프라 구축 등을 주요...",
-          "src": "apnews",
+          "title": "\"젠슨 황, 바이든 때부터 반도체 규제 막으려 로비…의회 증언과 배치\"",
+          "desc": "문제보다 기술 발전에 더 집중해 왔다고 주장한 모습과는 상반된 행보다. NYT에 따르면, 황 CEO는 2025년 1월... 그러면서 \"특정 규제 기준을 우회하면서 중국이 AI를 활용할 수 있도록 반도체를 재설계한다면 나는 바로...",
+          "src": "뉴스1",
           "date": "12/20",
-          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054395",
-          "img": "https://cdn.apnews.kr/news/thumbnail/202612/3054395_89280_3451_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/421/0009354953?sid=104",
+          "img": "https://i3n.news1.kr/system/photos/2026/12/4/8247120/high.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, UAE 정부와 '고객 확보' 맞손…현지 근로자에 최대 30% 할인",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111286",
-      "img": "https://www.theguru.co.kr/data/photos/20261251/art_17975777127245_1d6c70.jpg"
+      "title": "노태문의 삼성전자 \"집에서 고급·기능성 의류 관리\"…'비스포크 AI 콤보...",
+      "url": "http://www.paxetv.com/news/articleView.html?idxno=289871",
+      "img": "http://www.paxetv.com/news/thumbnail/202612/289871_265533_2922_v150.jpg"
     },
     {
-      "title": "AI가전 고객선호 1위는 LG…\"삼성은 효도용·LG는 신혼부부용\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016509376?sid=101",
-      "img": "https://img0.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090401420001300_P4.jpg"
+      "title": "LG전자, AI 가전 온라인 상위권 ‘3년째 최다’…삼성 ‘AI TV’ 앞세워 ...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201123329390052",
+      "img": "https://image.dnews.co.kr/photo/photo/2026/12/20/202612201123329390052-2-714699.png"
     },
     {
-      "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733723",
-      "img": "https://cdn.the-biz.co.kr/news/photo/202612/733723_941992_100.jpg"
+      "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
+      "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
+      "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
     },
     {
       "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
