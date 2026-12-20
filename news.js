@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.20 (일) 14:08",
+  "updatedAt": "2026.12.20 (일) 21:25",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "노태문의 삼성전자 \"집에서 고급·기능성 의류 관리\"…'비스포크 AI 콤보...",
-          "desc": "마른 의류의 주름을 펴주는 '주름집중케어' 코스도 추가됐습니다. 삼성전자는 CES 개막 전인 내년 1월 4일 라스베이거스에서 '더 퍼스트룩' 행사를 열고, 북미 시장용 주방 가전도 함께 선보일 예정입니다.",
-          "src": "paxetv",
+          "title": "삼성전자, 세탁건조기 영역 넓힌다… 'CES 2027'서 '비스포크 AI 콤보' 공...",
+          "desc": "세탁·건조 중심 기존 제품에 전문 의류관리 기능을 더해 프리미엄 가전 시장 공략에 나선다. 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 2027년형 '비스포크 AI 콤보'를 공개한다고 20일 밝혔다....",
+          "src": "biztribune",
           "date": "12/20",
-          "url": "http://www.paxetv.com/news/articleView.html?idxno=289871",
-          "img": "http://www.paxetv.com/news/thumbnail/202612/289871_265533_2922_v150.jpg"
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364750",
+          "img": "http://www.biztribune.co.kr/news/thumbnail/202612/364750_271211_4321_v150.jpg"
         },
         {
-          "title": "LG전자, AI 가전 온라인 상위권 ‘3년째 최다’…삼성 ‘AI TV’ 앞세워 ...",
-          "desc": "다만 양사 격차는 빠르게 좁혀지고 있다. 비중 차이는 2024년 28.1%포인트(p)에서 지난해 13.0%p, 올해 9.5%p로 줄었다. 품목별로는 LG전자가 냉장고와 세탁기에서, 삼성전자가 TV에서 우위를 보였다. 이계풍 기자 kplee@",
-          "src": "dnews",
+          "title": "삼성전자, 세탁하며 발수 성능도 되살리는 '스페셜 케어' 세탁건조기 공...",
+          "desc": "삼성전자는 20일 내년 1월 6일부터 9일(현지시간)까지 미국 라스베이거스에서 열리는 CES 2027에서 이 코스를 탑재한 2027년형 세탁건조기를 공개한다고 밝혔다. 신제품은가정용 세탁기가 다루는 의류 범위를 넓히는 데...",
+          "src": "lcnews",
           "date": "12/20",
-          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201123329390052",
-          "img": "https://image.dnews.co.kr/photo/photo/2026/12/20/202612201123329390052-2-714699.png"
+          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213388",
+          "img": "https://cdn.lcnews.co.kr/news/photo/202612/213388_217564_2316.jpg"
         },
         {
-          "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
-          "desc": "삼성전자의 경우 상대적으로 비싼 가전인 로봇청소기 구매 고객의 절반 이상이 구독을 선택할 정도입니다. 가구 유형별로 선호하는 구독 품목도 다릅니다. 이렇게 공간을 넘나들며 영상 콘텐츠를 즐길 수 있는 이동형 TV도...",
-          "src": "연합뉴스TV",
+          "title": "“식탁 펴면 냉장고 문 안 열리나?” 주방 동선 재는 법",
+          "desc": "먼저 냉장고 모델의 설치 가이드에서 문이 열리는 방향과 최대 개방 범위를 확인한다. 삼성전자의 설치 가이드는 일부 모델에 대해 문을 끝까지 열었을 때 필요한 가로 길이를 따로 제시하며, LG전자도 냉장고 종류와 설치...",
+          "src": "vegannews",
           "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
-          "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=426479",
+          "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17977650872344.jpg"
         },
         {
-          "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
-          "desc": "▲ 생성형 AI로 제작한 이미지 ◆ AS 지연·반복 고장에 로봇청소기 누수 피해까지 가전에서는 삼성전자, LG전자, 위니아, 오텍캐리어 등 주요 제조사에서 제품 품질과 AS 분쟁이 끊이질 않았다. 제품 성능이 기대에 미치지...",
-          "src": "소비자가만드는신문",
-          "date": "12/18",
-          "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770730",
-          "img": "https://www.consumernews.co.kr/news/thumbnail/202612/770730_322923_3421_v150.jpg"
+          "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
+          "desc": "올해 중국 가전기업의 프리미엄·기업 간 거래(B2B) 시장 진출 전략과 로봇청소기 시장에서 삼성전자·LG전자의 대응을 다뤘다. 중국 기업의 전략이 실제 제품 출시와 유통망 확대, 판매량 및 시장점유율 변화로...",
+          "src": "전자신문",
+          "date": "12/20",
+          "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
+          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
         }
       ]
     },
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "삼성전자, 내년 TV용 LCD 패널 공급망 윤곽…BOE 비중 확대",
+          "desc": "디스플레이 주요 협력사 중 가장 많은 물량이다. 중국 CSOT와 HKC가 각각 700만장(18.4%)으로 뒤를 이을... 인쇄회로기판(PCB) 등 주요 부품 가격이 오르고 있기 때문이다. 삼성전자 입장에서는 안정적인 물량...",
+          "src": "전자신문",
+          "date": "12/20",
+          "url": "https://n.news.naver.com/mnews/article/030/0003498877?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.949ac0e2c3254eb19a4dff4d4b7d952e_P1.png"
+        },
+        {
           "title": "[기획]기업들, 대학·협력사 연계 '기술인력' 직접 키운다",
           "desc": "대학과 연계해 산업 현장에 필요한 전문인력을 확보하는 동시에 협력사 임직원 교육과 숙련기술 전수 등을... 삼성전자는 성균관대, SK하이닉스는 한양대·서강대, 현대자동차는 고려대 등과 연계해 각 산업에 특화된...",
           "src": "m-i",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/20",
           "url": "https://www.g-enews.com/view.php?ud=202612191851176609fbbec65dfb_1",
           "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121919004101539fbbec65dfb1241113231.jpg"
-        },
-        {
-          "title": "800조 반도체 투자, 지역 상권에도 온기 돌까…낙수효과는 공급망에 달...",
-          "desc": "삼성전자와 SK하이닉스가 광주·전남을 비롯한 서남권에 제시한 800조원 규모의 반도체 투자 구상이... 지역기업의 기술 수준과 생산능력을 조사해 대기업 협력사와 연결하고, 품질 인증과 기술 개발, 설비 투자 등을...",
-          "src": "jnilbo",
-          "date": "12/20",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095250",
-          "img": "https://cdn.jnilbo.com/news/photo/202612/90000095250_635039_1332.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "책임 커지는 금융사 이사회…“전문성 검증·육성은 여전히 과제”",
-          "desc": "제도 도입 취지에 어긋난다는 게 금감원의 판단이다. 이에 금융위원회는 지난달 12일 발표한 금융회사 지배구조 개선방안을 통해 BSM을 회사별 특성에 맞게 탄력적으로 활용하되 전문분야 판단기준과 충원이 필요한...",
-          "src": "헤럴드경제",
+          "title": "대기업 해킹 급증…황정아 국회의원, 화이트해커 제도화 추진",
+          "desc": "더불어민주당 황정아 국회의원(대전 유성을)은 사이버 공격에 선제적으로 대응하기 위해 'AI 화이트해커... 제도를 도입하기로 했다. 화이트해커는 해킹 기술을 활용해 시스템의 보안 취약점을 찾아내고 사이버 공격을...",
+          "src": "goodmorningcc",
           "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/016/0002739432?sid=101",
-          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/19/news-p.v1.20261112.e0ce30344ab8415990f6e683bc304b12_P1.jpg"
+          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458074",
+          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202612/458074_476231_2258_v150.jpg"
         },
         {
-          "title": "[2026결산/통신] CDMA 성공 신화 꿈꿨던 5G, 韓 현주소는",
-          "desc": "슬라이싱’ 기술을 본격 활용할 수 있어 로봇 제어 등 AI 서비스에 필요한 초저지연과 연결 안정성을... 정부는 보이스피싱 근절을 위해 휴대전화 개통 시 안면인증을 도입한 데 이어 이달에는 부정개통이 일정 기준...",
-          "src": "디지털데일리",
+          "title": "용인특례시, 기초지자체 최초 'UN국제안전도시' 선정",
+          "desc": "AI)과 사물인터넷(IoT)을 활용한 스마트 제설관제시스템, 24시간 도로·제설 모니터링, 전국 최초 학교 맞춤형 제설지도, 스마트 재난데이터 통합관리시스템 구축 등이 꼽힌다. 특히 이상일 시장의 제안으로 도입된 학교...",
+          "src": "CNB뉴스",
           "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/138/0002252733?sid=105",
-          "img": "https://www.ddaily.co.kr/photos/2026/12/14/2026121415523250471_l.png"
+          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029273",
+          "img": "https://cdn.cnbnews.com/news/photo/202612/1029273_532609_530.jpg"
         },
         {
-          "title": "최은수 이사장 \"경남 조합별 체감형 AI 보급\"…경남 중소기업 AI 확산 전...",
-          "desc": "체감형 AI 확산 전략’을 발표했다. 최 이사장은 이날 AI가 단순한 기술교육에 머무르지 않고 중소기업의... 함께 활용하는 방식이다. 개별 기업이 AI를 도입할 때 발생하는 모델·서버·보안 관련 중복투자와 운영...",
-          "src": "아주경제",
+          "title": "애플, 시리 AI 에이전트를 기기 안에서 돌린다…10억 명 배포 목표로 인...",
+          "desc": "지원자는 대형언어모델(LLM) 학습 경험과 에이전틱 코딩(AI 에이전트를 활용한 개발) 엔지니어링 역량, 파이썬 숙련도, 딥러닝 프레임워크 이해가 필요하다. 머신러닝 연구 성과나 최신 기술에 대한 깊은 이해도...",
+          "src": "wikitree",
           "date": "12/20",
-          "url": "https://www.ajunews.com/view/20261220133444095",
-          "img": "https://image.ajunews.com/content/image/2026/12/20/20261220134438418582.jpg"
+          "url": "https://www.wikitree.co.kr/articles/1184849",
+          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/20/img_20261220210740_5bd51f2f.jpeg"
         },
         {
-          "title": "\"젠슨 황, 바이든 때부터 반도체 규제 막으려 로비…의회 증언과 배치\"",
-          "desc": "문제보다 기술 발전에 더 집중해 왔다고 주장한 모습과는 상반된 행보다. NYT에 따르면, 황 CEO는 2025년 1월... 그러면서 \"특정 규제 기준을 우회하면서 중국이 AI를 활용할 수 있도록 반도체를 재설계한다면 나는 바로...",
-          "src": "뉴스1",
+          "title": "민형배 시장 “서남권의 위기, 전화위복 기회로 만들자”",
+          "desc": "24시간 AI 원격협진시스템 도입 등을 추진하겠다고 밝혔다. 민 시장은 특히 “서남권의 위기를 전화위복의... 키워나가겠다”면서 “AI와 친환경기술을 활용해 조선해양산업 대도약을 모색하고, 무안국가산단은 반도체...",
+          "src": "서울신문",
           "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/421/0009354953?sid=104",
-          "img": "https://i3n.news1.kr/system/photos/2026/12/4/8247120/high.jpg"
+          "url": "https://n.news.naver.com/mnews/article/081/0003710607?sid=102",
+          "img": "https://img.seoul.co.kr//img/upload/2026/12/20/SSC_20261220210216_O2.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "노태문의 삼성전자 \"집에서 고급·기능성 의류 관리\"…'비스포크 AI 콤보...",
-      "url": "http://www.paxetv.com/news/articleView.html?idxno=289871",
-      "img": "http://www.paxetv.com/news/thumbnail/202612/289871_265533_2922_v150.jpg"
+      "title": "삼성전자, 세탁건조기 영역 넓힌다… 'CES 2027'서 '비스포크 AI 콤보' 공...",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364750",
+      "img": "http://www.biztribune.co.kr/news/thumbnail/202612/364750_271211_4321_v150.jpg"
     },
     {
-      "title": "LG전자, AI 가전 온라인 상위권 ‘3년째 최다’…삼성 ‘AI TV’ 앞세워 ...",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201123329390052",
-      "img": "https://image.dnews.co.kr/photo/photo/2026/12/20/202612201123329390052-2-714699.png"
+      "title": "삼성전자, 세탁하며 발수 성능도 되살리는 '스페셜 케어' 세탁건조기 공...",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213388",
+      "img": "https://cdn.lcnews.co.kr/news/photo/202612/213388_217564_2316.jpg"
     },
     {
-      "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
-      "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
-      "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
+      "title": "“식탁 펴면 냉장고 문 안 열리나?” 주방 동선 재는 법",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=426479",
+      "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17977650872344.jpg"
     },
     {
-      "title": "[2026 결산-가전·IT] 대형 가전까지 번진 '구독 갈등'…AI 상담 등 신종...",
-      "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770730",
-      "img": "https://www.consumernews.co.kr/news/thumbnail/202612/770730_322923_3421_v150.jpg"
+      "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
+      "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
     },
     {
       "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
