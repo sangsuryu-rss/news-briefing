@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.20 (일) 21:25",
+  "updatedAt": "2026.12.21 (월) 03:27",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, 세탁건조기 영역 넓힌다… 'CES 2027'서 '비스포크 AI 콤보' 공...",
-          "desc": "세탁·건조 중심 기존 제품에 전문 의류관리 기능을 더해 프리미엄 가전 시장 공략에 나선다. 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 2027년형 '비스포크 AI 콤보'를 공개한다고 20일 밝혔다....",
-          "src": "biztribune",
-          "date": "12/20",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364750",
-          "img": "http://www.biztribune.co.kr/news/thumbnail/202612/364750_271211_4321_v150.jpg"
+          "title": "삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만...",
+          "desc": "가전과 노트북 등 기존 주력 제품의 성능을 높이고, 로봇·자율주행 등 미래 성장 산업을 겨냥한 신기술을 선보인다. 삼성전자는 고급·기능성 의류를 집에서 관리할 수 있는 세탁건조기 ‘비스포크 AI 콤보’...",
+          "src": "동아일보",
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/020/0003771142?sid=101",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233585.3.jpg"
         },
         {
-          "title": "삼성전자, 세탁하며 발수 성능도 되살리는 '스페셜 케어' 세탁건조기 공...",
-          "desc": "삼성전자는 20일 내년 1월 6일부터 9일(현지시간)까지 미국 라스베이거스에서 열리는 CES 2027에서 이 코스를 탑재한 2027년형 세탁건조기를 공개한다고 밝혔다. 신제품은가정용 세탁기가 다루는 의류 범위를 넓히는 데...",
-          "src": "lcnews",
-          "date": "12/20",
-          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213388",
-          "img": "https://cdn.lcnews.co.kr/news/photo/202612/213388_217564_2316.jpg"
-        },
-        {
-          "title": "“식탁 펴면 냉장고 문 안 열리나?” 주방 동선 재는 법",
-          "desc": "먼저 냉장고 모델의 설치 가이드에서 문이 열리는 방향과 최대 개방 범위를 확인한다. 삼성전자의 설치 가이드는 일부 모델에 대해 문을 끝까지 열었을 때 필요한 가로 길이를 따로 제시하며, LG전자도 냉장고 종류와 설치...",
-          "src": "vegannews",
-          "date": "12/20",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=426479",
-          "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17977650872344.jpg"
+          "title": "OLED 커질수록 중요해지는 DDI…LX세미콘 다시 볼 이유",
+          "desc": "냉장고와 세탁기, 에어컨 등 생활가전은 제품의 스마트화와 에너지 효율 개선이 진행되면서 내부 제어용... 디스플레이 패널을 생산하는 삼성전자와 LG디스플레이, OLED 소재·부품 및 장비 공급업체들이 함께 관심을...",
+          "src": "핀포인트뉴스",
+          "date": "12/21",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516054",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516054_500178_1337_v150.jpg"
         },
         {
           "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
@@ -51,6 +43,14 @@ window.NEWS_DATA = {
           "date": "12/20",
           "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
           "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
+        },
+        {
+          "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
+          "desc": "삼성전자의 경우 상대적으로 비싼 가전인 로봇청소기 구매 고객의 절반 이상이 구독을 선택할 정도입니다. 가구 유형별로 선호하는 구독 품목도 다릅니다. 이렇게 공간을 넘나들며 영상 콘텐츠를 즐길 수 있는 이동형 TV도...",
+          "src": "연합뉴스TV",
+          "date": "12/20",
+          "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
+          "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
         }
       ]
     },
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "소외됐던 중소형주에 애널리스트 몰린다…내년 증시 지형 바뀔까",
+          "desc": "그동안 국내 증권사 리서치 보고서는 삼성전자와 SK하이닉스 등 대형주에 집중돼 있었다. 투자자들의 관심과... 반도체 분야에서는 대형 메모리 업체에 부품과 장비를 공급하는 중소형 협력사들이 새롭게 평가받을 수...",
+          "src": "핀포인트뉴스",
+          "date": "12/21",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516021",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516021_500149_3246_v150.jpg"
+        },
+        {
           "title": "삼성전자, 내년 TV용 LCD 패널 공급망 윤곽…BOE 비중 확대",
           "desc": "디스플레이 주요 협력사 중 가장 많은 물량이다. 중국 CSOT와 HKC가 각각 700만장(18.4%)으로 뒤를 이을... 인쇄회로기판(PCB) 등 주요 부품 가격이 오르고 있기 때문이다. 삼성전자 입장에서는 안정적인 물량...",
           "src": "전자신문",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/20",
           "url": "https://www.newsway.co.kr/news/view?ud=2026121817263778501",
           "img": "https://nimage.newsway.co.kr/photo/2026/01/07/20260107000001_1200.jpg"
-        },
-        {
-          "title": "삼성전자, 멕시코 오븐 35만 대 접고 TV 택했다…1심 승소한 부가세 판결...",
-          "desc": "협력사도 영향권에 있다. 현지 매체 엘세오는 소식통을 인용해 삼성전자와 함께 진출한 현지와 아시아 부품사가 오븐 부품을 공급하지 못하게 되며, 증설과 채용 계획이 취소될 위험이 있다고 보도했다. 업체 이름과...",
-          "src": "g-enews",
-          "date": "12/20",
-          "url": "https://www.g-enews.com/view.php?ud=202612191851176609fbbec65dfb_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121919004101539fbbec65dfb1241113231.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "대기업 해킹 급증…황정아 국회의원, 화이트해커 제도화 추진",
-          "desc": "더불어민주당 황정아 국회의원(대전 유성을)은 사이버 공격에 선제적으로 대응하기 위해 'AI 화이트해커... 제도를 도입하기로 했다. 화이트해커는 해킹 기술을 활용해 시스템의 보안 취약점을 찾아내고 사이버 공격을...",
-          "src": "goodmorningcc",
-          "date": "12/20",
-          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458074",
-          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202612/458074_476231_2258_v150.jpg"
+          "title": "경남, 미래항공기체 실증센터 개소…미래항공산업 거점 확보",
+          "desc": "기업의 기술개발과 사업화를 뒷받침한다. 경남도는 18일 진주시 이반성면 미래항공기체 실증센터에서... 이 가운데 18종은 한국항공우주산업(KAI)이 제공했으며, 기업들이 공동으로 활용할 수 있도록 했다. 박완수...",
+          "src": "kukinews",
+          "date": "12/21",
+          "url": "https://www.kukinews.com/article/view/kuk202612210006?mtm_campaign=naver",
+          "img": ""
         },
         {
-          "title": "용인특례시, 기초지자체 최초 'UN국제안전도시' 선정",
-          "desc": "AI)과 사물인터넷(IoT)을 활용한 스마트 제설관제시스템, 24시간 도로·제설 모니터링, 전국 최초 학교 맞춤형 제설지도, 스마트 재난데이터 통합관리시스템 구축 등이 꼽힌다. 특히 이상일 시장의 제안으로 도입된 학교...",
-          "src": "CNB뉴스",
-          "date": "12/20",
-          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029273",
-          "img": "https://cdn.cnbnews.com/news/photo/202612/1029273_532609_530.jpg"
-        },
-        {
-          "title": "애플, 시리 AI 에이전트를 기기 안에서 돌린다…10억 명 배포 목표로 인...",
-          "desc": "지원자는 대형언어모델(LLM) 학습 경험과 에이전틱 코딩(AI 에이전트를 활용한 개발) 엔지니어링 역량, 파이썬 숙련도, 딥러닝 프레임워크 이해가 필요하다. 머신러닝 연구 성과나 최신 기술에 대한 깊은 이해도...",
+          "title": "X-Humanoid 바퀴형 TianYi 3.0, 팔 하나로 11kg 든다…공장·창고 겨냥",
+          "desc": "회사는 높은 신뢰성, 강한 조작 성능, 낮은 도입 장벽, 확장 가능한 납품을 강조했다.다만 공개된... 로봇 옆에 AI 3종, 전신 제어와 월드 모델최고기술책임자(CTO) Tang Jian은 소프트웨어 쪽 발표를 맡았다. Pelican-VL...",
           "src": "wikitree",
-          "date": "12/20",
-          "url": "https://www.wikitree.co.kr/articles/1184849",
-          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/20/img_20261220210740_5bd51f2f.jpeg"
+          "date": "12/21",
+          "url": "https://www.wikitree.co.kr/articles/1184884",
+          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/img_20261221030735_bbf2015c.jpeg"
         },
         {
-          "title": "민형배 시장 “서남권의 위기, 전화위복 기회로 만들자”",
-          "desc": "24시간 AI 원격협진시스템 도입 등을 추진하겠다고 밝혔다. 민 시장은 특히 “서남권의 위기를 전화위복의... 키워나가겠다”면서 “AI와 친환경기술을 활용해 조선해양산업 대도약을 모색하고, 무안국가산단은 반도체...",
-          "src": "서울신문",
-          "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/081/0003710607?sid=102",
-          "img": "https://img.seoul.co.kr//img/upload/2026/12/20/SSC_20261220210216_O2.jpg"
+          "title": "“해고보다 더 무서운 ‘채용 실종’ 시대가 온다”…AI가 바꾸는 고용...",
+          "desc": "기업들이 AI를 활용해 기존 직원의 생산성을 높이면서 퇴사자의 빈자리를 채우지 않거나 신규 채용 계획을... 미 일간 월스트리트저널(WSJ)은 최근 미국 기업들이 AI 도입을 통해 인력 수요 자체를 줄이고 있다고...",
+          "src": "서울경제",
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/011/0004694819?sid=102",
+          "img": "https://wimg.sedaily.com/news/cms/2026/12/20/news-p.v1.20261217.a0406e8ca49a4273bf447d9c9b13a0d9_P1.jpg"
+        },
+        {
+          "title": "곡성군, 작목별 맞춤형 스마트팜 설계·구축 교육",
+          "desc": "교육은 완성형 시설을 도입하는 대신 농업인이 재배 환경과 시설 규모에 따라 필요한 기능을 직접 구현하는... 앞서 군은 지난 6월 인공지능(AI) 활용 스마트팜 설계 과정을 운영했다. 교육이 끝난 뒤에도 기술 교류와 공동...",
+          "src": "jnilbo",
+          "date": "12/21",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094867",
+          "img": "https://cdn.jnilbo.com/news/photo/202612/90000094867_635315_428.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, 세탁건조기 영역 넓힌다… 'CES 2027'서 '비스포크 AI 콤보' 공...",
-      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364750",
-      "img": "http://www.biztribune.co.kr/news/thumbnail/202612/364750_271211_4321_v150.jpg"
+      "title": "삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만...",
+      "url": "https://n.news.naver.com/mnews/article/020/0003771142?sid=101",
+      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233585.3.jpg"
     },
     {
-      "title": "삼성전자, 세탁하며 발수 성능도 되살리는 '스페셜 케어' 세탁건조기 공...",
-      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213388",
-      "img": "https://cdn.lcnews.co.kr/news/photo/202612/213388_217564_2316.jpg"
-    },
-    {
-      "title": "“식탁 펴면 냉장고 문 안 열리나?” 주방 동선 재는 법",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=426479",
-      "img": "https://www.vegannews.co.kr/data/photos/20261251/art_17977650872344.jpg"
+      "title": "OLED 커질수록 중요해지는 DDI…LX세미콘 다시 볼 이유",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516054",
+      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516054_500178_1337_v150.jpg"
     },
     {
       "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
       "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
       "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
+    },
+    {
+      "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
+      "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
+      "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
     },
     {
       "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
