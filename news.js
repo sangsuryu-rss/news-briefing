@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.21 (월) 03:27",
+  "updatedAt": "2026.12.21 (월) 08:36",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만...",
-          "desc": "가전과 노트북 등 기존 주력 제품의 성능을 높이고, 로봇·자율주행 등 미래 성장 산업을 겨냥한 신기술을 선보인다. 삼성전자는 고급·기능성 의류를 집에서 관리할 수 있는 세탁건조기 ‘비스포크 AI 콤보’...",
-          "src": "동아일보",
+          "title": "삼성전자, CES 2027 앞두고 차세대 TV 예고... \"TV의 다음 시대 연다\"",
+          "desc": "삼성전자가 세계 최대 IT·가전 전시회 'CES 2027' 개막을 앞두고 차세대 TV 공개를 예고했다.21일 삼성전자는 다음 달 4일(현지시간) 미국 라스베이거스에서 개최하는 '더 퍼스트 룩(The First Look) 2027'을 앞두고 TV...",
+          "src": "insight",
           "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/020/0003771142?sid=101",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233585.3.jpg"
+          "url": "https://www.insight.co.kr/news/586853",
+          "img": "https://img.insight.co.kr/static/2026/12/21/1200/img_20261221083128_5d324sl0.jpg"
         },
         {
-          "title": "OLED 커질수록 중요해지는 DDI…LX세미콘 다시 볼 이유",
-          "desc": "냉장고와 세탁기, 에어컨 등 생활가전은 제품의 스마트화와 에너지 효율 개선이 진행되면서 내부 제어용... 디스플레이 패널을 생산하는 삼성전자와 LG디스플레이, OLED 소재·부품 및 장비 공급업체들이 함께 관심을...",
-          "src": "핀포인트뉴스",
+          "title": "“드라이·다림질 이젠 필요없다”..삼성전자, 세탁건조기 ‘비스포크 ...",
+          "desc": "특수 원단·아웃도어, 고급 기능성 의류들를 손쉽게 관리할 수 있는 세탁건조기가 선보인다. 21일 업계에 따르면 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 2027년형 ‘비스포크 AI 콤보’...",
+          "src": "dailycar",
           "date": "12/21",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516054",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516054_500178_1337_v150.jpg"
+          "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63515",
+          "img": "https://www.dailycar.co.kr/data/news_xml_img/Id0000000309/ns154173.webp"
+        },
+        {
+          "title": "AI 가전 앞세운 삼성… 최첨단 TV·노트북 선보인 LG",
+          "desc": "삼성전자가 CES 2027에서 선보이는 신형 세탁기 ‘비스포크 AI 콤보’(왼쪽)와 ‘비스포크 AI 3도어’ 냉장고. 삼성전자 제공 삼성전자는 행사 이틀 전인 4일 라스베이거스 현지에서 ‘더 퍼스트 룩’이라는 이름의...",
+          "src": "segye",
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/022/0004184543?sid=101",
+          "img": "https://www.segye.com/content/image/2026/12/20/20261220509961.jpg"
         },
         {
           "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "12/20",
           "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
           "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
-        },
-        {
-          "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
-          "desc": "삼성전자의 경우 상대적으로 비싼 가전인 로봇청소기 구매 고객의 절반 이상이 구독을 선택할 정도입니다. 가구 유형별로 선호하는 구독 품목도 다릅니다. 이렇게 공간을 넘나들며 영상 콘텐츠를 즐길 수 있는 이동형 TV도...",
-          "src": "연합뉴스TV",
-          "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
-          "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
         }
       ]
     },
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "[Invest]“실적 추정 모델 알려주세요”…M&A 시장서도 문의 받는 반도체...",
+          "desc": "올해 반도체 관련 소재·부품·장비 기업들의 거래가 활발했던 만큼 전방산업의 업황을 보다 면밀하게... LB PE는 삼성전자와 SK하이닉스의 협력사인 유정시스템 인수 계약을 체결했고, 제이앤PE도 최근 AP시스템과 함께...",
+          "src": "조선일보",
+          "date": "12/21",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880202.html",
+          "img": "https://img.investchosun.com/site/data/img_dir/2026/12/18/2026121880197_0.png"
+        },
+        {
+          "title": "삼성·SK가 반도체 찍어낼 때…일본 소재공장도 증설러시",
+          "desc": "삼성전자로부터 최우수 협력사상을 받았다. 삼성전기는 지난 9월 6조7800억원 규모의 반도체 기판 증설 계획을 발표했다. LG이노텍도 지난 15일 반도체 기판 사업에 3조원을 투자한다고 밝혔다. 국내 소부장(소재·부품...",
+          "src": "아이뉴스24",
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/031/0001085588?sid=105",
+          "img": "https://image.inews24.com/v1/e8518cfe575503.jpg"
+        },
+        {
           "title": "소외됐던 중소형주에 애널리스트 몰린다…내년 증시 지형 바뀔까",
           "desc": "그동안 국내 증권사 리서치 보고서는 삼성전자와 SK하이닉스 등 대형주에 집중돼 있었다. 투자자들의 관심과... 반도체 분야에서는 대형 메모리 업체에 부품과 장비를 공급하는 중소형 협력사들이 새롭게 평가받을 수...",
           "src": "핀포인트뉴스",
@@ -154,23 +170,7 @@ window.NEWS_DATA = {
           "src": "전자신문",
           "date": "12/20",
           "url": "https://n.news.naver.com/mnews/article/030/0003498877?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.949ac0e2c3254eb19a4dff4d4b7d952e_P1.png"
-        },
-        {
-          "title": "[기획]기업들, 대학·협력사 연계 '기술인력' 직접 키운다",
-          "desc": "대학과 연계해 산업 현장에 필요한 전문인력을 확보하는 동시에 협력사 임직원 교육과 숙련기술 전수 등을... 삼성전자는 성균관대, SK하이닉스는 한양대·서강대, 현대자동차는 고려대 등과 연계해 각 산업에 특화된...",
-          "src": "m-i",
-          "date": "12/20",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2032893",
-          "img": "https://cdn.m-i.kr/news/photo/202612/2032893_2034137_1415.jpeg"
-        },
-        {
-          "title": "반도체 너머로 향하는 AI…'CES 2027' 증시 새 동력 될까",
-          "desc": "국내에서도 현대차그룹에 이어 삼성전자와 LG전자가 휴머노이드 사업을 구체화하면서 부품 업체의... 보스턴다이내믹스의 2028년 양산을 앞두고 \"27년부터 국내 부품 협력사들에 대한 발주 본격화를 예상한다\"고 말했다.",
-          "src": "newsway",
-          "date": "12/20",
-          "url": "https://www.newsway.co.kr/news/view?ud=2026121817263778501",
-          "img": "https://nimage.newsway.co.kr/photo/2026/01/07/20260107000001_1200.jpg"
+          "img": ""
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "경남, 미래항공기체 실증센터 개소…미래항공산업 거점 확보",
-          "desc": "기업의 기술개발과 사업화를 뒷받침한다. 경남도는 18일 진주시 이반성면 미래항공기체 실증센터에서... 이 가운데 18종은 한국항공우주산업(KAI)이 제공했으며, 기업들이 공동으로 활용할 수 있도록 했다. 박완수...",
-          "src": "kukinews",
+          "title": "\"AI 공격은 초 단위로 진화한다 ··· 'AI SOC' 전환 서둘러야\"",
+          "desc": "AI SOC는 AI를 활용해 다양한 보안 데이터를 실시간으로 수집·분석하고, 위협 탐지부터 조사·대응... Security)'는 AI 네이티브 SIEM, 엔드포인트 보호, 자체 자동화 및 자율형 에이전트 기술을 단일 개방형 환경에서 통합...",
+          "src": "datanet",
           "date": "12/21",
-          "url": "https://www.kukinews.com/article/view/kuk202612210006?mtm_campaign=naver",
-          "img": ""
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301458",
+          "img": "https://cdn.datanet.co.kr/news/photo/202612/301458_201390_1734.png"
         },
         {
-          "title": "X-Humanoid 바퀴형 TianYi 3.0, 팔 하나로 11kg 든다…공장·창고 겨냥",
-          "desc": "회사는 높은 신뢰성, 강한 조작 성능, 낮은 도입 장벽, 확장 가능한 납품을 강조했다.다만 공개된... 로봇 옆에 AI 3종, 전신 제어와 월드 모델최고기술책임자(CTO) Tang Jian은 소프트웨어 쪽 발표를 맡았다. Pelican-VL...",
-          "src": "wikitree",
+          "title": "디토닉, 군 지휘결심 돕는 AI 공개…글로벌 방산업계와 협력 논의",
+          "desc": "AI 기술을 선보였다. 국내외 군·방산업계와 교육·정보·군수 등으로 AI 활용 범위를 넓히기 위한 협의에도... 특화 AI 플랫폼 '엘노드'(L-NODE)를 각국의 보안·운영 환경에 맞춰 도입하는 방안도 논의했다. 디토닉에 따르면...",
+          "src": "뉴스1",
           "date": "12/21",
-          "url": "https://www.wikitree.co.kr/articles/1184884",
-          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/img_20261221030735_bbf2015c.jpeg"
+          "url": "https://n.news.naver.com/mnews/article/421/0009355618?sid=105",
+          "img": "https://i3n.news1.kr/system/photos/2026/12/21/8272902/high.jpg"
         },
         {
-          "title": "“해고보다 더 무서운 ‘채용 실종’ 시대가 온다”…AI가 바꾸는 고용...",
-          "desc": "기업들이 AI를 활용해 기존 직원의 생산성을 높이면서 퇴사자의 빈자리를 채우지 않거나 신규 채용 계획을... 미 일간 월스트리트저널(WSJ)은 최근 미국 기업들이 AI 도입을 통해 인력 수요 자체를 줄이고 있다고...",
-          "src": "서울경제",
+          "title": "대만, 2027년 전자수표 도입…블록체인·AI로 보안 강화",
+          "desc": "보안에는 블록체인과 디지털 인증서, 전자서명을 활용할 계획이다. AI 기반 감시 기술도 도입해 대량 발행이나 비정상적인 배서 거래가 감지되면 금융기관에 알린다. 대만 어음교환소가 지난해 1월 금융기관 40곳을...",
+          "src": "digitaltoday",
           "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/011/0004694819?sid=102",
-          "img": "https://wimg.sedaily.com/news/cms/2026/12/20/news-p.v1.20261217.a0406e8ca49a4273bf447d9c9b13a0d9_P1.jpg"
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724029",
+          "img": "https://cdn.digitaltoday.co.kr/news/photo/202612/724029_671124_3133.jpg"
         },
         {
-          "title": "곡성군, 작목별 맞춤형 스마트팜 설계·구축 교육",
-          "desc": "교육은 완성형 시설을 도입하는 대신 농업인이 재배 환경과 시설 규모에 따라 필요한 기능을 직접 구현하는... 앞서 군은 지난 6월 인공지능(AI) 활용 스마트팜 설계 과정을 운영했다. 교육이 끝난 뒤에도 기술 교류와 공동...",
-          "src": "jnilbo",
+          "title": "[패트롤] 경기도-경기콘텐츠진흥원",
+          "desc": "경기 기후보험은 기후변화로 인한 도민의 건강 피해를 지원하기 위해 지난해 4월 전국 최초로 도입한... 생성형 AI와 3D 프린팅 기술을 활용해 아이디어 구상부터 디자인, 출력, 조립과 채색까지 작품 제작 전 과정을 직접...",
+          "src": "ekn",
           "date": "12/21",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094867",
-          "img": "https://cdn.jnilbo.com/news/photo/202612/90000094867_635315_428.png"
+          "url": "https://www.ekn.kr/web/view.php?key=20261221023285894",
+          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261221.af7828fd52e94766917ca3cb4a9d0c67_R.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만...",
-      "url": "https://n.news.naver.com/mnews/article/020/0003771142?sid=101",
-      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233585.3.jpg"
+      "title": "삼성전자, CES 2027 앞두고 차세대 TV 예고... \"TV의 다음 시대 연다\"",
+      "url": "https://www.insight.co.kr/news/586853",
+      "img": "https://img.insight.co.kr/static/2026/12/21/1200/img_20261221083128_5d324sl0.jpg"
     },
     {
-      "title": "OLED 커질수록 중요해지는 DDI…LX세미콘 다시 볼 이유",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516054",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516054_500178_1337_v150.jpg"
+      "title": "“드라이·다림질 이젠 필요없다”..삼성전자, 세탁건조기 ‘비스포크 ...",
+      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63515",
+      "img": "https://www.dailycar.co.kr/data/news_xml_img/Id0000000309/ns154173.webp"
+    },
+    {
+      "title": "AI 가전 앞세운 삼성… 최첨단 TV·노트북 선보인 LG",
+      "url": "https://n.news.naver.com/mnews/article/022/0004184543?sid=101",
+      "img": "https://www.segye.com/content/image/2026/12/20/20261220509961.jpg"
     },
     {
       "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
       "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
       "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
-    },
-    {
-      "title": "혼수부터 나홀로 살림까지…가전도 맞춤 구독",
-      "url": "https://n.news.naver.com/mnews/article/422/0000938040?sid=101",
-      "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261220/MYH202612200911371OO.jpg"
     },
     {
       "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
