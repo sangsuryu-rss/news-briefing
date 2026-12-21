@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.21 (월) 08:36",
+  "updatedAt": "2026.12.21 (월) 14:45",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, CES 2027 앞두고 차세대 TV 예고... \"TV의 다음 시대 연다\"",
-          "desc": "삼성전자가 세계 최대 IT·가전 전시회 'CES 2027' 개막을 앞두고 차세대 TV 공개를 예고했다.21일 삼성전자는 다음 달 4일(현지시간) 미국 라스베이거스에서 개최하는 '더 퍼스트 룩(The First Look) 2027'을 앞두고 TV...",
-          "src": "insight",
+          "title": "쿠팡, '크리스마스 선물마켓'..32만여개 상품 할인",
+          "desc": "애플·삼성전자·LG전자·다이슨·메타 등 가전·디지털 브랜드를 비롯해 알럭스·설화수 등 뷰티 브랜드, 헬로카봇·캐치티니핑·반다이남코 등 완구 브랜드, 스타벅스...",
+          "src": "breaknews",
           "date": "12/21",
-          "url": "https://www.insight.co.kr/news/586853",
-          "img": "https://img.insight.co.kr/static/2026/12/21/1200/img_20261221083128_5d324sl0.jpg"
+          "url": "http://www.breaknews.com/1262212",
+          "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122110253731.png"
         },
         {
-          "title": "“드라이·다림질 이젠 필요없다”..삼성전자, 세탁건조기 ‘비스포크 ...",
-          "desc": "특수 원단·아웃도어, 고급 기능성 의류들를 손쉽게 관리할 수 있는 세탁건조기가 선보인다. 21일 업계에 따르면 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 2027년형 ‘비스포크 AI 콤보’...",
-          "src": "dailycar",
+          "title": "삼성전자, CES 2027서 2027년형 '비스포크 AI 콤보' 공개",
+          "desc": "삼성전자는 세탁건조기의 의류 관리 기능을 고도화해 일상복뿐 아니라 가정에서 관리하기 까다로운 고급·기능성 의류까지 제품 활용 범위를 넓힌다는 계획이다. 문종승 삼성전자 DA사업부 부사장은 \"2027년형 비스포크...",
+          "src": "cnbizm",
           "date": "12/21",
-          "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63515",
-          "img": "https://www.dailycar.co.kr/data/news_xml_img/Id0000000309/ns154173.webp"
+          "url": "https://www.cnbizm.com/news/articleView.html?idxno=325507",
+          "img": "https://cdn.cnbizm.com/news/photo/202612/325507_237381_483.jpg"
         },
         {
-          "title": "AI 가전 앞세운 삼성… 최첨단 TV·노트북 선보인 LG",
-          "desc": "삼성전자가 CES 2027에서 선보이는 신형 세탁기 ‘비스포크 AI 콤보’(왼쪽)와 ‘비스포크 AI 3도어’ 냉장고. 삼성전자 제공 삼성전자는 행사 이틀 전인 4일 라스베이거스 현지에서 ‘더 퍼스트 룩’이라는 이름의...",
-          "src": "segye",
+          "title": "삼성·LG, CES서 AI 미래전략 총집결…가전 넘어 신사업 경쟁",
+          "desc": "삼성전자는 TV와 가전, 모바일 기기를 연결한 통합 경험을 전면에 내세운다. 자체 플랫폼 스마트싱스(SmartThings)를 기반으로 냉장고와 세탁기, 에어컨, TV 등 다양한 기기를 연결하고 AI를 통해 사용자에게 맞춤형...",
+          "src": "press9",
           "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/022/0004184543?sid=101",
-          "img": "https://www.segye.com/content/image/2026/12/20/20261220509961.jpg"
+          "url": "https://www.press9.kr/news/articleView.html?idxno=90613",
+          "img": "https://cdn.press9.kr/news/photo/202612/90613_200631_298.jpg"
         },
         {
-          "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
-          "desc": "올해 중국 가전기업의 프리미엄·기업 간 거래(B2B) 시장 진출 전략과 로봇청소기 시장에서 삼성전자·LG전자의 대응을 다뤘다. 중국 기업의 전략이 실제 제품 출시와 유통망 확대, 판매량 및 시장점유율 변화로...",
-          "src": "전자신문",
-          "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
-          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
+          "title": "다이슨, 온라인 시대 대응 매장 전략 변화…체험·상담·사후관리까지",
+          "desc": "'다이슨 r2 뉴로비 워시앤드라이 로봇청소기'와 '다이슨 V16 피스톤 애니멀', '다이슨 V12 디텍트 슬림', '다이슨... 삼성전자는 지난 8월 가전 전문 상담 매니저 제도를 도입했다. 소비자가 혼수·이사 등 가전 구매 목적에...",
+          "src": "뉴스1",
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/421/0009356118?sid=101",
+          "img": "https://i3n.news1.kr/system/photos/2026/12/21/8273288/high.jpg"
         }
       ]
     },
@@ -60,6 +60,22 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "車처럼 로봇도 수직계열화...현대차그룹, '제2의 밸류체인' 짠다",
+          "desc": "현대차·기아의 자동차 생산량에 의존해 온 계열사들이 기존 기술을 활용해 자동차 이외의 매출을 확보할 수 있어서다. ◆ 애플의 생태계·구글의 AI·테슬라의 제조…현대차그룹의 로봇 경제학 애플과 구글, 테슬라의...",
+          "src": "뉴스핌",
+          "date": "12/21",
+          "url": "https://www.newspim.com/news/view/20261221000755",
+          "img": "https://img.newspim.com/news/2026/12/21/2612211347032750_528_tc.jpg"
+        },
+        {
+          "title": "기아, 美 CES서 PBV와 로봇 잇는다…새 물류 로봇도 공개",
+          "desc": "기아가 자동차와 로봇을 한 무대에 세워 미래 모빌리티의 밑그림을 내놓는다. 21일 기아는 내년 1월... 이후 2029년 하반기에는 기아 조지아 공장으로 투입 범위를 넓히고, 현대차·기아 현장에 2만5000대 이상을...",
+          "src": "뉴스웍스",
+          "date": "12/21",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907464",
+          "img": "https://cdn.newsworks.co.kr/news/photo/202612/907464_910885_141.jpg"
+        },
         {
           "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
           "desc": "현대차와 기아 등 자동차주도 강세를 나타냈다. 업종별로는 운송장비와 건설, 기계·장비가 오른 반면 전기·가스와 비금속, 종이·목재 업종은 내렸다. 코스닥 지수는 전장보다 3.46포인트(0.47%) 오른 746.92로 장을...",
@@ -75,22 +91,6 @@ window.NEWS_DATA = {
           "date": "12/18",
           "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252217",
           "img": "https://cdn.safetynews.co.kr/news/thumbnail/202612/252217_252915_345_v150.jpg"
-        },
-        {
-          "title": "하나은행, 현대차·기아와 자동차 산업 해외진출에 4,000억 원 금융지원",
-          "desc": "한편 하나은행은 지난해 8월에도 현대차·기아, 한국무역보험공사와 자동차 산업 수출 공급망 강화를 위한 금융지원 업무협약을 체결한 바 있다. 하나은행은 이번 협약을 계기로 국내 협력업체에 한정됐던 금융지원...",
-          "src": "factin",
-          "date": "12/18",
-          "url": "https://www.factin.co.kr/news/articleView.html?idxno=7584",
-          "img": "https://cdn.factin.co.kr/news/thumbnail/202612/7584_6372_5327_v150.jpg"
-        },
-        {
-          "title": "기아 오토랜드 화성, 2년 연속 ‘폐기물 매립 제로’ 골드 획득",
-          "desc": "기아가 자동차 생산 과정에서 발생하는 폐기물의 재활용을 확대하며 자원순환 경영에 속도를 내고 있다.... ▲기아 오토랜드 화성 전경/사진=현대차 제공 폐기물 매립 제로 인증은 사업장에서 발생하는 폐기물의...",
-          "src": "socialvalue",
-          "date": "12/18",
-          "url": "https://www.socialvalue.kr/news/view/1065576438787609",
-          "img": "http://www.socialvalue.kr/news/data/20261218/p1065576438787609_654_thum.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "[Invest]“실적 추정 모델 알려주세요”…M&A 시장서도 문의 받는 반도체...",
-          "desc": "올해 반도체 관련 소재·부품·장비 기업들의 거래가 활발했던 만큼 전방산업의 업황을 보다 면밀하게... LB PE는 삼성전자와 SK하이닉스의 협력사인 유정시스템 인수 계약을 체결했고, 제이앤PE도 최근 AP시스템과 함께...",
-          "src": "조선일보",
+          "title": "삼성과 SK가 청년 빙하기를 깨는 쇄빙선이 되자",
+          "desc": "삼성과 SK만이 아니라 반도체 생태계 전체로 나간다. 두 회사가 가르친 인재가 협력사와 중견기업의 경쟁력이 되고, 그 경쟁력이 다시 두 회사의 공급망을 튼튼하게 만든다. 셋째, 계약학과를 1·2차 소재·부품·장비...",
+          "src": "ZDNet코리아",
           "date": "12/21",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880202.html",
-          "img": "https://img.investchosun.com/site/data/img_dir/2026/12/18/2026121880197_0.png"
+          "url": "https://n.news.naver.com/mnews/article/092/0002450411?sid=110",
+          "img": "https://image.zdnet.co.kr/2026/12/21/16492ac745f3f6263a6415c8d2619884.png"
         },
         {
-          "title": "삼성·SK가 반도체 찍어낼 때…일본 소재공장도 증설러시",
-          "desc": "삼성전자로부터 최우수 협력사상을 받았다. 삼성전기는 지난 9월 6조7800억원 규모의 반도체 기판 증설 계획을 발표했다. LG이노텍도 지난 15일 반도체 기판 사업에 3조원을 투자한다고 밝혔다. 국내 소부장(소재·부품...",
-          "src": "아이뉴스24",
+          "title": "'메모리·수율' 발목...기대 밑도는 내년 폴더블폰 성장세",
+          "desc": "전자) 최근 삼성전자 MX사업부는 폴더블폰인 '갤럭시Z' 시리즈의 내년 출하량을 820만대로 설정하고 협력사... 스마트폰 부품업계 관계자는 \"삼성전자가 4분기 초 워크숍때만 해도 폴더블폰 목표 출하량을 1000만대로...",
+          "src": "ZDNet코리아",
           "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/031/0001085588?sid=105",
-          "img": "https://image.inews24.com/v1/e8518cfe575503.jpg"
+          "url": "https://n.news.naver.com/mnews/article/092/0002450401?sid=105",
+          "img": "https://image.zdnet.co.kr/2026/08/04/8bc0f5e0152d67c49b2a986d567d9780.png"
         },
         {
-          "title": "소외됐던 중소형주에 애널리스트 몰린다…내년 증시 지형 바뀔까",
-          "desc": "그동안 국내 증권사 리서치 보고서는 삼성전자와 SK하이닉스 등 대형주에 집중돼 있었다. 투자자들의 관심과... 반도체 분야에서는 대형 메모리 업체에 부품과 장비를 공급하는 중소형 협력사들이 새롭게 평가받을 수...",
-          "src": "핀포인트뉴스",
-          "date": "12/21",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516021",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516021_500149_3246_v150.jpg"
-        },
-        {
-          "title": "삼성전자, 내년 TV용 LCD 패널 공급망 윤곽…BOE 비중 확대",
-          "desc": "디스플레이 주요 협력사 중 가장 많은 물량이다. 중국 CSOT와 HKC가 각각 700만장(18.4%)으로 뒤를 이을... 인쇄회로기판(PCB) 등 주요 부품 가격이 오르고 있기 때문이다. 삼성전자 입장에서는 안정적인 물량...",
+          "title": "인터엑스, 대기업서 검증된 '풀스택 AI 자율제조'로 코스닥 입성…“글...",
+          "desc": "2021년 상장한 레인보우로보틱스는 지난해 삼성전자가 최대주주가 되며 자회사로 편입됐고, 제조 현장... 인터엑스는 산업별 대표 기업에서 검증한 자율제조 표준을 계열사와 협력사로 넓히고, 적용 산업도 7대에서...",
           "src": "전자신문",
-          "date": "12/20",
-          "url": "https://n.news.naver.com/mnews/article/030/0003498877?sid=105",
-          "img": ""
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/030/0003499085?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/12/21/news-p.v1.20261221.33281c3f7b0f47149cc656dc3179c18d_P1.png"
+        },
+        {
+          "title": "삼성 폴더블폰 흥행에 실적 반등…도우인시스, 애플 참전에 추가 성장 ...",
+          "desc": "폴더블 스마트폰 화면을 보호하는 초박형 강화유리(UTG) 전문기업 도우인시스가 삼성전자 갤럭시 Z폴드8... 삼성디스플레이 1차 협력사로 갤럭시 Z폴드2~8에 UTG를 단독 공급하며, 삼성디스플레이를 통해 구글·샤오미...",
+          "src": "economist",
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/243/0000107425?sid=101",
+          "img": "https://economist.co.kr/data/ecn/image/2026/12/15/ecn20261215000059.800x.0.jpg"
         }
       ]
     },
@@ -189,6 +189,14 @@ window.NEWS_DATA = {
           "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.845fea31184545a683b77fe70aa7841c_P1.png"
         },
         {
+          "title": "[한국단자 줌인]① 車 넘어 휴머노이드…글로벌 공급망 확대 승부수는",
+          "desc": "자동차 전장부품 제조사 한국단자공업이 글로벌 휴머노이드 개발사로 로봇 부품 공급처를 확대하는데 집중하고 있다. 기존 산업용 로봇에 공급하던 전원 연결용 커넥터와 와이어링 하네스에 이어 휴머노이드의 관절...",
+          "src": "블로터",
+          "date": "12/21",
+          "url": "https://n.news.naver.com/mnews/article/293/0000095127?sid=101",
+          "img": "https://cdn.bloter.net/news/thumbnail/202612/681924_297832_92_v150.jpg"
+        },
+        {
           "title": "[K-배터리쇼 2026] “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
           "desc": "원천 재료 배합과 세라믹 칩 제조 역량을 바탕으로 ▲온도 센서 ▲전장용 와이어링 하네스 ▲전압·온도 복합 감지 모듈 ▲박막형 필름히터(Film Heater) 등으로 제품군을 단계적으로 확장해 왔다. 이러한 소자 제조...",
           "src": "digitalchosun",
@@ -203,14 +211,6 @@ window.NEWS_DATA = {
           "date": "09/16",
           "url": "https://www.theguru.co.kr/news/article.html?no=107137",
           "img": "https://www.theguru.co.kr/data/photos/20260938/art_17895261082506_c3e6c1.jpg"
-        },
-        {
-          "title": "[단독] 발칸 4국 화물 봉쇄 예고 … 현대차, 물류 리스크에 유럽 공급망...",
-          "desc": "특히 와이어링 하네스는 차량 내 각종 전장부품에 전원과 신호를 전달하는 핵심 부품으로 차종과 사양에 맞춰 개별 생산되기 때문에 대체가 어렵다. 코로나19 확산 당시 중국 내 협력사 공장 가동 중단과 물류 차질로...",
-          "src": "biz",
-          "date": "09/14",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/09/14/2026091400134.html",
-          "img": "https://image.newdaily.co.kr/site/data/img/2026/09/14/2026091400134_0.png?u=20261015151043"
         }
       ]
     },
@@ -221,70 +221,70 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "\"AI 공격은 초 단위로 진화한다 ··· 'AI SOC' 전환 서둘러야\"",
-          "desc": "AI SOC는 AI를 활용해 다양한 보안 데이터를 실시간으로 수집·분석하고, 위협 탐지부터 조사·대응... Security)'는 AI 네이티브 SIEM, 엔드포인트 보호, 자체 자동화 및 자율형 에이전트 기술을 단일 개방형 환경에서 통합...",
-          "src": "datanet",
+          "title": "서산시, 자체망 ‘AI 챗봇’ 켜고 사각지대 ‘평생학습’ 넓힌다",
+          "desc": "외부 서버를 거치지 않아 정보 유출을 차단한 인공지능(AI) 챗봇을 전면 도입하는 한편, 고령층과 읍·면·동... 서산시는 이번 AI 기술을 활용한 비대면 스마트 행정과 전 세대 평생교육 복지 확충이 지역 사회 전반에...",
+          "src": "아시아타임즈",
           "date": "12/21",
-          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301458",
-          "img": "https://cdn.datanet.co.kr/news/photo/202612/301458_201390_1734.png"
+          "url": "https://www.asiatime.co.kr/article/20261221500342",
+          "img": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/21/.cache/512/20261221500343.jpg"
         },
         {
-          "title": "디토닉, 군 지휘결심 돕는 AI 공개…글로벌 방산업계와 협력 논의",
-          "desc": "AI 기술을 선보였다. 국내외 군·방산업계와 교육·정보·군수 등으로 AI 활용 범위를 넓히기 위한 협의에도... 특화 AI 플랫폼 '엘노드'(L-NODE)를 각국의 보안·운영 환경에 맞춰 도입하는 방안도 논의했다. 디토닉에 따르면...",
-          "src": "뉴스1",
+          "title": "경기도경제과학진흥원, 투자 기회 넓히고 AI 경쟁력 높인다",
+          "desc": "이번 포럼에서는 AI 활용을 단순한 기술 도입이나 인력 대체의 관점에서 바라보기보다 기업의 업무방식과 인재 활용 전략을 개선하는 수단으로 접근했다. 정원중 경기도 4차산업혁명센터장은 세계경제포럼(WEF)의...",
+          "src": "g-enews",
           "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/421/0009355618?sid=105",
-          "img": "https://i3n.news1.kr/system/photos/2026/12/21/8272902/high.jpg"
+          "url": "https://www.g-enews.com/view.php?ud=2026122114095560068fbfc802b3_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261221141305044938fbfc802b314356789.jpg"
         },
         {
-          "title": "대만, 2027년 전자수표 도입…블록체인·AI로 보안 강화",
-          "desc": "보안에는 블록체인과 디지털 인증서, 전자서명을 활용할 계획이다. AI 기반 감시 기술도 도입해 대량 발행이나 비정상적인 배서 거래가 감지되면 금융기관에 알린다. 대만 어음교환소가 지난해 1월 금융기관 40곳을...",
-          "src": "digitaltoday",
+          "title": "CJ CGV, 30년 극장사업 새판 짠다...AI·공간 결합한 미래 전략",
+          "desc": "등을 활용하는 체험형 상영관이다. CJ 4DPLEX는 전략 국가를 중심으로 신규관 도입과 기존 상영관... 상영 기술의 고도화에는 AI와 시각특수효과(VFX) 기술을 활용한다. CJ 4DPLEX는 기존 극장 경험의 핵심 요소인 화면과...",
+          "src": "e-science",
           "date": "12/21",
-          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724029",
-          "img": "https://cdn.digitaltoday.co.kr/news/photo/202612/724029_671124_3133.jpg"
+          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142753",
+          "img": "https://cdn.e-science.co.kr/news/photo/202612/142753_76036_3720.jpg"
         },
         {
-          "title": "[패트롤] 경기도-경기콘텐츠진흥원",
-          "desc": "경기 기후보험은 기후변화로 인한 도민의 건강 피해를 지원하기 위해 지난해 4월 전국 최초로 도입한... 생성형 AI와 3D 프린팅 기술을 활용해 아이디어 구상부터 디자인, 출력, 조립과 채색까지 작품 제작 전 과정을 직접...",
-          "src": "ekn",
+          "title": "LG CNS, 가트너 피지컬 AI 서비스 보고서 등재…국내 기업 유일",
+          "desc": "경비로봇 도입 등도 수행했다. 핵심 기술은 자체 개발한 로봇 학습·운영 플랫폼 ‘피지컬웍스’다. 학습 플랫폼 ‘포지’는 고객 현장의 데이터를 활용해 로봇을 훈련시켜 현장 투입에 필요한 기간을 기존...",
+          "src": "이데일리",
           "date": "12/21",
-          "url": "https://www.ekn.kr/web/view.php?key=20261221023285894",
-          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261221.af7828fd52e94766917ca3cb4a9d0c67_R.jpg"
+          "url": "https://n.news.naver.com/mnews/article/018/0006428700?sid=105",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122101002451800257331.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, CES 2027 앞두고 차세대 TV 예고... \"TV의 다음 시대 연다\"",
-      "url": "https://www.insight.co.kr/news/586853",
-      "img": "https://img.insight.co.kr/static/2026/12/21/1200/img_20261221083128_5d324sl0.jpg"
+      "title": "쿠팡, '크리스마스 선물마켓'..32만여개 상품 할인",
+      "url": "http://www.breaknews.com/1262212",
+      "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122110253731.png"
     },
     {
-      "title": "“드라이·다림질 이젠 필요없다”..삼성전자, 세탁건조기 ‘비스포크 ...",
-      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63515",
-      "img": "https://www.dailycar.co.kr/data/news_xml_img/Id0000000309/ns154173.webp"
+      "title": "삼성전자, CES 2027서 2027년형 '비스포크 AI 콤보' 공개",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=325507",
+      "img": "https://cdn.cnbizm.com/news/photo/202612/325507_237381_483.jpg"
     },
     {
-      "title": "AI 가전 앞세운 삼성… 최첨단 TV·노트북 선보인 LG",
-      "url": "https://n.news.naver.com/mnews/article/022/0004184543?sid=101",
-      "img": "https://www.segye.com/content/image/2026/12/20/20261220509961.jpg"
+      "title": "삼성·LG, CES서 AI 미래전략 총집결…가전 넘어 신사업 경쟁",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90613",
+      "img": "https://cdn.press9.kr/news/photo/202612/90613_200631_298.jpg"
     },
     {
-      "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도...",
-      "url": "https://n.news.naver.com/mnews/article/030/0003498882?sid=101",
-      "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.7cc0ba4b41d54ed8aee03d42b4a76e37_P1.jpg"
+      "title": "다이슨, 온라인 시대 대응 매장 전략 변화…체험·상담·사후관리까지",
+      "url": "https://n.news.naver.com/mnews/article/421/0009356118?sid=101",
+      "img": "https://i3n.news1.kr/system/photos/2026/12/21/8273288/high.jpg"
     },
     {
-      "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889784",
-      "img": "https://cdn.gokorea.kr/news/thumbnail/202612/889784_167651_1122_v150.jpg"
+      "title": "車처럼 로봇도 수직계열화...현대차그룹, '제2의 밸류체인' 짠다",
+      "url": "https://www.newspim.com/news/view/20261221000755",
+      "img": "https://img.newspim.com/news/2026/12/21/2612211347032750_528_tc.jpg"
     },
     {
-      "title": "하나은행·현대차·기아, 해외 협력업체에 4000억원 금융지원",
-      "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252217",
-      "img": "https://cdn.safetynews.co.kr/news/thumbnail/202612/252217_252915_345_v150.jpg"
+      "title": "기아, 美 CES서 PBV와 로봇 잇는다…새 물류 로봇도 공개",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907464",
+      "img": "https://cdn.newsworks.co.kr/news/photo/202612/907464_910885_141.jpg"
     }
   ]
 };
