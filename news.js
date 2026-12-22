@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.23 (수) 00:54",
+  "updatedAt": "2026.12.23 (수) 06:29",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자 메모리사업부, 하반기 성과급 100%…MX는 25%",
-          "desc": "사진=연합뉴스-하반기 목표달성 장려금(TAI) 지급률 확정…24일 지급 -시스템LSI·파운드리 75%…반도체 호황에 높은 지급률 -스마트폰·TV 25%, 생활가전 12.5% 책정 -내년 초 초과이익성과급(OPI) 지급 예정 삼성전자...",
-          "src": "kjdaily",
+          "title": "가전업계 AI 달고 ‘집 안의 비서’ 승부수… 새 성장동력 박차",
+          "desc": "삼성전자는 이런 구상을 반영한 차세대 AI 가전을 다음 달 미국 라스베이거스에서 열리는 ‘CES 2027’에 맞춰 선보인다. 이날 공개한 예고 영상에도 AI 가전의 활용상이 담겼다. 비스포크 AI를 상징하는 ‘집요정’이...",
+          "src": "segye",
           "date": "12/23",
-          "url": "http://www.kjdaily.com/article.php?aid=1797954071696092276",
-          "img": ""
+          "url": "https://n.news.naver.com/mnews/article/022/0004185189?sid=101",
+          "img": "https://www.segye.com/content/image/2026/12/22/20261222518065.jpg"
         },
         {
-          "title": "노태문 “AI는 필요한 순간 도움 주는 존재”",
-          "desc": "삼성전자는 내년 TV에 스스로 판단해 작업을 수행하는 ‘에이전틱 AI’를 탑재해 가족 개개인의 취향과 필요에 맞춘 서비스를 제공할 계획이다. 가전과 모바일에도 이를 적용하고, 스마트홈 플랫폼 ‘스마트싱스’로...",
-          "src": "동아일보",
+          "title": "AI 공조 격돌…삼성 'M&A' vs. LG '자력 승부'",
+          "desc": "삼성전자 DA 사업부는 성장이 정체된 백색가전 대신, 중앙공조에 힘을 주는 것으로 풀이된다. 백색가전 실적이 상당 비중을 차지하는 DA 사업부 매출은 ▲2022년 27조3600억원 ▲2023년 26조600억원 ▲2024년 25조6000억원...",
+          "src": "newstopkorea",
           "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/020/0003771756?sid=101",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135248874.4.jpg"
+          "url": "https://www.newstopkorea.com/ko-kr/articles/49710",
+          "img": ""
         },
         {
           "title": "노태문의 삼성전자, '더 퍼스트룩 2027'서 새 비스포크 AI 선보인다",
@@ -61,6 +61,14 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
+          "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
+          "desc": "대한항공 등 항공사는 항공유와 달러 표시 비용 부담을 줄일 수 있고, 현대차와 기아 등 자동차 업체도 해외 부품 조달 비용 측면에서 유리해질 수 있다. 반면 원화 강세가 모든 수출기업에 호재인 것은 아니다....",
+          "src": "핀포인트뉴스",
+          "date": "12/23",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516953",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516953_501015_2111_v150.jpg"
+        },
+        {
           "title": "[마감시황] 코스피, 기관 매수에 2.72% 상승...5290선 회복",
           "desc": "현대차를 비롯해 현대모비스와 기아 등 자동차 관련주로 매수세가 확산했다. 방산주도 강세를 보였다. 한미 정상회담에서 국방비 확대 관련 언급이 나온 데다 한화에어로스페이스의 대규모 계약 소식이...",
           "src": "hanyangeconomy",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "12/21",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516378",
           "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516378_500478_341_v150.jpg"
-        },
-        {
-          "title": "車처럼 로봇도 수직계열화...현대차그룹, '제2의 밸류체인' 짠다",
-          "desc": "현대차·기아의 자동차 생산량에 의존해 온 계열사들이 기존 기술을 활용해 자동차 이외의 매출을 확보할 수 있어서다. ◆ 애플의 생태계·구글의 AI·테슬라의 제조…현대차그룹의 로봇 경제학 애플과 구글, 테슬라의...",
-          "src": "뉴스핌",
-          "date": "12/21",
-          "url": "https://www.newspim.com/news/view/20261221000755",
-          "img": "https://img.newspim.com/news/2026/12/21/2612211347032750_528_tc.jpg"
         }
       ]
     },
@@ -221,45 +221,45 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI 도입 기업의 역설…\"신입 업무 사라지면 미래 전문 인력도 마른다\"",
-          "desc": "AI 도입에 따른 부작용도 다르게 나타날 수 있다고 봤다. 중국 기업에서는 직원들의 AI 활용 속도를 조직의... 고령화가 진행 중인 일본에서는 숙련 인력의 은퇴 속도가 기술과 노하우 전수 속도보다 빠르다는 점에...",
-          "src": "뉴시스",
+          "title": "에스투더블유, 한국마이크로소프트와 AI 보안 협력",
+          "desc": "(Perception)’을 도입하는 국내 금융사를 대상으로 취약점 분석과 위험도에 따른 대응 우선순위 도출 및 보고 체계 마련 등의 서비스를 제공할 예정이다. AI 기술의 발전으로 사이버 공격이 빠르게 자동화되면서...",
+          "src": "sports",
           "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/003/0014400902?sid=104",
-          "img": "https://img1.newsis.com/2026/01/02/NISI20260102_0002031979_web.jpg"
+          "url": "https://n.news.naver.com/mnews/article/144/0001156300?sid=105",
+          "img": "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.658e11106e35453487846a846c54a1fb_P1.jpg"
         },
         {
-          "title": "이창용 전 총재 \"반도체 호황, 구조개혁 기회로 활용해야\"…2027 경제 전...",
-          "desc": "재편과 AI 기술혁신이 한국 경제에 성장 기회를 주는 동시에 상당한 위험요인이 될 수 있다고 분석했다.... 반도체 수요는 AI 데이터센터, 피지컬 AI, 로봇, 모바일 기기 등으로 AI 활용이 넓어지면서 장기간 증가할 가능성이...",
-          "src": "gukjenews",
+          "title": "[2026 대한경제 건설대상] 엔지니어링대상-동명기술공단",
+          "desc": "특히 생성형 AI를 활용해 설계자의 자연어 명령만으로 궤도와 노반의 3차원 모델을 자동 생성하는 기술을 도입했다. 협소한 지하터널에서 대형 방수문을 반입하고 조립하는 과정까지 사전에 시뮬레이션해 설계...",
+          "src": "dnews",
           "date": "12/23",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790353",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3790353_3978824_1233.jpg"
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211711221060282",
+          "img": "https://image.dnews.co.kr/photo/photo/2026/12/21/202612211711221060282-2-715087.jpg"
         },
         {
-          "title": "정부 대응에 불법 음란사이트 31.9% 감소…국내 접속 도메인 80.6% 줄어",
-          "desc": "기술을 도입할 예정이다. 성평등가족부, 과학기술정보통신부, 사행산업통합감독위원회, 경찰청, 방미심위는 범부처가 활용할 AI 기반 불법사이트 대응 기술 개발 신속대응 R&D를 시작했다. 과기정통부는 관계부처...",
-          "src": "gukjenews",
+          "title": "국산 44호 신약 '라티카'에 AI 접목… 디지털융합약 나올까",
+          "desc": "인공지능(AI) 기반 디지털 기술을 접목한다. 임상 4상과 시판 후 조사(PMS)에 환자 관리 플랫폼을 도입하는... 스마트폰 카메라와 영상처리 기술을 활용한 안구 상태 자가 측정 기술도 개발한다. 환자가 일상에서 자신의 안구...",
+          "src": "hitnews",
           "date": "12/23",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790390",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3790390_3978849_396.jpg"
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81951",
+          "img": "https://cdn.hitnews.co.kr/news/thumbnail/202612/81951_111684_338_v150.jpg"
         },
         {
-          "title": "앤스로픽 ‘클로드 오퍼스 5.6’… 성능 높이고 가격 유지",
-          "desc": "기업들의 AI 에이전트 도입이 본격화하며 비용 효율과 전문 업무 능력 강화에 나서고 있다. 앤스로픽은... 3 아스트라를 출시한 데 이어 21일 반도체 설계 등 고난도 연구·개발에 활용할 수 있는 ‘GPT-에이다’와...",
-          "src": "조선일보",
+          "title": "[결산] 물질 발굴부터 임상·실험까지…제약사 AI 활용 확산",
+          "desc": "이와 달리 최근에는 화합물 탐색과 설계, 약물 특성 예측 등에 활용되는 개별 AI 기술을 하나의 플랫폼으로... 기기, AI 소프트웨어 등의 국내 영업 및 유통을 담당한다. JW중외제약이 올해 도입해 신약개발에 활용 중인...",
+          "src": "medipana",
           "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/023/0004016983?sid=105",
-          "img": "https://www.chosun.com/resizer/v2/KAVC7T2SINMZLO6L3D6VEPWWV4.jpg?auth=fd80cdd638ff3b408f55a03cbbaffb06da077504b19b5a51969185470fe5f8c0&width=1200&height=630&smart=true"
+          "url": "https://www.medipana.com/news/articleView.html?idxno=424852",
+          "img": "https://cdn.medipana.com/news/photo/202612/424852_333478_3326.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "노태문 “AI는 필요한 순간 도움 주는 존재”",
-      "url": "https://n.news.naver.com/mnews/article/020/0003771756?sid=101",
-      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135248874.4.jpg"
+      "title": "가전업계 AI 달고 ‘집 안의 비서’ 승부수… 새 성장동력 박차",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185189?sid=101",
+      "img": "https://www.segye.com/content/image/2026/12/22/20261222518065.jpg"
     },
     {
       "title": "노태문의 삼성전자, '더 퍼스트룩 2027'서 새 비스포크 AI 선보인다",
@@ -272,6 +272,11 @@ window.NEWS_DATA = {
       "img": "https://www.consumernews.co.kr/news/thumbnail/202612/771161_323097_2937_v150.jpg"
     },
     {
+      "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516953",
+      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516953_501015_2111_v150.jpg"
+    },
+    {
       "title": "[마감시황] 코스피, 기관 매수에 2.72% 상승...5290선 회복",
       "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
       "img": "https://cdn.hanyangeconomy.com/news/photo/202612/80266_200439_552.jpg"
@@ -280,11 +285,6 @@ window.NEWS_DATA = {
       "title": "하나은행, 현대차 우군 업고…해외 외화·결제 정조준",
       "url": "https://www.press9.kr/news/articleView.html?idxno=90632",
       "img": "https://cdn.press9.kr/news/photo/202612/90632_200659_951.png"
-    },
-    {
-      "title": "[거래소 기관] 삼성전자·SK하이닉스 대거 매수…이차전지·바이오는 팔...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516378",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516378_500478_341_v150.jpg"
     }
   ]
 };
