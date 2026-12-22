@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.22 (화) 08:02",
+  "updatedAt": "2026.12.22 (화) 15:46",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "에이전틱 AI의 조건은 '대리 결정' 아닌 '사용자 통제권'",
-          "desc": "기고문에 따르면 삼성전자는 가전·TV·모바일을 아우르는 DX 기기 전반에 에이전틱 AI를 적용할 계획이며, TV 부문은 옴디아(Omdia) 기준 2006~2025년 매출 20년 연속 글로벌 1위를 기록했다. 연결성과 보안 역량도 함께...",
-          "src": "팝콘뉴스",
+          "title": "다음 전장은 '집'… 삼성전자의 AI홈 승부수는",
+          "desc": "삼성전자의 주요 가전사업 라이벌인 'LG전자'도 관련 기술 확보에 속도를 내고 있다. 올해 AI TV에 이용자의 음성을 인식해 개인별 맞춤형 화면과 콘텐츠를 제공하는 기능을 적용했다. TV 시장의 경쟁 구도가 기존...",
+          "src": "sisaweek",
           "date": "12/22",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=145009",
-          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/145009_172451_95_v150.jpg"
+          "url": "https://www.sisaweek.com/news/articleView.html?idxno=239670",
+          "img": "https://cdn.sisaweek.com/news/thumbnail/202612/239670_259906_1437_v150.jpg"
         },
         {
-          "title": "NH투자증권 \"CES 2027 주인공은 '피지컬 AI'…삼성전자 '로봇손'·LG전자...",
-          "desc": "특히 삼성전자의 정밀 로봇손과 LG전자의 이족보행 로봇을 비롯해 차세대 AI 반도체와 로봇 통합 운영... LG전자는 올해 8월부터 미국 테네시주 세탁기 공장에서 바퀴형 클로이드를 시험하고 있는 것으로 알려졌다. 이에...",
-          "src": "팝콘뉴스",
+          "title": "[ST PICK]삼성전자 성과급도 '반도체 쏠림'…메모리 100%·생활가전 12.5...",
+          "desc": "생활가전(DA)사업부는 삼성전자 전체 사업부 가운데 가장 낮은 12.5%의 지급률을 기록했다. 지난해 하반기 37.5%에서 올해 상반기 25%로 떨어진 데 이어 하반기에도 하락세가 이어졌다. 메모리 반도체 가격 급등이...",
+          "src": "smarttimes",
           "date": "12/22",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=145018",
-          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/145018_172460_4936_v150.jpg"
+          "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51661",
+          "img": "https://cdn.smarttimes.co.kr/news/thumbnail/202612/51661_51079_4417_v150.jpg"
         },
         {
-          "title": "[AI가 다시 짠 산업지형] ②가전·모바일·디스플레이",
-          "desc": "전자정보통신산업진흥회(KEA) 집계 기준 중국은 지난해 이미 ‘TV·냉장고·세탁기·에어컨·로봇청소기... 삼성전자는 제미나이를 얹은 ‘비스포크 AI 패밀리허브’를, LG전자는 홈로봇 ‘LG 클로이드’를 앞세운...",
-          "src": "dnews",
+          "title": "삼성전자, CES 앞두고 '비스포크 AI' 영상 공개… 생활 밀착형 가전 예고",
+          "desc": "로봇청소기 이상 발생 시 문제 해결을 지원하는 기능도 소개됐다. 삼성전자는 더 퍼스트룩 2027에서 한층 고도화된 비스포크 AI 가전 경험을 선보일 예정이다. 업계 관계자는 \"삼성전자의 AI 가전 전략이 개별 제품의...",
+          "src": "biztribune",
           "date": "12/22",
-          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210901318500095",
-          "img": "https://image.dnews.co.kr/photo/photo/2026/12/21/202612210901318500095-2-715068.png"
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364888",
+          "img": "http://www.biztribune.co.kr/news/thumbnail/202612/364888_271372_1410_v150.jpg"
         },
         {
-          "title": "美 대형 건설사와 잇단 ‘다년•독점 계약’⋯ 삼성•LG, 북미 빌더 가전...",
-          "desc": "삼성전자와 LG전자가 미국 대형 주택 건설사와 협력을 확대하며 북미 기업간거래(B2B) 가전 시장 공략에... 세탁기, 건조기, 식기세척기, 오븐 등을 공급한다. 센추리 커뮤니티스와 센추리 컴플리트 등 두 주택 브랜드가...",
-          "src": "브릿지경제",
+          "title": "요리 추천하는 냉장고, 코스 제안하는 세탁기…'AI 가전 진화' 예고한 삼...",
+          "desc": "의류관리기 에어드레서의 집요정은 전기를 절약할 수 있도록 ‘AI 맞춤건조’로 변경하고, 로봇청소기에 문제가 생기면 집요정이 먼저 나서 빠르게 해결할 수 있도록 돕는 모습도 나온다. 삼성전자는 “사용자 일상을...",
+          "src": "한국경제",
           "date": "12/22",
-          "url": "https://www.viva100.com/article/20261221500725",
-          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/21/.cache/512/20261221500584.png?v=20261222080254"
+          "url": "https://n.news.naver.com/mnews/article/015/0005368500?sid=101",
+          "img": "https://img.hankyung.com/photo/202612/01.46821300.1.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "대미 투자 늘려도 D램 공장은 숙제, 삼성·SK 속앓이",
-          "desc": "전공정 공장은 후공정보다 초기 설비 투자 규모가 크고 대규모 전력·용수 확보와 안정적인 소재·부품·장비(소부장) 공급망 구축이 필수다. 삼성전자와 SK하이닉스는 국내 연구개발·생산시설과 인근 소부장 협력사 간...",
-          "src": "sidae",
-          "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/417/0001168687?sid=101",
-          "img": "https://menu.sidae.com/cdn-cgi/image/format=jpeg,fit=cover,g=face,quality=85,width=1200,height=675/moneyweek/thumb/2026/12/21/00/2026122113024411135_1.jpg"
+          "title": "내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입",
+          "desc": "지원하고, 삼성전자가 들어설 용인 반도체 국가산업단지의 부지 조성 작업도 추진한다. 호남에서는 내년... 대기업의 투자 성과가 협력사로 이어질 수 있도록 2조5000억원 규모의 메가프로젝트 전용 보증도 신설한다....",
+          "src": "매일경제",
+          "date": "12/22",
+          "url": "https://n.news.naver.com/mnews/article/009/0005781294?sid=101",
+          "img": "https://pimg.mk.co.kr/news/cms/202612/22/rcv.YNA.20261222.PYH2026122215280001300_R.jpg"
         },
         {
-          "title": "정부, 반도체 의존도 낮춘다…전력기기·AI 소프트웨어주 눈여겨 봐라",
-          "desc": "삼성전자와 SK하이닉스에 장비와 소재를 공급하는 원익IPS, 주성엔지니어링, 동진쎄미켐, 솔브레인 등이 관련 산업에서 거론될 수 있다. 다만 실제 수혜 여부는 국내 협력사 지원 확대와 기업별 공급망 참여 정도에 달려...",
-          "src": "핀포인트뉴스",
-          "date": "12/21",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516354",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516354_500455_3223_v150.jpg"
+          "title": "韓 기업 투자 22조원 몰린 베트남 박닌…글로벌 첨단산업 거점으로 도약",
+          "desc": "진출하면서 전자·반도체 및 관련 부품 산업을 중심으로 제조업 생태계가 형성됐다. 박닌성의 주요 외국인 투자 프로젝트로는 삼성디스플레이(83억달러), 삼성전자(25억달러), 앰코테크놀로지(16억달러) 등이 꼽힌다....",
+          "src": "아주경제",
+          "date": "12/22",
+          "url": "https://www.ajunews.com/view/20261222142119387",
+          "img": "https://image.ajunews.com/content/image/2026/12/22/20261222142310892260.jpg"
         },
         {
-          "title": "경북도경제진흥원, 'K-경북형 AI 동반성장' 성과보고회 개최",
-          "desc": "대·중견기업의 공급망과 기술력을 지역 협력사에 이식해 제조 경쟁력을 동반 강화하고, 지역 주력산업... 아울러 참여기업인 경일산업은 삼성전자 세탁기 부품 수주에 성공하는 등 대·중견기업 납품 경쟁력을 크게...",
-          "src": "전자신문",
-          "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/030/0003499221?sid=102",
-          "img": "https://img.etnews.com/news/article/2026/12/21/news-p.v1.20261221.37292e3c4597428680455edaf46a83f0_P1.jpg"
+          "title": "[IT업계 11월 동향] 삼성전자, AI 기술 혁신 가속···동반성장 강화",
+          "desc": "경험, 삼성전자와의 사업 협력 사례를 발표했다. 삼성전자는 지역 창업 생태계 활성화를 위해 지난... 이 회장은 이날 현장 경영을 통해 차세대 패키징 요소기술 연구 현황을 점검하는 한편, 일본 소재·부품·장비...",
+          "src": "wsobi",
+          "date": "12/22",
+          "url": "https://www.wsobi.com/news/articleView.html?idxno=400760",
+          "img": "https://cdn.wsobi.com/news/photo/202612/400760_200673_349.jpg"
         },
         {
-          "title": "삼성과 SK가 청년 빙하기를 깨는 쇄빙선이 되자",
-          "desc": "삼성과 SK만이 아니라 반도체 생태계 전체로 나간다. 두 회사가 가르친 인재가 협력사와 중견기업의 경쟁력이 되고, 그 경쟁력이 다시 두 회사의 공급망을 튼튼하게 만든다. 셋째, 계약학과를 1·2차 소재·부품·장비...",
-          "src": "ZDNet코리아",
-          "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450411?sid=110",
-          "img": "https://image.zdnet.co.kr/2026/12/21/16492ac745f3f6263a6415c8d2619884.png"
+          "title": "[2027 경방] 삼성·SK 투자 지원…용인 넘어 호남까지 반도체 거점 확대",
+          "desc": "삼성전자와 SK하이닉스가 용인 반도체 투자를 추진하는 가운데 정부가 반도체 생산거점을 호남·충청... 대기업의 생산시설 확충에 맞춰 전력·용수 공급과 소재·부품·장비(소부장) 기업의 기술 실증, 협력사...",
+          "src": "데일리안",
+          "date": "12/22",
+          "url": "https://n.news.naver.com/mnews/article/119/0003169314?sid=101",
+          "img": "https://cdnimage.dailian.co.kr/news/202612/news_1797916968117_1730519_m_1.jpg"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[중기 AX, 내일을 바꾼다] 폐PBC 예상가치 단번에 파악...한민에코텍, A...",
-          "desc": "하지만 중소기업들은 AI 도입의 필요성에도 투자비용 부담과 전문인력 부족, 기술적 한계 등으로 실행에... 지원사업을 활용해 AI 적용을 시작했다”고 설명했다. AX를 위해 꼭 필요한 것이 데이터다. 한민에코텍은 지난...",
-          "src": "아주경제",
+          "title": "[한컴2030]① AI 앞세워 해외 매출 비중 50%까지 늘린다",
+          "desc": "AI가 처리할 수 있는 데이터로 변환한다. 기업이 기존 업무 시스템에 축적한 문서를 AI 서비스에 활용할 수... 해외 고객이 사용하던 오피스 제품을 교체하지 않더라도 한컴의 AI 기술을 도입할 수 있는 셈이다. AI...",
+          "src": "블로터",
           "date": "12/22",
-          "url": "https://www.ajunews.com/view/20261209182809252",
-          "img": "https://image.ajunews.com/content/image/2026/12/09/20261209183711202286.jpg"
+          "url": "https://n.news.naver.com/mnews/article/293/0000095231?sid=105",
+          "img": "https://cdn.bloter.net/news/thumbnail/202612/682098_298072_5150_v150.jpg"
         },
         {
-          "title": "[기고]국회 본회의 통과한 가업상속공제 개편안, 실무적 쟁점과 보완 제...",
-          "desc": "그러나 인공지능(AI)의 도래와 기술 개발을 통한 업무 효율화로 인력 구조가 자연스럽게 재편되고 있고... 선뜻 활용하기 어렵게 만드는 요인이 될 수 있다. 따라서 원칙적으로는 기존의 고용 유지 사후관리를 지켜가되...",
-          "src": "taxtimes",
+          "title": "다음 전장은 '집'… 삼성전자의 AI홈 승부수는",
+          "desc": "노태문 사장도 기고문에서 AI의 기술적 진보 못지않게 보안과 투명성, 소비자 선택권의 중요성을 강조했다. 그러면서 클라우드를 활용할지, 기기 내부에서 데이터를 처리할지에 대한 사용자의 판단을 존중하겠다는...",
+          "src": "sisaweek",
           "date": "12/22",
-          "url": "https://www.taxtimes.co.kr/news/article.html?no=278362",
-          "img": "https://www.taxtimes.co.kr/data/photos/20261252/art_17978422021101_e1fe91.jpg"
+          "url": "https://www.sisaweek.com/news/articleView.html?idxno=239670",
+          "img": "https://cdn.sisaweek.com/news/thumbnail/202612/239670_259906_1437_v150.jpg"
         },
         {
-          "title": "[마케팅 인사이트] 주기만 하던 산타가 받은 선물...가구 대신 '휴식' 전...",
-          "desc": "AI로 만든 이야기, 소비자의 이야기로 확장 이번 영상 제작에는 생성형 인공지능(AI) 기술이 활용됐다. 신세계까사는 콘텐츠 제작 과정에 AI를 적극적으로 도입하고 있으며 이를 통해 브랜드 메시지를 전달하는 표현 방식의...",
-          "src": "banronbodo",
+          "title": "대구기업 절반 내년 채용 못한다… 인력난 속 구인난도 심화",
+          "desc": "전문지식과 기술이 27.6%로 나타나 두 항목이 전체의 73.8%를 차지했다. 산업 현장에서 즉시 활용할 수 있는... AI와 자동화 기술의 확산이 고용시장에 미칠 영향에 대해서는 기업들의 전망이 엇갈렸다. AI·자동화 도입으로...",
+          "src": "newsclaim",
           "date": "12/22",
-          "url": "https://www.banronbodo.com/news/articleView.html?idxno=33589",
-          "img": "https://cdn.banronbodo.com/news/photo/202612/33589_50277_5838.png"
+          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088041",
+          "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3088041_130815_4423_v150.jpg"
         },
         {
-          "title": "노태문 삼성전자 대표 \"AI 시대에도 사람이 선택의 주체\"…개인화·보안...",
-          "desc": "보안 기술 적용 범위를 확대해 왔다. 적용되는 보안 솔루션은 기기 종류와 사양에 따라 다르다. AI 서비스 이용 과정에서도 사용자가 클라우드를 활용할지, 기기 내부에서 데이터를 처리할지 선택할 수 있도록...",
-          "src": "econonews",
+          "title": "계명문화대 우춘화 씨, 지역 농산물 건강 버거로 '모두의 창업' 2기 2라...",
+          "desc": "국회의원 비서관으로 11년간 일하며 행정·회계 등 실무 경험을 쌓은 우 씨는 새로운 기술을 배우고 자신만의... AI 기반 주문 시스템과 개인별 건강정보를 활용한 맞춤형 서비스 도입도 구상하며 기존 외식 메뉴와 구별되는...",
+          "src": "news",
           "date": "12/22",
-          "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449002",
-          "img": "https://cdn.econonews.co.kr/news/thumbnail/202612/449002_378487_3543_v150.jpg"
+          "url": "https://news.unn.net/news/articleView.html?idxno=603076",
+          "img": "https://cdn.news.unn.net/news/thumbnail/202612/603076_432171_4712_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "에이전틱 AI의 조건은 '대리 결정' 아닌 '사용자 통제권'",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=145009",
-      "img": "https://cdn.popcornnews.net/news/thumbnail/202612/145009_172451_95_v150.jpg"
+      "title": "다음 전장은 '집'… 삼성전자의 AI홈 승부수는",
+      "url": "https://www.sisaweek.com/news/articleView.html?idxno=239670",
+      "img": "https://cdn.sisaweek.com/news/thumbnail/202612/239670_259906_1437_v150.jpg"
     },
     {
-      "title": "NH투자증권 \"CES 2027 주인공은 '피지컬 AI'…삼성전자 '로봇손'·LG전자...",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=145018",
-      "img": "https://cdn.popcornnews.net/news/thumbnail/202612/145018_172460_4936_v150.jpg"
+      "title": "[ST PICK]삼성전자 성과급도 '반도체 쏠림'…메모리 100%·생활가전 12.5...",
+      "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51661",
+      "img": "https://cdn.smarttimes.co.kr/news/thumbnail/202612/51661_51079_4417_v150.jpg"
     },
     {
-      "title": "[AI가 다시 짠 산업지형] ②가전·모바일·디스플레이",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210901318500095",
-      "img": "https://image.dnews.co.kr/photo/photo/2026/12/21/202612210901318500095-2-715068.png"
+      "title": "삼성전자, CES 앞두고 '비스포크 AI' 영상 공개… 생활 밀착형 가전 예고",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364888",
+      "img": "http://www.biztribune.co.kr/news/thumbnail/202612/364888_271372_1410_v150.jpg"
     },
     {
-      "title": "美 대형 건설사와 잇단 ‘다년•독점 계약’⋯ 삼성•LG, 북미 빌더 가전...",
-      "url": "https://www.viva100.com/article/20261221500725",
-      "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/21/.cache/512/20261221500584.png?v=20261222080254"
+      "title": "요리 추천하는 냉장고, 코스 제안하는 세탁기…'AI 가전 진화' 예고한 삼...",
+      "url": "https://n.news.naver.com/mnews/article/015/0005368500?sid=101",
+      "img": "https://img.hankyung.com/photo/202612/01.46821300.1.jpg"
     },
     {
       "title": "[마감시황] 코스피, 기관 매수에 2.72% 상승...5290선 회복",
