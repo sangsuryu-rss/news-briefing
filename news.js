@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.23 (수) 20:31",
+  "updatedAt": "2026.12.24 (목) 04:02",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -20,6 +20,14 @@ window.NEWS_DATA = {
       "title": "삼성전자 가전",
       "color": "#1428a0",
       "items": [
+        {
+          "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
+          "desc": "로봇의 실용성을 높이는 데 공을 들여온 양사는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT(정보기술)·가전 전시회 'CES 2027'에서 휴머노이드로 맞붙는다. 삼성전자는 이번 CES에서 자체개발한 휴머노이드를...",
+          "src": "머니투데이",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/008/0005459715?sid=101",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2420,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122319020226412_1.jpg"
+        },
         {
           "title": "[2026 홈쇼핑·렌털·상조 결산] TV는 모바일로, 렌털은 해외로…상조는...",
           "desc": "삼성전자도 AI 구독클럽을 통해 TV와 냉장고 등 생활가전 구독 서비스를 운영하고 있다. 제조사가 제품 판매 이후 관리서비스까지 결합하면서 기존 렌털업체와의 경쟁 범위가 확대되는 모습이다. 2027년 렌털업계의...",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "12/23",
           "url": "https://www.vegannews.co.kr/news/article.html?no=428629",
           "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17980159617592.jpg"
-        },
-        {
-          "title": "'기름진 바닥'·'좁은 복도'도 문제 없다?…불붙는 삼성·LG 로봇 경쟁",
-          "desc": "삼성전자와 LG전자의 로봇 '실전 경쟁'에 불이 붙었다. 양사는 기름진 주방 바닥부터 좁은 복도까지 실제... 양사가 개발한 공간 인식과 대기전력 절감 등의 기술은 로봇청소기 등 기존 로봇 제품의 성능을 높이는데도...",
-          "src": "머니투데이",
-          "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/008/0005459585?sid=101",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2419,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122316004279472_1.jpg"
         }
       ]
     },
@@ -154,7 +154,7 @@ window.NEWS_DATA = {
           "src": "브릿지경제",
           "date": "12/23",
           "url": "https://www.viva100.com/article/20261223500738",
-          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500369.png?v=20261223203149"
+          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500369.png?v=20261224040228"
         },
         {
           "title": "\"삼성전자·SK하이닉스, 메모리 기초기술 공동 연구해야\"",
@@ -221,41 +221,46 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[초점] 의료AI 성장의 핵심 '환자 데이터'…활용 기준 손본다",
-          "desc": "인공지능(AI)이 의료산업의 새로운 성장동력으로 부상하면서 기술개발의 핵심 자원인 환자 데이터의 활용을... 동의제도 도입 검토와 영리 목적 활용에 대한 접근 방식의 변화다. 위원회는 AI 학습과 검증, 다기관 공동연구...",
-          "src": "medipana",
-          "date": "12/23",
-          "url": "https://www.medipana.com/news/articleView.html?idxno=424984",
-          "img": "https://cdn.medipana.com/news/photo/202612/424984_333647_2522.jpg"
+          "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
+          "desc": "중국은 2023년 8월 금속 갈륨과 질화갈륨, 비소갈륨 등 관련 품목에 수출허가를 받도록 하는 통제를 도입했다.... 이번 개발에는 이 과정에서 확보한 8인치 GaN 전력반도체 공정기술을 활용했다. 웨이브로드 양산 추진...",
+          "src": "전자신문",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/030/0003500390?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.3b86b504e2bb474188d0ce7256320e35_P1.png"
         },
         {
-          "title": "[기자메모]AI 시대 맞이한 신춘문예 80돌…앞서가는 기술, 쫓아가는 고민",
-          "desc": "경향신문은 올해 AI 관련 규정을 도입하며 응모작의 AI 활용 여부를 구체적으로 명시토록 했다. 신춘문예... 1년 사이 AI 기술 발달로 인한 혼란이 문학·출판계에서도 불거졌다. AI로 책을 찍어내는 ‘딸깍 출판’, AI를...",
-          "src": "khan",
-          "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/032/0003490912?sid=110",
-          "img": "https://img.khan.co.kr/news/2026/12/23/l_2026122401000747400069421.jpg"
+          "title": "팔란티어, 나토 AI 방산시장 경쟁 격화…군사 데이터 플랫폼 입지 시험...",
+          "desc": "나토가 디지털 방위 역량을 강화하는 과정에서 기존 시스템의 신뢰성과 신규 기술 도입 문제가 주요... 인공지능 기술을 수용할 수 있는 구조도 갖췄다. 군사 분야에서 AI 활용이 확대될수록 분석 결과의 정확성과 데이터...",
+          "src": "jemin",
+          "date": "12/24",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854701",
+          "img": "https://cdn.jemin.com/news/thumbnail/202612/854701_442594_5720_v150.jpg"
         },
         {
-          "title": "인하대, 맞춤형 복원 AI 개발·대학원생 방사선 소재 및 특허 분석 잇단...",
-          "desc": "인공지능(AI) 기술을 확보했다. 인하대학교는 송병철 전기전자공학부 교수 연구팀이 개발한 이번 연구... 기술적 핵심은 사진 복원 단계에 강화학습을 도입한 데 있다. 기존에는 흐릿한 사진의 선명도를 높일 때 머리카락...",
-          "src": "cstimes",
-          "date": "12/23",
-          "url": "https://www.cstimes.com/news/articleView.html?idxno=733207",
-          "img": "https://www.cstimes.com/news/photo/202612/733207_655258_120.jpg"
+          "title": "[기획 시리즈] 세계 무기의 발전 현황… 시계는 얼마나 빨라지고 있는가...",
+          "desc": "통합전기추진체계를 도입해 향후 고출력 레이저 무기와 레일건 같은 미래 첨단 무기를 손쉽게 얹을 수 있는 전력 기반을 마련하고 있다. 동시에 해궁·천궁 계열 해상 방공망과 AI 사격통제를 결합해 좁은 한반도...",
+          "src": "g-enews",
+          "date": "12/24",
+          "url": "https://www.g-enews.com/view.php?ud=20261224031130239020990b2dc5_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=202612240316300378020990b2dc512113665185.jpg"
         },
         {
-          "title": "AI 수어·화면해설 자동생성…방미통위 '미디어 기본사회' 청사진 제시",
-          "desc": "바우처'를 도입한다. 수어화면의 크기·위치를 조정하거나 없앨 수 있는 스마트 수어방송은 전체 유료방송사로 단계적으로 확대한다. AI 기반 기술 혁신도 담겼다. AI로 화면해설방송을 자동 생성하고 발달장애인...",
-          "src": "디지털데일리",
-          "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/138/0002253228?sid=105",
-          "img": "https://www.ddaily.co.kr/photos/2026/12/23/2026122318223741174_l.jpeg"
+          "title": "건국대 수의대 창업팀, 동물 발작 감지 AI로 전국 대회 대상",
+          "desc": "건국대학교 수의과대학 재학생들로 주축이 된 창업팀이 인공지능을 활용한 동물병원 입원 환자 관리... 한편, 벳츄원은 지난 7월 입원 환자 관리 시스템을 출시해 동물병원 5곳에 도입했으며 앞으로 AI 기술 고도화와...",
+          "src": "cwn",
+          "date": "12/24",
+          "url": "https://www.cwn.kr/news/articleView.html?idxno=64999",
+          "img": "https://cdn.cwn.kr/news/photo/202612/64999_65740_5345.jpg"
         }
       ]
     }
   ],
   "ranking": [
+    {
+      "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
+      "url": "https://n.news.naver.com/mnews/article/008/0005459715?sid=101",
+      "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2420,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122319020226412_1.jpg"
+    },
     {
       "title": "[2026 홈쇼핑·렌털·상조 결산] TV는 모바일로, 렌털은 해외로…상조는...",
       "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372723",
@@ -270,11 +275,6 @@ window.NEWS_DATA = {
       "title": "빨래방에서 옷 꺼낸 뒤 고무패킹을 보는 이유",
       "url": "https://www.vegannews.co.kr/news/article.html?no=428629",
       "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17980159617592.jpg"
-    },
-    {
-      "title": "'기름진 바닥'·'좁은 복도'도 문제 없다?…불붙는 삼성·LG 로봇 경쟁",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459585?sid=101",
-      "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2419,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122316004279472_1.jpg"
     },
     {
       "title": "국제유가 3%대 급락에 항공·화학주 웃나…정유주는 재고 부담",
