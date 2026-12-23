@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.23 (수) 11:25",
+  "updatedAt": "2026.12.23 (수) 20:31",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, 보는 TV에서 일상을 돕는 AI로…15년간의 기술 혁신",
-          "desc": "| 이코노미사이언스 강은영 기자 | 리모컨으로 채널을 바꾸던 TV가 사람의 말을 알아듣고 집 안의 가전제품을 제어하는 데 이어 일상에 필요한 작업까지 돕는 AI 기기로 진화하고 있다. 삼성전자가 CES 2027을 앞두고...",
-          "src": "e-science",
+          "title": "[2026 홈쇼핑·렌털·상조 결산] TV는 모바일로, 렌털은 해외로…상조는...",
+          "desc": "삼성전자도 AI 구독클럽을 통해 TV와 냉장고 등 생활가전 구독 서비스를 운영하고 있다. 제조사가 제품 판매 이후 관리서비스까지 결합하면서 기존 렌털업체와의 경쟁 범위가 확대되는 모습이다. 2027년 렌털업계의...",
+          "src": "F투데이",
           "date": "12/23",
-          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142962",
-          "img": "https://cdn.e-science.co.kr/news/photo/202612/142962_76258_171.png"
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372723",
+          "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372723_383387_2124_v150.jpg"
         },
         {
-          "title": "LG전자, 폴란드에 히트펌프 생산라인 신설…삼성전자는?",
-          "desc": "삼성전자는 히트펌프와 함께 냉장고와 세탁기 등 가전제품도 공급한다. 스마트싱스(SmartThings)를 통해 가전제품과 태양광 발전설비, 에너지저장장치(ESS) 등을 연동해 가정 내 에너지 사용을 통합 관리할 수 있도록...",
-          "src": "choicenews",
+          "title": "가전·금융·먹거리까지… 맞춤형 상품 고객 선택받았다",
+          "desc": "세탁부터 건조까지 한 번에 가능한 삼성전자의 일체형 세탁건조기 '비스포크 AI 콤보'도 이름을 올렸다. 2026년형은 건조 성능과 AI 기능을 강화하고 기존 7형 스크린 모델에 이어 다이얼로 조작할 수 있는 2.8형 스크린...",
+          "src": "파이낸셜뉴스",
           "date": "12/23",
-          "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174278",
-          "img": "https://cdn.choicenews.co.kr/news/thumbnail/202612/174278_133860_4459_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/014/0005623965?sid=101",
+          "img": "https://image.fnnews.com/resource/media/image/2026/12/23/202612231824273877_e.jpg"
         },
         {
-          "title": "\"'행동하는 AI' 전면에\"...삼성·LG전자, CES 2027 승부수",
-          "desc": "삼성전자는 요리 추천(패밀리허브 냉장고), 의류별 세탁 코스 제안(세탁기), 전력 절감형 AI 맞춤건조(에어드레서), 기기 이상 해결 지원(로봇청소기) 등으로 일상 관리 기능을 넓힌 차세대 '비스포크 AI' 가전과 주거...",
-          "src": "asiaa",
+          "title": "빨래방에서 옷 꺼낸 뒤 고무패킹을 보는 이유",
+          "desc": "앞문형 드럼세탁기에서 빨래를 꺼낸 뒤 고무패킹 주름을 살피는 이유는 양말이나 손수건 같은 작은 세탁물이... 삼성전자 뉴스룸은 세탁물을 모두 꺼낸 뒤 투입구 고무패킹 아랫부분을 살펴 이물질과 오염 여부를...",
+          "src": "vegannews",
           "date": "12/23",
-          "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=277317",
-          "img": "https://cdn.asiaa.co.kr/news/photo/202612/277317_300447_2520.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=428629",
+          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17980159617592.jpg"
         },
         {
-          "title": "출장비 12%·자재비 9% 올린 삼성전자 내년엔 이전설치 요금까지 인상",
-          "desc": "삼성전자가 내년 1월부터 주요 가전제품의 이전설치와 철거 요금을 일제히 인상한다. 올해 초 출장비와... 세탁기와 건조기를 결합한 비스포크 AI 원바디 이전설치비는 24만5000원이다. 기본요금 외에 환경에 따른 추가...",
-          "src": "gpkorea",
+          "title": "'기름진 바닥'·'좁은 복도'도 문제 없다?…불붙는 삼성·LG 로봇 경쟁",
+          "desc": "삼성전자와 LG전자의 로봇 '실전 경쟁'에 불이 붙었다. 양사는 기름진 주방 바닥부터 좁은 복도까지 실제... 양사가 개발한 공간 인식과 대기전력 절감 등의 기술은 로봇청소기 등 기존 로봇 제품의 성능을 높이는데도...",
+          "src": "머니투데이",
           "date": "12/23",
-          "url": "https://www.gpkorea.com/news/articleView.html?idxno=149844",
-          "img": "https://cdn.gpkorea.com/news/photo/202612/149844_319002_1627.jpg"
+          "url": "https://n.news.naver.com/mnews/article/008/0005459585?sid=101",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2419,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122316004279472_1.jpg"
         }
       ]
     },
@@ -60,6 +60,14 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "국제유가 3%대 급락에 항공·화학주 웃나…정유주는 재고 부담",
+          "desc": "현대차와 기아 등 자동차 기업은 미국과 유럽 시장에서 일본 업체들과 경쟁하고 있어 원·엔 환율의 변화도 무시하기 어렵다. 중국 위안화는 199.61원으로 0.08% 상승했다. 위안화 움직임은 중국과 교역하는 국내 기업들의...",
+          "src": "핀포인트뉴스",
+          "date": "12/23",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517442",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517442_501491_4911_v150.jpg"
+        },
         {
           "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
           "desc": "대한항공 등 항공사는 항공유와 달러 표시 비용 부담을 줄일 수 있고, 현대차와 기아 등 자동차 업체도 해외 부품 조달 비용 측면에서 유리해질 수 있다. 반면 원화 강세가 모든 수출기업에 호재인 것은 아니다....",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "12/21",
           "url": "https://www.press9.kr/news/articleView.html?idxno=90632",
           "img": "https://cdn.press9.kr/news/photo/202612/90632_200659_951.png"
-        },
-        {
-          "title": "[거래소 기관] 삼성전자·SK하이닉스 대거 매수…이차전지·바이오는 팔...",
-          "desc": "현대모비스와 현대차, 기아 등 자동차주와 삼성전기, 두산에너빌리티, 한화에어로스페이스 등도 기관 순매수 상위권에 이름을 올렸다. 반면 삼성SDI와 삼성바이오로직스, 셀트리온 등은 순매도 대상이 됐다. 한국거래소에...",
-          "src": "핀포인트뉴스",
-          "date": "12/21",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516378",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516378_500478_341_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "LG전자, 가전 AS 출장비 3년 새 65% 인상…소비자 부담 가중",
-          "desc": "삼성전자서비스보다 5000원씩 높아진다. LG전자는 2019년 5월 1일 전국 130여개 서비스센터의 협력사 직원 약... 방문 거리에 따른 요금 차이는 없으며 실제 수리가 이뤄질 경우 부품비와 수리 난이도 및 소요 시간에 따른...",
-          "src": "ebn",
+          "title": "한화솔루션 본사 압수수색…중소기업 기술 유용 의혹",
+          "desc": "한화엔엑스엠디는 태국 공장에서 방열부품을 생산해 지난 2023년 삼성전자에 납품했다. 씨지아이가 고소장을 낸 것은 2024년 말이다. 이후 경찰은 한화엔엑스엠디와 협력사 3곳을 먼저 들여다봤고 고소 접수 약 2년 만에...",
+          "src": "newslock",
           "date": "12/23",
-          "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735066",
-          "img": "https://cdn.ebn.co.kr/news/thumbnail/202612/1735066_772250_256_v150.jpg"
+          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143329",
+          "img": "https://cdn.newslock.co.kr/news/thumbnail/202612/143329_130165_3648_v150.jpg"
         },
         {
-          "title": "\"글로벌에스엠, 폴더블·로봇 수요 확대 수혜…기업가치 재평가 기대\"",
-          "desc": "법인은 삼성전자에 이어 현지 전기차 기업 빈패스트에도 부품을 공급하고 있다. 중국 천진 법인은 전기차... 정밀부품 사업도 구체화되고 있다. 회사는 국내 대형 자동차 부품사의 4족보행 로봇 프로젝트에 1차 협력사로...",
-          "src": "머니투데이",
+          "title": "심상찮은 美 반도체 수출통제⋯ 삼성·SK 中 공장부터 소부장까지 ‘초...",
+          "desc": "다양한 부품과 소재가 들어가야 하고, 그 장비를 거래처(중국)에 못 넣으면 그 업체는 물론, 그 협력사까지 피해를 보게 된다”고 우려했다. 초대형 메모리 기업에 미칠 영향은 더 크다. 삼성전자와 SK하이닉스는 시안, 우시...",
+          "src": "브릿지경제",
           "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/008/0005459319?sid=101",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=671,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122310275331882_1.jpg"
+          "url": "https://www.viva100.com/article/20261223500738",
+          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500369.png?v=20261223203149"
         },
         {
-          "title": "[산업계 동향] 삼성전자ㆍLG전자ㆍHJ중공업 (12.23)",
-          "desc": "■ 삼성전자 서울 R&D 캠퍼스, 국내 첫 스마트빌딩 인증 '플래티넘' 획득 - 와이어드스코어 '스마트스코어... ■ HJ중공업, 조선부문 협력사 40곳과 상생협력 협약 체결 - 공정거래·경영 안정·안전 및 품질 향상 등 공동...",
-          "src": "weeklytoday",
+          "title": "\"삼성전자·SK하이닉스, 메모리 기초기술 공동 연구해야\"",
+          "desc": "호황에 협력사 인력난 우려…대학에 최신 HBM 제공 제언 삼성전자·SK하이닉스[출처: 연합뉴스 자료사진]... 최종현학술원은 23일 발간한 '메모리 반도체, 부품을 넘어 주인공으로'라는 제목의 보고서에서 이같이 제언했다....",
+          "src": "news",
           "date": "12/23",
-          "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806661",
-          "img": "https://cdn.weeklytoday.com/news/thumbnail/202612/806661_1012902_3718_v150.jpg"
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451045",
+          "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451045_365540_354_v150.jpg"
         },
         {
-          "title": "\"메모리, 부품 넘어 주인공으로\"…최종현학술원, AI 반도체 보고서 발간",
-          "desc": "마련 ▲설계·패키징·소재·장비 협력사 생태계 공동 혁신 ▲대학·스타트업 최신 메모리 연구 접근성 확대... 메모리와 파운드리, 첨단 패키징을 모두 보유한 삼성전자는 미국 텍사스주 테일러 신규 공장에 2나노 이하...",
-          "src": "financialpost",
+          "title": "[칼럼] \"잔칫날 잘 먹으려다 이레 굶는다\"…미 '반도체 3법' 직격탄에 바...",
+          "desc": "반도체가 호황을 맞으면 수많은 협력사의 실적과 성과급이 함께 오르며 자연스럽게 내수 소비로 이어진다. 반면 한국은 반도체 호황이라 해도 삼성전자와 SK하이닉스 단 두 곳에 과실이 집중되고, 핵심 장비와 소재는...",
+          "src": "gukjenews",
           "date": "12/23",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308308",
-          "img": "https://cdn.financialpost.co.kr/news/photo/202612/308308_417088_851.jpg"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790444",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3790444_3978907_4826.jpg"
         }
       ]
     },
@@ -221,70 +221,70 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "로앤컴퍼니, 슈퍼로이어 클로드 연동 MCP 커넥터 출시",
-          "desc": "김본환 로앤컴퍼니 대표는 \"AI 활용 속도가 빨라짐에 따라 법률 전문가의 기술 도입 방식도 다변화되고 있다\"며 \"클로드를 이용하는 환경에서도 슈퍼로이어의 한국 법률 데이터에 근거한 답변을 활용할 수 있게 되면서...",
-          "src": "한스경제",
+          "title": "[초점] 의료AI 성장의 핵심 '환자 데이터'…활용 기준 손본다",
+          "desc": "인공지능(AI)이 의료산업의 새로운 성장동력으로 부상하면서 기술개발의 핵심 자원인 환자 데이터의 활용을... 동의제도 도입 검토와 영리 목적 활용에 대한 접근 방식의 변화다. 위원회는 AI 학습과 검증, 다기관 공동연구...",
+          "src": "medipana",
           "date": "12/23",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897629",
-          "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/897629_925152_243_v150.jpg"
+          "url": "https://www.medipana.com/news/articleView.html?idxno=424984",
+          "img": "https://cdn.medipana.com/news/photo/202612/424984_333647_2522.jpg"
         },
         {
-          "title": "지역난방公, 올해 AI 전환 성과 집단에너지社와 공유",
-          "desc": "지난 6월 개최된 1차 집단에너지 AI기술교류회에 이어 열린 이번 교류회는 에너지 시장의 변동성 확대와 인공지능 전환(AX) 요구에 대응함과 동시에 집단에너지 사업자 간 인공지능 도입 및 활용 사례를 공유하고...",
-          "src": "todayenergy",
+          "title": "[기자메모]AI 시대 맞이한 신춘문예 80돌…앞서가는 기술, 쫓아가는 고민",
+          "desc": "경향신문은 올해 AI 관련 규정을 도입하며 응모작의 AI 활용 여부를 구체적으로 명시토록 했다. 신춘문예... 1년 사이 AI 기술 발달로 인한 혼란이 문학·출판계에서도 불거졌다. AI로 책을 찍어내는 ‘딸깍 출판’, AI를...",
+          "src": "khan",
           "date": "12/23",
-          "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307428",
-          "img": "https://cdn.todayenergy.kr/news/thumbnail/202612/307428_180845_2211_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/032/0003490912?sid=110",
+          "img": "https://img.khan.co.kr/news/2026/12/23/l_2026122401000747400069421.jpg"
         },
         {
-          "title": "자이스웍스, 대전테크노파크 로봇 스케일업 사업 선정…피지컬 AI 실증...",
-          "desc": "자이스웍스가 선정된 과제는 'onephai 플랫폼 활용 피지컬 AI 기술개발 및 실증 지원사업'이다.... 학습 기술이 핵심이다. 이를 통해 기존 산업용 로봇의 자동화 과정에서 발생하는 도입 장벽을 낮추고, 다양한 작업...",
-          "src": "delighti",
+          "title": "인하대, 맞춤형 복원 AI 개발·대학원생 방사선 소재 및 특허 분석 잇단...",
+          "desc": "인공지능(AI) 기술을 확보했다. 인하대학교는 송병철 전기전자공학부 교수 연구팀이 개발한 이번 연구... 기술적 핵심은 사진 복원 단계에 강화학습을 도입한 데 있다. 기존에는 흐릿한 사진의 선명도를 높일 때 머리카락...",
+          "src": "cstimes",
           "date": "12/23",
-          "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127285",
-          "img": "https://cdn.delighti.co.kr/news/thumbnail/202612/127285_106904_735_v150.jpg"
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=733207",
+          "img": "https://www.cstimes.com/news/photo/202612/733207_655258_120.jpg"
         },
         {
-          "title": "자이스웍스, 대전테크노파크 피지컬 AI 로봇 기술개발 지원과제 선정",
-          "desc": "이번 과제명은 'onephai 플랫폼 활용 피지컬 AI 기술개발 및 실증 지원사업'이다. 피지컬 AI 개발 플랫폼의... 학습 기술을 활용, 산업용 로봇 자동화의 도입 장벽을 낮추고 실제 산업 현장에서의 적용 가능성을 검증할...",
-          "src": "beyondpost",
+          "title": "AI 수어·화면해설 자동생성…방미통위 '미디어 기본사회' 청사진 제시",
+          "desc": "바우처'를 도입한다. 수어화면의 크기·위치를 조정하거나 없앨 수 있는 스마트 수어방송은 전체 유료방송사로 단계적으로 확대한다. AI 기반 기술 혁신도 담겼다. AI로 화면해설방송을 자동 생성하고 발달장애인...",
+          "src": "디지털데일리",
           "date": "12/23",
-          "url": "http://www.beyondpost.co.kr/view.php?ud=20261223111428596237600e7ec7_30",
-          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026122311155806779037600e7ec72208661207.jpg&nmt=30"
+          "url": "https://n.news.naver.com/mnews/article/138/0002253228?sid=105",
+          "img": "https://www.ddaily.co.kr/photos/2026/12/23/2026122318223741174_l.jpeg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, 보는 TV에서 일상을 돕는 AI로…15년간의 기술 혁신",
-      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142962",
-      "img": "https://cdn.e-science.co.kr/news/photo/202612/142962_76258_171.png"
+      "title": "[2026 홈쇼핑·렌털·상조 결산] TV는 모바일로, 렌털은 해외로…상조는...",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372723",
+      "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372723_383387_2124_v150.jpg"
     },
     {
-      "title": "LG전자, 폴란드에 히트펌프 생산라인 신설…삼성전자는?",
-      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174278",
-      "img": "https://cdn.choicenews.co.kr/news/thumbnail/202612/174278_133860_4459_v150.jpg"
+      "title": "가전·금융·먹거리까지… 맞춤형 상품 고객 선택받았다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005623965?sid=101",
+      "img": "https://image.fnnews.com/resource/media/image/2026/12/23/202612231824273877_e.jpg"
     },
     {
-      "title": "\"'행동하는 AI' 전면에\"...삼성·LG전자, CES 2027 승부수",
-      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=277317",
-      "img": "https://cdn.asiaa.co.kr/news/photo/202612/277317_300447_2520.jpg"
+      "title": "빨래방에서 옷 꺼낸 뒤 고무패킹을 보는 이유",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=428629",
+      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17980159617592.jpg"
     },
     {
-      "title": "출장비 12%·자재비 9% 올린 삼성전자 내년엔 이전설치 요금까지 인상",
-      "url": "https://www.gpkorea.com/news/articleView.html?idxno=149844",
-      "img": "https://cdn.gpkorea.com/news/photo/202612/149844_319002_1627.jpg"
+      "title": "'기름진 바닥'·'좁은 복도'도 문제 없다?…불붙는 삼성·LG 로봇 경쟁",
+      "url": "https://n.news.naver.com/mnews/article/008/0005459585?sid=101",
+      "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2419,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122316004279472_1.jpg"
+    },
+    {
+      "title": "국제유가 3%대 급락에 항공·화학주 웃나…정유주는 재고 부담",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517442",
+      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517442_501491_4911_v150.jpg"
     },
     {
       "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516953",
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516953_501015_2111_v150.jpg"
-    },
-    {
-      "title": "[마감시황] 코스피, 기관 매수에 2.72% 상승...5290선 회복",
-      "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
-      "img": "https://cdn.hanyangeconomy.com/news/photo/202612/80266_200439_552.jpg"
     }
   ]
 };
