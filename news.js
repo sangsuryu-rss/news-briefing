@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.25 (금) 02:17",
+  "updatedAt": "2026.12.25 (금) 07:58",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[외신 픽] 삼성전자, 인도 수출기지 확대 가능성 열어둬…대규모 증설은...",
-          "desc": "인도 내 가전제품 보급률이 낮다는 점도 삼성전자의 성장 기회로 꼽힌다. 인도 가정의 에어컨 보급률은 약 10%, 세탁기는 20%, 냉장고는 40% 수준이다. 삼성전자는 구리와 철강 등 원자재 가격과 인건비 상승에 대응해 부품...",
-          "src": "thebigdata",
+          "title": "삼성전자, 베트남서 596L 냉장고 공개… 설날 대목 공략",
+          "desc": "삼성전자가 베트남 시장에 596L 차세대 4도어 냉장고 2종을 선보였다. 베트남 매체 SOHA는 12월 24일(현지시각)... 시장조사기관 GfK가 2025년 7월부터 올해 6월까지 집계한 자료를 보면 1500만 동(약 77만 원) 이상 가전제품...",
+          "src": "g-enews",
           "date": "12/25",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202612250110376472d0a8833aad_23",
-          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612250113128925d0a8833aad1230188205_0.png&nmt=23"
+          "url": "https://www.g-enews.com/view.php?ud=2026122507254144798c1ed9d56c_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261225072934071168c1ed9d56c145186144.jpg"
         },
         {
-          "title": "제논 회전율 524.5%…데스틴파워 119%",
-          "desc": "거래대금은 약 1조6천342억원으로 삼성전자와 SK하이닉스에 이어 전체 3위에 올랐다. 지난 22일... 내년 1월 세계 최대 가전·정보기술(IT) 전시회인 CES 2027을 앞두고 현대차그룹의 로봇·자율주행 사업 확대에 대한...",
-          "src": "kjdaily",
+          "title": "\"'현대' 붙으면 다 오른다\"…한 달 새 79% 뛴 대반전 종목 [분석+]",
+          "desc": "최대 가전·정보기술(IT) 전시회 'CES 2027'을 앞두고 로봇과 자율주행 등 그룹의 신사업에 대한 기대가... 이재용 삼성전자 회장이 현대차의 최고급 전기 스포츠유틸리티차량(SUV)인 제네시스 GV90의 재계 총수 1호 고객이...",
+          "src": "한국경제",
           "date": "12/25",
-          "url": "http://www.kjdaily.com/article.php?aid=1798124994696342276",
+          "url": "https://n.news.naver.com/mnews/article/015/0005369688?sid=101",
           "img": ""
-        },
-        {
-          "title": "(CES 2027 미리보기)②화면 키우고 가사노동 줄이고…한중 ‘에이전틱 A...",
-          "desc": "삼성전자의 세탁건조기 ‘비스포크 AI 콤보’는 빨랫감의 무게와 오염도 등에 따라 세탁과 건조 방식을 조절합니다. TCL은 이번 CES에 물의 양과 온도, 세제 투입량을 자동으로 조절하는 세탁기 ‘AI 슈퍼드럼 P9...",
-          "src": "newstomato",
-          "date": "12/24",
-          "url": "http://www.newstomato.com/ReadNews.aspx?no=1325353&inflow=N",
-          "img": "https://image.newstomato.com/newsimg/2026/12/24/1325353/attach.jpg?v=202612241558"
         },
         {
           "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
@@ -51,6 +43,14 @@ window.NEWS_DATA = {
           "date": "12/24",
           "url": "https://www.gosiweek.com/article/1065574358078660",
           "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
+        },
+        {
+          "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
+          "desc": "특히 삼성전자 세일 페스타(삼세페), LG전자 엘라쇼, 하이마트 오픈런 등 연초 대표 가전 할인 행사가... 에어컨, 로봇청소기 등 주요 인기 가전제품을 대상으로 특별 할인 행사를 마련했다. 대표 행사 상품으로는 LG...",
+          "src": "ksilbo",
+          "date": "12/24",
+          "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
+          "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
         }
       ]
     },
@@ -60,6 +60,14 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
+          "desc": "다만 증권사들은 내년 현대차와 기아의 자동차 판매량이 증가할 것으로 내다보면서도 영업이익 개선 여부를 놓고는 상반된 전망을 내놨다. 하나증권은 내년 현대차와 기아의 합산 자동차 판매량을 올해보다 약 4...",
+          "src": "newsway",
+          "date": "12/25",
+          "url": "https://www.newsway.co.kr/news/view?ud=2026122314505677653",
+          "img": "https://nimage.newsway.co.kr/photo/2026/12/23/20261223009703_1200.png"
+        },
         {
           "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
           "desc": "삼성전자와 SK하이닉스를 중심으로 반도체 업황 개선 기대를 반영하는 한편, 현대차와 기아 등 자동차주도 함께 사들였다. 반면 2차전지와 바이오, 일부 소비재 종목은 매도 우위에 놓였다. 24일 한국거래소에 따르면...",
@@ -82,15 +90,7 @@ window.NEWS_DATA = {
           "src": "busan",
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-          "img": ""
-        },
-        {
-          "title": "외국인 매도 전환에도 코스피 5300 회복 시도",
-          "desc": "현대차와 기아 등 자동차 관련주들은 급등세에 가속도를 더하고 있습니다. 보안주에 외국인과 기관 매수세가 몰리면서 엔키화이트햇은 강세이고 체코 두코바이 원전 EU 승인후 원전관련 한텍도두자릿수로...",
-          "src": "biz",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/374/0000551221?sid=101",
-          "img": "https://img.biz.sbs.co.kr/upload/2026/12/24/WFj1798080154340.jpg"
+          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
         }
       ]
     },
@@ -221,55 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "오수정 용인특례시의원, 인공지능 기본 조례로 시민 권익 보호 나서",
-          "desc": "기술의 도입과 활용에만 집중할 것이 아니라, 그 과정에서 발생할 수 있는 시민의 권익 침해와 사회적 불평등에도 선제적으로 대응해야 한다\"고 강조했다. 한편 오 의원은 의원연구단체 '용인특례시 지방의회 AI 연구모임...",
-          "src": "newstown",
+          "title": "[로봇 온사이트] '상용화' 시작된 휴머노이드, 2027년 경쟁 본격화",
+          "desc": "초기에는 부품 분류 등 안전성과 효과가 검증된 공정부터 도입하고, 2030년 이후 조립 공정까지 확대한다는... 반복적으로 활용될 수 있는 제품을 만들고 수익성을 확보해야 한다. 미국 기업들은 AI와 로봇 기술의...",
+          "src": "더구루",
           "date": "12/25",
-          "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726749",
-          "img": "https://cdn.newstown.co.kr/news/thumbnail/202612/726749_683709_2319_v150.jpg"
+          "url": "https://www.theguru.co.kr/news/article.html?no=111543",
+          "img": "https://www.theguru.co.kr/data/photos/20261252/art_17981157201912_2c50d7.jpg"
         },
         {
-          "title": "“국가시험 AI커닝 의심 8901명”… 관세사 수석 수사",
-          "desc": "24일 국회 등에 따르면 고용노동부는 최근 더불어민주당 ‘AI 활용 부정시험 근절 대책 특별위원회’에 이... 시험 유형별로 보면 기사·기능사 등 국가기술자격 합격자가 8125명으로 가장 많다. 세무사·관세사·노무사...",
-          "src": "동아일보",
+          "title": "'김택진 원톱' 엔씨·'강대현 시대' 넥슨…게임업계 새판 짜기",
+          "desc": "이에 김택진 창업자는 창사 27년 만에 공동대표 체제를 도입, 전문경영인과 역할을 나눴다. 김 대표는 게임... 약화와 AI 기술 변화, 새로운 IP 확보 경쟁 등 후속 역할의 중요성을 강조했다. 넥슨도 내년 3월 수장이...",
+          "src": "weekly",
           "date": "12/25",
-          "url": "https://n.news.naver.com/mnews/article/020/0003772476?sid=102",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135265379.1.jpg"
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199579",
+          "img": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7199579_259956_5615_v150.jpg"
         },
         {
-          "title": "메타 스마트안경 규제, 한국·영국·독일까지 번졌다…녹화 표시등 의무...",
-          "desc": "정책을 도입하는 중이다.노르웨이 정부는 선별한 공공장소에서 AI 안경 사용을 한시적으로 금지하는 방안을... 마크 저커버그 메타 최고경영자는 안경 같은 웨어러블이 결국 스마트폰을 대체해 사람들이 기술과...",
-          "src": "wikitree",
+          "title": "AI 투자 급락은 성장 둔화 공포…\"데이터센터 수요가 공급 크게 웃돌아...",
+          "desc": "AI 투자 관련 주식의 급락은 기술주 강세장 속 성장 둔화 공포에서 비롯됐으며, 데이터센터 수요가 공급을... 기업들이 AI 활용 사례를 실제로 도입하고 매출과 투자수익을 확인하는 과정도 필요하다고 했다. 아이브스는...",
+          "src": "tokenpost",
           "date": "12/25",
-          "url": "https://www.wikitree.co.kr/articles/1186279",
-          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/25/img_20261225010814_73a2ea50.jpeg"
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/460188",
+          "img": ""
         },
         {
-          "title": "조폐공사, 화폐 제조 기술·AI 결합해 해외 위조상품 원천 차단",
-          "desc": "보안기술이 집약됐다. 특히 AI 기반 디지털 워터마크와 색변환기술 등 최첨단 위조방지 기술이 적용돼 복제... 근거로 활용된다. 첫 적용 기업으로 이름을 올린 ㈜그레인온 측은 이번 도입이 해외 시장 공략의 든든한 우군이...",
-          "src": "ccnnews",
+          "title": "나스닥100 편입 후 급락 딛고 반등…앤트로픽의 질주 어디까지",
+          "desc": "기업들이 업무 자동화와 소프트웨어 개발에 AI를 적극적으로 도입하면서 고성능 모델을 제공하는 업체의 사업 기회가 커지고 있다. 클로드가 개발자와 기업 고객을 중심으로 활용도를 높이면 구독료와 기업용 서비스...",
+          "src": "핀포인트뉴스",
           "date": "12/25",
-          "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=420078",
-          "img": "http://www.ccnnews.co.kr/news/thumbnail/202612/420078_526646_3232_v150.jpg"
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517877",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517877_501862_1036_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[외신 픽] 삼성전자, 인도 수출기지 확대 가능성 열어둬…대규모 증설은...",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612250110376472d0a8833aad_23",
-      "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612250113128925d0a8833aad1230188205_0.png&nmt=23"
-    },
-    {
-      "title": "(CES 2027 미리보기)②화면 키우고 가사노동 줄이고…한중 ‘에이전틱 A...",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325353&inflow=N",
-      "img": "https://image.newstomato.com/newsimg/2026/12/24/1325353/attach.jpg?v=202612241558"
+      "title": "삼성전자, 베트남서 596L 냉장고 공개… 설날 대목 공략",
+      "url": "https://www.g-enews.com/view.php?ud=2026122507254144798c1ed9d56c_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261225072934071168c1ed9d56c145186144.jpg"
     },
     {
       "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
       "url": "https://www.gosiweek.com/article/1065574358078660",
       "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
+    },
+    {
+      "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
+      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
+      "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
+    },
+    {
+      "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026122314505677653",
+      "img": "https://nimage.newsway.co.kr/photo/2026/12/23/20261223009703_1200.png"
     },
     {
       "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
@@ -280,11 +285,6 @@ window.NEWS_DATA = {
       "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
       "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
       "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
-    },
-    {
-      "title": "외국인 매도 전환에도 코스피 5300 회복 시도",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551221?sid=101",
-      "img": "https://img.biz.sbs.co.kr/upload/2026/12/24/WFj1798080154340.jpg"
     }
   ]
 };
