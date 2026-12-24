@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.24 (목) 04:02",
+  "updatedAt": "2026.12.24 (목) 09:25",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
-          "desc": "로봇의 실용성을 높이는 데 공을 들여온 양사는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT(정보기술)·가전 전시회 'CES 2027'에서 휴머노이드로 맞붙는다. 삼성전자는 이번 CES에서 자체개발한 휴머노이드를...",
-          "src": "머니투데이",
+          "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
+          "desc": "전문 상담을 통해 고객의 예산과 주거 환경에 맞는 가전제품을 안내하며, 삼성전자와 LG전자 등 여러 브랜드의 제품을 비교할 수 있도록 했다. 특히 대상 고객에게는 입주·웨딩 제휴 혜택과 그랜드 오픈 행사 혜택을...",
+          "src": "gosiweek",
           "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/008/0005459715?sid=101",
-          "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2420,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122319020226412_1.jpg"
+          "url": "https://www.gosiweek.com/article/1065574358078660",
+          "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
         },
         {
-          "title": "[2026 홈쇼핑·렌털·상조 결산] TV는 모바일로, 렌털은 해외로…상조는...",
-          "desc": "삼성전자도 AI 구독클럽을 통해 TV와 냉장고 등 생활가전 구독 서비스를 운영하고 있다. 제조사가 제품 판매 이후 관리서비스까지 결합하면서 기존 렌털업체와의 경쟁 범위가 확대되는 모습이다. 2027년 렌털업계의...",
-          "src": "F투데이",
-          "date": "12/23",
-          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372723",
-          "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372723_383387_2124_v150.jpg"
+          "title": "'1290조' 역대급 전망에 들썩…개미들 다시 몰려드는 종목 [피지컬AI 증...",
+          "desc": "내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'을 앞두고 증시에서도 관련 기업의 주가가 들썩이고... 고성능 메모리에선 삼성전자와 SK하이닉스 채택 비중이 높다. 대규모 슬롯을 꽂을 수 있는 데이터센터와 달리...",
+          "src": "한국경제",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/015/0005369300?sid=101",
+          "img": ""
         },
         {
-          "title": "가전·금융·먹거리까지… 맞춤형 상품 고객 선택받았다",
-          "desc": "세탁부터 건조까지 한 번에 가능한 삼성전자의 일체형 세탁건조기 '비스포크 AI 콤보'도 이름을 올렸다. 2026년형은 건조 성능과 AI 기능을 강화하고 기존 7형 스크린 모델에 이어 다이얼로 조작할 수 있는 2.8형 스크린...",
-          "src": "파이낸셜뉴스",
-          "date": "12/23",
-          "url": "https://n.news.naver.com/mnews/article/014/0005623965?sid=101",
-          "img": "https://image.fnnews.com/resource/media/image/2026/12/23/202612231824273877_e.jpg"
+          "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
+          "desc": "특히 삼성전자 세일 페스타(삼세페), LG전자 엘라쇼, 하이마트 오픈런 등 연초 대표 가전 할인 행사가... 에어컨, 로봇청소기 등 주요 인기 가전제품을 대상으로 특별 할인 행사를 마련했다. 대표 행사 상품으로는 LG...",
+          "src": "ksilbo",
+          "date": "12/24",
+          "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
+          "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
         },
         {
-          "title": "빨래방에서 옷 꺼낸 뒤 고무패킹을 보는 이유",
-          "desc": "앞문형 드럼세탁기에서 빨래를 꺼낸 뒤 고무패킹 주름을 살피는 이유는 양말이나 손수건 같은 작은 세탁물이... 삼성전자 뉴스룸은 세탁물을 모두 꺼낸 뒤 투입구 고무패킹 아랫부분을 살펴 이물질과 오염 여부를...",
-          "src": "vegannews",
-          "date": "12/23",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=428629",
-          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17980159617592.jpg"
+          "title": "[경제인사이드] CES 2027 '피지컬 AI' 양산·수익성 검증대에 오르다",
+          "desc": "로봇과 자율주행차는 물론 가전·디스플레이·오디오·PC까지 일상과 산업 현장의 접점에서 작동하는 해법이 전면에 나선다. 삼성전자와 LG전자가 개막 전후로 단독 행사와 신제품을 내세워 주도권을 다투고...",
+          "src": "newscj",
+          "date": "12/24",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3459935",
+          "img": "https://cdn.newscj.com/news/thumbnail/202612/3459935_3592017_120_v150.jpg"
         }
       ]
     },
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "메모리 넘보는 TSMC…삼성·SK도 '메모리 파운드리'로 맞설까",
+          "desc": "핵심 협력사가 경쟁자로 부상할 수 있는 셈이다. 삼성전자도 메모리와 연산 칩을 수직으로 결합하는 기술... 반도체, 부품을 넘어 주인공으로'라는 보고서에서 국내 메모리 기업들이 시장 주도권을 유지하기 위한...",
+          "src": "news",
+          "date": "12/24",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451158",
+          "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451158_365689_112_v150.jpg"
+        },
+        {
+          "title": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의",
+          "desc": "장비·부품으로 통제 범위를 확대하는 방안이 논의되고 있다. 아직 신규 통제가 확정된 것은 아니지만 향후... 아니라 삼성전자와 SK하이닉스의 중국 생산시설에 납품하는 국내 협력사들도 향후 통제 범위에 따라 영향을...",
+          "src": "아이뉴스24",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/031/0001086831?sid=105",
+          "img": "https://image.inews24.com/v1/cc394674ae3dbc.jpg"
+        },
+        {
           "title": "한화솔루션 본사 압수수색…중소기업 기술 유용 의혹",
           "desc": "한화엔엑스엠디는 태국 공장에서 방열부품을 생산해 지난 2023년 삼성전자에 납품했다. 씨지아이가 고소장을 낸 것은 2024년 말이다. 이후 경찰은 한화엔엑스엠디와 협력사 3곳을 먼저 들여다봤고 고소 접수 약 2년 만에...",
           "src": "newslock",
@@ -154,23 +170,7 @@ window.NEWS_DATA = {
           "src": "브릿지경제",
           "date": "12/23",
           "url": "https://www.viva100.com/article/20261223500738",
-          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500369.png?v=20261224040228"
-        },
-        {
-          "title": "\"삼성전자·SK하이닉스, 메모리 기초기술 공동 연구해야\"",
-          "desc": "호황에 협력사 인력난 우려…대학에 최신 HBM 제공 제언 삼성전자·SK하이닉스[출처: 연합뉴스 자료사진]... 최종현학술원은 23일 발간한 '메모리 반도체, 부품을 넘어 주인공으로'라는 제목의 보고서에서 이같이 제언했다....",
-          "src": "news",
-          "date": "12/23",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451045",
-          "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451045_365540_354_v150.jpg"
-        },
-        {
-          "title": "[칼럼] \"잔칫날 잘 먹으려다 이레 굶는다\"…미 '반도체 3법' 직격탄에 바...",
-          "desc": "반도체가 호황을 맞으면 수많은 협력사의 실적과 성과급이 함께 오르며 자연스럽게 내수 소비로 이어진다. 반면 한국은 반도체 호황이라 해도 삼성전자와 SK하이닉스 단 두 곳에 과실이 집중되고, 핵심 장비와 소재는...",
-          "src": "gukjenews",
-          "date": "12/23",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790444",
-          "img": "https://cdn.gukjenews.com/news/photo/202612/3790444_3978907_4826.jpg"
+          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500369.png?v=20261224092602"
         }
       ]
     },
@@ -221,60 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
-          "desc": "중국은 2023년 8월 금속 갈륨과 질화갈륨, 비소갈륨 등 관련 품목에 수출허가를 받도록 하는 통제를 도입했다.... 이번 개발에는 이 과정에서 확보한 8인치 GaN 전력반도체 공정기술을 활용했다. 웨이브로드 양산 추진...",
-          "src": "전자신문",
+          "title": "반세기 정유 외길 넘어 14조 승부수… 에쓰오일 ‘석유화학’ 새 날개를...",
+          "desc": "반세기 동안 운영해 온 정유공장에도 AI 기술이 속속 도입되고 있다. 에쓰오일은 온산공장의 생산·설비·정비·검사·안전 등 기존 30여 개 시스템을 하나로 통합하고 AI를 활용해 설비의 이상 징후를 사전에 파악하고...",
+          "src": "munhwa",
           "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/030/0003500390?sid=105",
-          "img": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.3b86b504e2bb474188d0ce7256320e35_P1.png"
+          "url": "https://n.news.naver.com/mnews/article/021/0002842290?sid=101",
+          "img": "https://wimg.munhwa.com/news/cms/2026/12/24/news-p.v1.20261223.55f940bca5cf4c8ab18ac28ae920b6ee_R.jpg"
         },
         {
-          "title": "팔란티어, 나토 AI 방산시장 경쟁 격화…군사 데이터 플랫폼 입지 시험...",
-          "desc": "나토가 디지털 방위 역량을 강화하는 과정에서 기존 시스템의 신뢰성과 신규 기술 도입 문제가 주요... 인공지능 기술을 수용할 수 있는 구조도 갖췄다. 군사 분야에서 AI 활용이 확대될수록 분석 결과의 정확성과 데이터...",
-          "src": "jemin",
+          "title": "디지털엑스, AI 자동매매 참전…코인거래소 '에이전트 경쟁' 본격화",
+          "desc": "거래소들의 AI 활용 경쟁이 투자정보 제공을 넘어 거래 자동화 영역으로 확대되는 모습이다. 24일 업계에... 현재 가격과 등락률, 거래량은 물론 이동평균선, RSI, 볼린저밴드, 이동평균 수렴·확산지수(MACD) 등 기술적...",
+          "src": "이데일리",
           "date": "12/24",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854701",
-          "img": "https://cdn.jemin.com/news/thumbnail/202612/854701_442594_5720_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/018/0006430449?sid=101",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122401003030700317961.jpg"
         },
         {
-          "title": "[기획 시리즈] 세계 무기의 발전 현황… 시계는 얼마나 빨라지고 있는가...",
-          "desc": "통합전기추진체계를 도입해 향후 고출력 레이저 무기와 레일건 같은 미래 첨단 무기를 손쉽게 얹을 수 있는 전력 기반을 마련하고 있다. 동시에 해궁·천궁 계열 해상 방공망과 AI 사격통제를 결합해 좁은 한반도...",
+          "title": "학교 불법촬영 3년새 3배…서울시교육청에 상시 감지체계 구축 촉구",
+          "desc": "화장실 불법촬영이 딥페이크 등 2차 성범죄로 번지는 데다 초소형 카메라와 인공지능(AI) 기기를 활용한 시험... 디지털 기술을 악용한 범죄가 학교 안팎에서 다양한 형태로 나타나면서 기존의 주기적인 점검만으로는...",
           "src": "g-enews",
           "date": "12/24",
-          "url": "https://www.g-enews.com/view.php?ud=20261224031130239020990b2dc5_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=202612240316300378020990b2dc512113665185.jpg"
+          "url": "https://www.g-enews.com/view.php?ud=2026122409170688920ae620e86_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=202612240920190694920ae620e8610625224987.jpg"
         },
         {
-          "title": "건국대 수의대 창업팀, 동물 발작 감지 AI로 전국 대회 대상",
-          "desc": "건국대학교 수의과대학 재학생들로 주축이 된 창업팀이 인공지능을 활용한 동물병원 입원 환자 관리... 한편, 벳츄원은 지난 7월 입원 환자 관리 시스템을 출시해 동물병원 5곳에 도입했으며 앞으로 AI 기술 고도화와...",
-          "src": "cwn",
+          "title": "금융보안원, AI 시대 맞춰 금융보안 수준진단 고도화…자율보안 역량 강...",
+          "desc": "반영해 △신기술 대응 고도화 △진단 기준 차등화 △운영체계 확립 등 세 가지 방향으로 프레임워크를 개선한다. 우선 금융회사의 AI 활용 환경까지 진단 범위를 확대한다. AI를 악용한 사이버 공격에 대한 대응 역량을...",
+          "src": "dailysecu",
           "date": "12/24",
-          "url": "https://www.cwn.kr/news/articleView.html?idxno=64999",
-          "img": "https://cdn.cwn.kr/news/photo/202612/64999_65740_5345.jpg"
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210472",
+          "img": "https://cdn.dailysecu.com/news/photo/202612/210472_211606_2024.jpeg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459715?sid=101",
-      "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=2420,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122319020226412_1.jpg"
+      "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
+      "url": "https://www.gosiweek.com/article/1065574358078660",
+      "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
     },
     {
-      "title": "[2026 홈쇼핑·렌털·상조 결산] TV는 모바일로, 렌털은 해외로…상조는...",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372723",
-      "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372723_383387_2124_v150.jpg"
+      "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
+      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
+      "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
     },
     {
-      "title": "가전·금융·먹거리까지… 맞춤형 상품 고객 선택받았다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005623965?sid=101",
-      "img": "https://image.fnnews.com/resource/media/image/2026/12/23/202612231824273877_e.jpg"
-    },
-    {
-      "title": "빨래방에서 옷 꺼낸 뒤 고무패킹을 보는 이유",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=428629",
-      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17980159617592.jpg"
+      "title": "[경제인사이드] CES 2027 '피지컬 AI' 양산·수익성 검증대에 오르다",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3459935",
+      "img": "https://cdn.newscj.com/news/thumbnail/202612/3459935_3592017_120_v150.jpg"
     },
     {
       "title": "국제유가 3%대 급락에 항공·화학주 웃나…정유주는 재고 부담",
@@ -285,6 +280,11 @@ window.NEWS_DATA = {
       "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516953",
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516953_501015_2111_v150.jpg"
+    },
+    {
+      "title": "[마감시황] 코스피, 기관 매수에 2.72% 상승...5290선 회복",
+      "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
+      "img": "https://cdn.hanyangeconomy.com/news/photo/202612/80266_200439_552.jpg"
     }
   ]
 };
