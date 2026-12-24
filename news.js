@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.24 (목) 17:54",
+  "updatedAt": "2026.12.25 (금) 02:17",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,19 +21,19 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날개",
-          "desc": "내 가전·반도체 공장에서도 로봇을 활용하는 데 날개를 달게 됐기 때문이다. 삼성전자는 자체 개발한 휴머노이드를 출시해 제조 현장에 단계적으로 도입, 2030년까지 국내외 생산 시설을 인공지능(AI) 기술과 로봇을...",
-          "src": "서울경제",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/011/0004696429?sid=101",
-          "img": "https://wimg.sedaily.com/news/cms/2026/12/24/news-a.v1.20261224.c26b8b18e1664759ad5350ade97cf9cc_T1.png"
+          "title": "[외신 픽] 삼성전자, 인도 수출기지 확대 가능성 열어둬…대규모 증설은...",
+          "desc": "인도 내 가전제품 보급률이 낮다는 점도 삼성전자의 성장 기회로 꼽힌다. 인도 가정의 에어컨 보급률은 약 10%, 세탁기는 20%, 냉장고는 40% 수준이다. 삼성전자는 구리와 철강 등 원자재 가격과 인건비 상승에 대응해 부품...",
+          "src": "thebigdata",
+          "date": "12/25",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612250110376472d0a8833aad_23",
+          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612250113128925d0a8833aad1230188205_0.png&nmt=23"
         },
         {
-          "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
-          "desc": "시가총액 상위 종목에서는 삼성전자가 전 거래일보다 1.60% 오른 18만3700원에 마감했다. SK하이닉스는 0.08... 내년 1월 열리는 세계 최대 가전·정보기술 전시회 CES 2027을 앞두고 피지컬 인공지능(AI) 기술에 대한...",
-          "src": "디지털데일리",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/138/0002253322?sid=101",
+          "title": "제논 회전율 524.5%…데스틴파워 119%",
+          "desc": "거래대금은 약 1조6천342억원으로 삼성전자와 SK하이닉스에 이어 전체 3위에 올랐다. 지난 22일... 내년 1월 세계 최대 가전·정보기술(IT) 전시회인 CES 2027을 앞두고 현대차그룹의 로봇·자율주행 사업 확대에 대한...",
+          "src": "kjdaily",
+          "date": "12/25",
+          "url": "http://www.kjdaily.com/article.php?aid=1798124994696342276",
           "img": ""
         },
         {
@@ -61,6 +61,14 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
+          "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
+          "desc": "삼성전자와 SK하이닉스를 중심으로 반도체 업황 개선 기대를 반영하는 한편, 현대차와 기아 등 자동차주도 함께 사들였다. 반면 2차전지와 바이오, 일부 소비재 종목은 매도 우위에 놓였다. 24일 한국거래소에 따르면...",
+          "src": "핀포인트뉴스",
+          "date": "12/24",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517874_501859_4738_v150.jpg"
+        },
+        {
           "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
           "desc": "다만 소비자들에게 KGM의 자동차를 사야 할 이유를 만들어주는 것과 현대차·기아의 자동차를 사지 않을 이유를 만들어주는 것은 다른 문제다. 내수 5만대라는 목표를 달성하려면 후자까지 필요하다. ◆성장하는...",
           "src": "newsprime",
@@ -74,7 +82,7 @@ window.NEWS_DATA = {
           "src": "busan",
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
+          "img": ""
         },
         {
           "title": "외국인 매도 전환에도 코스피 5300 회복 시도",
@@ -83,14 +91,6 @@ window.NEWS_DATA = {
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/374/0000551221?sid=101",
           "img": "https://img.biz.sbs.co.kr/upload/2026/12/24/WFj1798080154340.jpg"
-        },
-        {
-          "title": "국제유가 3%대 급락에 항공·화학주 웃나…정유주는 재고 부담",
-          "desc": "현대차와 기아 등 자동차 기업은 미국과 유럽 시장에서 일본 업체들과 경쟁하고 있어 원·엔 환율의 변화도 무시하기 어렵다. 중국 위안화는 199.61원으로 0.08% 상승했다. 위안화 움직임은 중국과 교역하는 국내 기업들의...",
-          "src": "핀포인트뉴스",
-          "date": "12/23",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517442",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517442_501491_4911_v150.jpg"
         }
       ]
     },
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "내년 AI 서버 성장률 전망치 또 하향…美 규제·공급난 '겹악재'",
+          "desc": "실제 엔비디아는 지난달 델과 수퍼마이크로 등 서버 제조 협력사에 말레이시아·싱가포르·태국... AI 서버 시장의 성장률 하향 조정은 삼성전자와 SK하이닉스 등 국내 메모리 반도체 기업의 중장기 실적에도 영향을...",
+          "src": "아주경제",
+          "date": "12/24",
+          "url": "https://www.ajunews.com/view/20261224191114164",
+          "img": "https://image.ajunews.com/content/image/2026/12/24/20261224191416825718.jpg"
+        },
+        {
+          "title": "[뉴스락 특별기획] 한국판 IRA 공개 임박...기업 발길 돌릴까",
+          "desc": "삼성전자와 SK하이닉스가 올해 집행하는 반도체 설비투자만 120조원대에 달한다. 삼성전자는 지난 16일... 로봇부품 등이 어디까지 포함되느냐에 따라 중소·중견 협력사의 수혜 여부가 갈리기 때문이다. 김 교수는...",
+          "src": "newslock",
+          "date": "12/24",
+          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143374",
+          "img": "https://cdn.newslock.co.kr/news/thumbnail/202612/143374_130203_1639_v150.jpg"
+        },
+        {
           "title": "LG전자, 中 디스플레이 HKC에 '최우수 공급업체상' 수여…\"품질 문제 적...",
           "desc": "LG전자의 올해 패널 협력사 5곳을 대상으로 한 종합평가에서 1위를 차지하며 처음으로 상을 받았다.... HKC는 LG전자 외에 삼성전자와 일본 소니, 중국 하이센스·TCL·샤오미 등 글로벌 TV 제조사를 고객사로 두고...",
           "src": "더구루",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "12/24",
           "url": "https://www.businessplus.kr/news/articleView.html?idxno=122055",
           "img": "https://cdn.businessplus.kr/news/thumbnail/202612/122055_124997_2033_v150.jpg"
-        },
-        {
-          "title": "[제조업 AX 전환] 공장서 검증한 AI, 새 수익원으로…제조기술 파는 기업...",
-          "desc": "24일 업계에 따르면 삼성전자와 포스코그룹, HD한국조선해양 등 주요 제조기업은 생산공정 전반에 AI를... 대기업의 생산공정이 고도화되더라도 소재·부품 협력사의 데이터와 품질관리 역량이 뒷받침되지 않으면...",
-          "src": "thetracker",
-          "date": "12/24",
-          "url": "https://thetracker.co.kr/View.aspx?No=4371972",
-          "img": "https://cdn.coenworks.com/Files/478/News/202612/8664_20261223152146194.jpg"
-        },
-        {
-          "title": "메모리 넘보는 TSMC…삼성·SK도 '메모리 파운드리'로 맞설까",
-          "desc": "핵심 협력사가 경쟁자로 부상할 수 있는 셈이다. 삼성전자도 메모리와 연산 칩을 수직으로 결합하는 기술... 반도체, 부품을 넘어 주인공으로'라는 보고서에서 국내 메모리 기업들이 시장 주도권을 유지하기 위한...",
-          "src": "news",
-          "date": "12/24",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451158",
-          "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451158_365689_112_v150.jpg"
         }
       ]
     },
@@ -221,45 +221,45 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "양경수 “AI 시대 ‘노동자 몫’ 찾으려면 사회적 교섭이 유리”",
-          "desc": "무엇보다 인공지능(AI) 도입으로 생산성이 높아지는 동시에 일자리가 위협받는 전환기에 민주노총이 “내... 가령 국내 제조업 숙련노동자들이 오랜 경험으로 쌓은 기술인 ‘암묵지’를 피지컬 인공지능 개발에 활용할 때...",
-          "src": "한겨레",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/028/0002838446?sid=102",
-          "img": "https://flexible.img.hani.co.kr/flexible/normal/640/412/imgdb/original/2026/1224/20261224502952.webp"
+          "title": "오수정 용인특례시의원, 인공지능 기본 조례로 시민 권익 보호 나서",
+          "desc": "기술의 도입과 활용에만 집중할 것이 아니라, 그 과정에서 발생할 수 있는 시민의 권익 침해와 사회적 불평등에도 선제적으로 대응해야 한다\"고 강조했다. 한편 오 의원은 의원연구단체 '용인특례시 지방의회 AI 연구모임...",
+          "src": "newstown",
+          "date": "12/25",
+          "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726749",
+          "img": "https://cdn.newstown.co.kr/news/thumbnail/202612/726749_683709_2319_v150.jpg"
         },
         {
-          "title": "제번스의 역설·포고·ECC [This Week 경제용어]",
-          "desc": "증기기관을 도입하는 공장이 급증하며 영국 전체 석탄 소비량은 늘었다. 최근 인공지능(AI) 산업에서... 성질을 활용한 공개키 암호 기술이다. 영어 ‘Elliptic Curve Cryptography’의 약자다. 자신만 보관하는 개인키와...",
-          "src": "매일경제",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/024/0000110582?sid=102",
-          "img": "https://wimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.45c5f6da989c43dd8bc7b25cdcfb91e4_R.jpg"
+          "title": "“국가시험 AI커닝 의심 8901명”… 관세사 수석 수사",
+          "desc": "24일 국회 등에 따르면 고용노동부는 최근 더불어민주당 ‘AI 활용 부정시험 근절 대책 특별위원회’에 이... 시험 유형별로 보면 기사·기능사 등 국가기술자격 합격자가 8125명으로 가장 많다. 세무사·관세사·노무사...",
+          "src": "동아일보",
+          "date": "12/25",
+          "url": "https://n.news.naver.com/mnews/article/020/0003772476?sid=102",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135265379.1.jpg"
         },
         {
-          "title": "성신여대 김준영 교수팀, '로봇 친화 건축물 설계 원칙·지침' KOROS 단체...",
-          "desc": "(하드웨어·AI·소프트웨어·로봇 응용 분과)의 기술 검토를 통과했다. 새 표준은 로봇이 건물 내부에서... 이에 따라 건축주와 설계사, 로봇 기업은 공통의 기준을 바탕으로 건축 기획 단계부터 로봇 도입을 체계적으로...",
-          "src": "beyondpost",
-          "date": "12/24",
-          "url": "http://www.beyondpost.co.kr/view.php?ud=20261224174521245092e75d13a3_30",
-          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026122417463607372092e75d13a349254178125.jpg&nmt=30"
+          "title": "메타 스마트안경 규제, 한국·영국·독일까지 번졌다…녹화 표시등 의무...",
+          "desc": "정책을 도입하는 중이다.노르웨이 정부는 선별한 공공장소에서 AI 안경 사용을 한시적으로 금지하는 방안을... 마크 저커버그 메타 최고경영자는 안경 같은 웨어러블이 결국 스마트폰을 대체해 사람들이 기술과...",
+          "src": "wikitree",
+          "date": "12/25",
+          "url": "https://www.wikitree.co.kr/articles/1186279",
+          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/25/img_20261225010814_73a2ea50.jpeg"
         },
         {
-          "title": "[건설소식] 대우건설·한화 건설부문·DL이앤씨·GS건설·현대건설",
-          "desc": "협약에 따라 공공부지와 유휴부지를 활용한 신재생에너지 사업 후보지를 발굴하고 사업성을 검토하는... 공간 설계와 디자인, 로보틱스·인공지능(AI) 기술, 라이프케어와 전문 컨시어지 서비스를 결합해 주거 환경과...",
-          "src": "sports",
-          "date": "12/24",
-          "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945895",
-          "img": "https://cdn.sports.hankooki.com/news/thumbnail/202612/6945895_1225170_296_v150.jpg"
+          "title": "조폐공사, 화폐 제조 기술·AI 결합해 해외 위조상품 원천 차단",
+          "desc": "보안기술이 집약됐다. 특히 AI 기반 디지털 워터마크와 색변환기술 등 최첨단 위조방지 기술이 적용돼 복제... 근거로 활용된다. 첫 적용 기업으로 이름을 올린 ㈜그레인온 측은 이번 도입이 해외 시장 공략의 든든한 우군이...",
+          "src": "ccnnews",
+          "date": "12/25",
+          "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=420078",
+          "img": "http://www.ccnnews.co.kr/news/thumbnail/202612/420078_526646_3232_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날개",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696429?sid=101",
-      "img": "https://wimg.sedaily.com/news/cms/2026/12/24/news-a.v1.20261224.c26b8b18e1664759ad5350ade97cf9cc_T1.png"
+      "title": "[외신 픽] 삼성전자, 인도 수출기지 확대 가능성 열어둬…대규모 증설은...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612250110376472d0a8833aad_23",
+      "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612250113128925d0a8833aad1230188205_0.png&nmt=23"
     },
     {
       "title": "(CES 2027 미리보기)②화면 키우고 가사노동 줄이고…한중 ‘에이전틱 A...",
@@ -272,14 +272,14 @@ window.NEWS_DATA = {
       "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
     },
     {
+      "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
+      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517874_501859_4738_v150.jpg"
+    },
+    {
       "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
       "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
       "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
-    },
-    {
-      "title": "[밀물썰물] 테슬라 FSD",
-      "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-      "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
     },
     {
       "title": "외국인 매도 전환에도 코스피 5300 회복 시도",
