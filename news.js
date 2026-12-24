@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.24 (목) 09:25",
+  "updatedAt": "2026.12.24 (목) 17:54",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
+          "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날개",
+          "desc": "내 가전·반도체 공장에서도 로봇을 활용하는 데 날개를 달게 됐기 때문이다. 삼성전자는 자체 개발한 휴머노이드를 출시해 제조 현장에 단계적으로 도입, 2030년까지 국내외 생산 시설을 인공지능(AI) 기술과 로봇을...",
+          "src": "서울경제",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/011/0004696429?sid=101",
+          "img": "https://wimg.sedaily.com/news/cms/2026/12/24/news-a.v1.20261224.c26b8b18e1664759ad5350ade97cf9cc_T1.png"
+        },
+        {
+          "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
+          "desc": "시가총액 상위 종목에서는 삼성전자가 전 거래일보다 1.60% 오른 18만3700원에 마감했다. SK하이닉스는 0.08... 내년 1월 열리는 세계 최대 가전·정보기술 전시회 CES 2027을 앞두고 피지컬 인공지능(AI) 기술에 대한...",
+          "src": "디지털데일리",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/138/0002253322?sid=101",
+          "img": ""
+        },
+        {
+          "title": "(CES 2027 미리보기)②화면 키우고 가사노동 줄이고…한중 ‘에이전틱 A...",
+          "desc": "삼성전자의 세탁건조기 ‘비스포크 AI 콤보’는 빨랫감의 무게와 오염도 등에 따라 세탁과 건조 방식을 조절합니다. TCL은 이번 CES에 물의 양과 온도, 세제 투입량을 자동으로 조절하는 세탁기 ‘AI 슈퍼드럼 P9...",
+          "src": "newstomato",
+          "date": "12/24",
+          "url": "http://www.newstomato.com/ReadNews.aspx?no=1325353&inflow=N",
+          "img": "https://image.newstomato.com/newsimg/2026/12/24/1325353/attach.jpg?v=202612241558"
+        },
+        {
           "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
-          "desc": "전문 상담을 통해 고객의 예산과 주거 환경에 맞는 가전제품을 안내하며, 삼성전자와 LG전자 등 여러 브랜드의 제품을 비교할 수 있도록 했다. 특히 대상 고객에게는 입주·웨딩 제휴 혜택과 그랜드 오픈 행사 혜택을...",
+          "desc": "행사에는 삼성전자 세일 페스타(삼세페), LG전자 엘라쇼, 하이마트 오픈런 등 연초 가전 할인 행사가 함께 진행된다. 포항과 경주 지역 소비자를 대상으로 TV, 냉장고, 김치냉장고, 세탁기, 건조기, 에어컨, 로봇청소기 등...",
           "src": "gosiweek",
           "date": "12/24",
           "url": "https://www.gosiweek.com/article/1065574358078660",
           "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
-        },
-        {
-          "title": "'1290조' 역대급 전망에 들썩…개미들 다시 몰려드는 종목 [피지컬AI 증...",
-          "desc": "내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'을 앞두고 증시에서도 관련 기업의 주가가 들썩이고... 고성능 메모리에선 삼성전자와 SK하이닉스 채택 비중이 높다. 대규모 슬롯을 꽂을 수 있는 데이터센터와 달리...",
-          "src": "한국경제",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/015/0005369300?sid=101",
-          "img": ""
-        },
-        {
-          "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
-          "desc": "특히 삼성전자 세일 페스타(삼세페), LG전자 엘라쇼, 하이마트 오픈런 등 연초 대표 가전 할인 행사가... 에어컨, 로봇청소기 등 주요 인기 가전제품을 대상으로 특별 할인 행사를 마련했다. 대표 행사 상품으로는 LG...",
-          "src": "ksilbo",
-          "date": "12/24",
-          "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
-          "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
-        },
-        {
-          "title": "[경제인사이드] CES 2027 '피지컬 AI' 양산·수익성 검증대에 오르다",
-          "desc": "로봇과 자율주행차는 물론 가전·디스플레이·오디오·PC까지 일상과 산업 현장의 접점에서 작동하는 해법이 전면에 나선다. 삼성전자와 LG전자가 개막 전후로 단독 행사와 신제품을 내세워 주도권을 다투고...",
-          "src": "newscj",
-          "date": "12/24",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3459935",
-          "img": "https://cdn.newscj.com/news/thumbnail/202612/3459935_3592017_120_v150.jpg"
         }
       ]
     },
@@ -61,36 +61,36 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
+          "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
+          "desc": "다만 소비자들에게 KGM의 자동차를 사야 할 이유를 만들어주는 것과 현대차·기아의 자동차를 사지 않을 이유를 만들어주는 것은 다른 문제다. 내수 5만대라는 목표를 달성하려면 후자까지 필요하다. ◆성장하는...",
+          "src": "newsprime",
+          "date": "12/24",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
+          "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
+        },
+        {
+          "title": "[밀물썰물] 테슬라 FSD",
+          "desc": "그 와중에 애플은 기아에게 자동차 생산을 함께 하자고 타진하기도 했다. 10년 후, 2024년 애플은 결국... 현대차는 늦었다는 것을 인정하고 2년 후엔 따라잡겠다고 밝혔다. 국토교통부도 내년 3000대 실험 차량을 도시에...",
+          "src": "busan",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
+          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
+        },
+        {
+          "title": "외국인 매도 전환에도 코스피 5300 회복 시도",
+          "desc": "현대차와 기아 등 자동차 관련주들은 급등세에 가속도를 더하고 있습니다. 보안주에 외국인과 기관 매수세가 몰리면서 엔키화이트햇은 강세이고 체코 두코바이 원전 EU 승인후 원전관련 한텍도두자릿수로...",
+          "src": "biz",
+          "date": "12/24",
+          "url": "https://n.news.naver.com/mnews/article/374/0000551221?sid=101",
+          "img": "https://img.biz.sbs.co.kr/upload/2026/12/24/WFj1798080154340.jpg"
+        },
+        {
           "title": "국제유가 3%대 급락에 항공·화학주 웃나…정유주는 재고 부담",
           "desc": "현대차와 기아 등 자동차 기업은 미국과 유럽 시장에서 일본 업체들과 경쟁하고 있어 원·엔 환율의 변화도 무시하기 어렵다. 중국 위안화는 199.61원으로 0.08% 상승했다. 위안화 움직임은 중국과 교역하는 국내 기업들의...",
           "src": "핀포인트뉴스",
           "date": "12/23",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517442",
           "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517442_501491_4911_v150.jpg"
-        },
-        {
-          "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
-          "desc": "대한항공 등 항공사는 항공유와 달러 표시 비용 부담을 줄일 수 있고, 현대차와 기아 등 자동차 업체도 해외 부품 조달 비용 측면에서 유리해질 수 있다. 반면 원화 강세가 모든 수출기업에 호재인 것은 아니다....",
-          "src": "핀포인트뉴스",
-          "date": "12/23",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516953",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516953_501015_2111_v150.jpg"
-        },
-        {
-          "title": "[마감시황] 코스피, 기관 매수에 2.72% 상승...5290선 회복",
-          "desc": "현대차를 비롯해 현대모비스와 기아 등 자동차 관련주로 매수세가 확산했다. 방산주도 강세를 보였다. 한미 정상회담에서 국방비 확대 관련 언급이 나온 데다 한화에어로스페이스의 대규모 계약 소식이...",
-          "src": "hanyangeconomy",
-          "date": "12/21",
-          "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
-          "img": "https://cdn.hanyangeconomy.com/news/photo/202612/80266_200439_552.jpg"
-        },
-        {
-          "title": "하나은행, 현대차 우군 업고…해외 외화·결제 정조준",
-          "desc": "총 2조8820억원 규모의 지원 한도 가운데 절반에 육박하는 1조4300억원을 현대차·기아 등 자동차 산업에 배정하며 글로벌 외환·결제 수요를 정조준한 행보다. 하나은행과 무보가 체결한 수출 공급망 금융 협약은 총 7건...",
-          "src": "press9",
-          "date": "12/21",
-          "url": "https://www.press9.kr/news/articleView.html?idxno=90632",
-          "img": "https://cdn.press9.kr/news/photo/202612/90632_200659_951.png"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "LG전자, 中 디스플레이 HKC에 '최우수 공급업체상' 수여…\"품질 문제 적...",
+          "desc": "LG전자의 올해 패널 협력사 5곳을 대상으로 한 종합평가에서 1위를 차지하며 처음으로 상을 받았다.... HKC는 LG전자 외에 삼성전자와 일본 소니, 중국 하이센스·TCL·샤오미 등 글로벌 TV 제조사를 고객사로 두고...",
+          "src": "더구루",
+          "date": "12/24",
+          "url": "https://www.theguru.co.kr/news/article.html?no=111534",
+          "img": "https://www.theguru.co.kr/data/photos/20261252/art_1798095476236_60b7d8.jpg"
+        },
+        {
+          "title": "[뉴스+]삼성·LG·현대차, 로봇으로 맞붙는다…CES 2027 달굴 'K피지컬 A...",
+          "desc": "아틀라스가 부품 이동을 시연하고 있다. /사진=연합뉴스 삼성전자와 LG전자, 현대자동차그룹이 로봇... 류재철 LG전자 최고경영자(CEO)가 직접 연사로 나서 미디어와 협력사 관계자 1000여명을 대상으로 피지컬 AI 사업...",
+          "src": "비즈니스플러스",
+          "date": "12/24",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=122055",
+          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/122055_124997_2033_v150.jpg"
+        },
+        {
+          "title": "[제조업 AX 전환] 공장서 검증한 AI, 새 수익원으로…제조기술 파는 기업...",
+          "desc": "24일 업계에 따르면 삼성전자와 포스코그룹, HD한국조선해양 등 주요 제조기업은 생산공정 전반에 AI를... 대기업의 생산공정이 고도화되더라도 소재·부품 협력사의 데이터와 품질관리 역량이 뒷받침되지 않으면...",
+          "src": "thetracker",
+          "date": "12/24",
+          "url": "https://thetracker.co.kr/View.aspx?No=4371972",
+          "img": "https://cdn.coenworks.com/Files/478/News/202612/8664_20261223152146194.jpg"
+        },
+        {
           "title": "메모리 넘보는 TSMC…삼성·SK도 '메모리 파운드리'로 맞설까",
           "desc": "핵심 협력사가 경쟁자로 부상할 수 있는 셈이다. 삼성전자도 메모리와 연산 칩을 수직으로 결합하는 기술... 반도체, 부품을 넘어 주인공으로'라는 보고서에서 국내 메모리 기업들이 시장 주도권을 유지하기 위한...",
           "src": "news",
           "date": "12/24",
           "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451158",
           "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451158_365689_112_v150.jpg"
-        },
-        {
-          "title": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의",
-          "desc": "장비·부품으로 통제 범위를 확대하는 방안이 논의되고 있다. 아직 신규 통제가 확정된 것은 아니지만 향후... 아니라 삼성전자와 SK하이닉스의 중국 생산시설에 납품하는 국내 협력사들도 향후 통제 범위에 따라 영향을...",
-          "src": "아이뉴스24",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/031/0001086831?sid=105",
-          "img": "https://image.inews24.com/v1/cc394674ae3dbc.jpg"
-        },
-        {
-          "title": "한화솔루션 본사 압수수색…중소기업 기술 유용 의혹",
-          "desc": "한화엔엑스엠디는 태국 공장에서 방열부품을 생산해 지난 2023년 삼성전자에 납품했다. 씨지아이가 고소장을 낸 것은 2024년 말이다. 이후 경찰은 한화엔엑스엠디와 협력사 3곳을 먼저 들여다봤고 고소 접수 약 2년 만에...",
-          "src": "newslock",
-          "date": "12/23",
-          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143329",
-          "img": "https://cdn.newslock.co.kr/news/thumbnail/202612/143329_130165_3648_v150.jpg"
-        },
-        {
-          "title": "심상찮은 美 반도체 수출통제⋯ 삼성·SK 中 공장부터 소부장까지 ‘초...",
-          "desc": "다양한 부품과 소재가 들어가야 하고, 그 장비를 거래처(중국)에 못 넣으면 그 업체는 물론, 그 협력사까지 피해를 보게 된다”고 우려했다. 초대형 메모리 기업에 미칠 영향은 더 크다. 삼성전자와 SK하이닉스는 시안, 우시...",
-          "src": "브릿지경제",
-          "date": "12/23",
-          "url": "https://www.viva100.com/article/20261223500738",
-          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500369.png?v=20261224092602"
         }
       ]
     },
@@ -221,70 +221,70 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "반세기 정유 외길 넘어 14조 승부수… 에쓰오일 ‘석유화학’ 새 날개를...",
-          "desc": "반세기 동안 운영해 온 정유공장에도 AI 기술이 속속 도입되고 있다. 에쓰오일은 온산공장의 생산·설비·정비·검사·안전 등 기존 30여 개 시스템을 하나로 통합하고 AI를 활용해 설비의 이상 징후를 사전에 파악하고...",
-          "src": "munhwa",
+          "title": "양경수 “AI 시대 ‘노동자 몫’ 찾으려면 사회적 교섭이 유리”",
+          "desc": "무엇보다 인공지능(AI) 도입으로 생산성이 높아지는 동시에 일자리가 위협받는 전환기에 민주노총이 “내... 가령 국내 제조업 숙련노동자들이 오랜 경험으로 쌓은 기술인 ‘암묵지’를 피지컬 인공지능 개발에 활용할 때...",
+          "src": "한겨레",
           "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/021/0002842290?sid=101",
-          "img": "https://wimg.munhwa.com/news/cms/2026/12/24/news-p.v1.20261223.55f940bca5cf4c8ab18ac28ae920b6ee_R.jpg"
+          "url": "https://n.news.naver.com/mnews/article/028/0002838446?sid=102",
+          "img": "https://flexible.img.hani.co.kr/flexible/normal/640/412/imgdb/original/2026/1224/20261224502952.webp"
         },
         {
-          "title": "디지털엑스, AI 자동매매 참전…코인거래소 '에이전트 경쟁' 본격화",
-          "desc": "거래소들의 AI 활용 경쟁이 투자정보 제공을 넘어 거래 자동화 영역으로 확대되는 모습이다. 24일 업계에... 현재 가격과 등락률, 거래량은 물론 이동평균선, RSI, 볼린저밴드, 이동평균 수렴·확산지수(MACD) 등 기술적...",
-          "src": "이데일리",
+          "title": "제번스의 역설·포고·ECC [This Week 경제용어]",
+          "desc": "증기기관을 도입하는 공장이 급증하며 영국 전체 석탄 소비량은 늘었다. 최근 인공지능(AI) 산업에서... 성질을 활용한 공개키 암호 기술이다. 영어 ‘Elliptic Curve Cryptography’의 약자다. 자신만 보관하는 개인키와...",
+          "src": "매일경제",
           "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/018/0006430449?sid=101",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122401003030700317961.jpg"
+          "url": "https://n.news.naver.com/mnews/article/024/0000110582?sid=102",
+          "img": "https://wimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.45c5f6da989c43dd8bc7b25cdcfb91e4_R.jpg"
         },
         {
-          "title": "학교 불법촬영 3년새 3배…서울시교육청에 상시 감지체계 구축 촉구",
-          "desc": "화장실 불법촬영이 딥페이크 등 2차 성범죄로 번지는 데다 초소형 카메라와 인공지능(AI) 기기를 활용한 시험... 디지털 기술을 악용한 범죄가 학교 안팎에서 다양한 형태로 나타나면서 기존의 주기적인 점검만으로는...",
-          "src": "g-enews",
+          "title": "성신여대 김준영 교수팀, '로봇 친화 건축물 설계 원칙·지침' KOROS 단체...",
+          "desc": "(하드웨어·AI·소프트웨어·로봇 응용 분과)의 기술 검토를 통과했다. 새 표준은 로봇이 건물 내부에서... 이에 따라 건축주와 설계사, 로봇 기업은 공통의 기준을 바탕으로 건축 기획 단계부터 로봇 도입을 체계적으로...",
+          "src": "beyondpost",
           "date": "12/24",
-          "url": "https://www.g-enews.com/view.php?ud=2026122409170688920ae620e86_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=202612240920190694920ae620e8610625224987.jpg"
+          "url": "http://www.beyondpost.co.kr/view.php?ud=20261224174521245092e75d13a3_30",
+          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026122417463607372092e75d13a349254178125.jpg&nmt=30"
         },
         {
-          "title": "금융보안원, AI 시대 맞춰 금융보안 수준진단 고도화…자율보안 역량 강...",
-          "desc": "반영해 △신기술 대응 고도화 △진단 기준 차등화 △운영체계 확립 등 세 가지 방향으로 프레임워크를 개선한다. 우선 금융회사의 AI 활용 환경까지 진단 범위를 확대한다. AI를 악용한 사이버 공격에 대한 대응 역량을...",
-          "src": "dailysecu",
+          "title": "[건설소식] 대우건설·한화 건설부문·DL이앤씨·GS건설·현대건설",
+          "desc": "협약에 따라 공공부지와 유휴부지를 활용한 신재생에너지 사업 후보지를 발굴하고 사업성을 검토하는... 공간 설계와 디자인, 로보틱스·인공지능(AI) 기술, 라이프케어와 전문 컨시어지 서비스를 결합해 주거 환경과...",
+          "src": "sports",
           "date": "12/24",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210472",
-          "img": "https://cdn.dailysecu.com/news/photo/202612/210472_211606_2024.jpeg"
+          "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945895",
+          "img": "https://cdn.sports.hankooki.com/news/thumbnail/202612/6945895_1225170_296_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
+      "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날개",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696429?sid=101",
+      "img": "https://wimg.sedaily.com/news/cms/2026/12/24/news-a.v1.20261224.c26b8b18e1664759ad5350ade97cf9cc_T1.png"
+    },
+    {
+      "title": "(CES 2027 미리보기)②화면 키우고 가사노동 줄이고…한중 ‘에이전틱 A...",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325353&inflow=N",
+      "img": "https://image.newstomato.com/newsimg/2026/12/24/1325353/attach.jpg?v=202612241558"
+    },
+    {
       "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
       "url": "https://www.gosiweek.com/article/1065574358078660",
       "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
     },
     {
-      "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
-      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
-      "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
+      "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
+      "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
     },
     {
-      "title": "[경제인사이드] CES 2027 '피지컬 AI' 양산·수익성 검증대에 오르다",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3459935",
-      "img": "https://cdn.newscj.com/news/thumbnail/202612/3459935_3592017_120_v150.jpg"
+      "title": "[밀물썰물] 테슬라 FSD",
+      "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
+      "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
     },
     {
-      "title": "국제유가 3%대 급락에 항공·화학주 웃나…정유주는 재고 부담",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517442",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517442_501491_4911_v150.jpg"
-    },
-    {
-      "title": "원화 강세에 외국인 자금까지…삼성전자·SK하이닉스 웃을까?",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516953",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516953_501015_2111_v150.jpg"
-    },
-    {
-      "title": "[마감시황] 코스피, 기관 매수에 2.72% 상승...5290선 회복",
-      "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
-      "img": "https://cdn.hanyangeconomy.com/news/photo/202612/80266_200439_552.jpg"
+      "title": "외국인 매도 전환에도 코스피 5300 회복 시도",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551221?sid=101",
+      "img": "https://img.biz.sbs.co.kr/upload/2026/12/24/WFj1798080154340.jpg"
     }
   ]
 };
