@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.25 (금) 15:09",
+  "updatedAt": "2026.12.25 (금) 22:54",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시...",
-          "desc": "내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'을 앞두고 증시에서도 관련 기업의 주가가... CES에 참가하는 국내 대기업 중에서는 삼성전자가 자체 휴머노이드를 공개하고, LG전자는 이족 보행...",
-          "src": "한국경제",
+          "title": "설거지에 드릴까지…불붙은 로봇 '손끝' 경쟁",
+          "desc": "그래서 정교하면서도 오래 쓸 수 있는 손을 만드는 건 기술적으로 매우 어려운 문제입니다.] 다음 달 미국에서 열리는 세계 최대 가전·IT 전시회 CES에서는 삼성전자 등 국내 기업들도 로봇 손기술을 선보일 예정입니다....",
+          "src": "news",
           "date": "12/25",
-          "url": "https://n.news.naver.com/mnews/article/015/0005369757?sid=101",
-          "img": ""
+          "url": "https://n.news.naver.com/mnews/article/055/0001413173?sid=101",
+          "img": "https://img.sbs.co.kr/newimg/news/20261225/202253519_1280.jpg"
         },
         {
-          "title": "종무식 대신 연말 휴가… 재계, 재충전하며 새해 경영 채비",
-          "desc": "25일 연합뉴스에 따르면 삼성전자는 올해도 별도의 종무식을 열지 않는다. 지난달 정기 임원 인사와 조직... 연말 주요 경영 일정을 마무리한 만큼 내년 1월 6∼9일 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027...",
-          "src": "newscj",
+          "title": "[재계 이슈] 닛케이 “SK하이닉스, 日 미야기현에 후공정 공장 추진” |...",
+          "desc": "장남은 UAE 파병, 장녀는 구글 입사이재용 회장 두 자녀, 삼성 밖에서 경력이재용 삼성전자 회장의 두... 인증에는 미국 테네시 세탁기 공장에서 기술 검증(PoC) 중인 로봇 ‘LG 클로이드’의 데이터를 활용했다. 이...",
+          "src": "조선일보",
           "date": "12/25",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3460651",
-          "img": "https://cdn.newscj.com/news/thumbnail/202612/3460651_3593204_4049_v150.jpg"
+          "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800046.html",
+          "img": "https://economychosun.com/site/data/img_dir/2026/12/18/2026121800046_0.jpg"
         },
         {
           "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
@@ -82,7 +82,7 @@ window.NEWS_DATA = {
           "src": "newsprime",
           "date": "12/24",
           "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
-          "img": ""
+          "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
         },
         {
           "title": "[밀물썰물] 테슬라 FSD",
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
           "src": "busan",
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-          "img": ""
+          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
         }
       ]
     },
@@ -221,45 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI 확산 시 2035년 실질GDP 3.21% 증가…IT 고용은 ‘AI서비스 수입’이 ...",
-          "desc": "인공지능(AI)이 산업 전반에 확산되면 2035년 한국의 실질 국내총생산(GDP) 규모가 인공지능을 도입하지... 반면 인공지능 도입 속도가 빨라지고 기술적 활용 범위도 크게 넓어지는 ‘급진적 확산’ 시나리오에서는 6.94%에...",
-          "src": "한겨레",
+          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
+          "desc": "확보한 투자금은 공간지능 AI 기술 고도화와 서비스 상용화, 글로벌 고객 확보에 집중적으로 활용할 계획이다. 이후 2027년 해외시장 진출을 통해 고객 도입과 매출 성과를 확보하고, 이를 기반으로 하반기에는 Pre-A...",
+          "src": "한국경제",
           "date": "12/25",
-          "url": "https://n.news.naver.com/mnews/article/028/0002838564?sid=101",
-          "img": "https://flexible.img.hani.co.kr/flexible/normal/1000/563/imgdb/original/2026/1225/20261225501132.webp"
+          "url": "https://magazine.hankyung.com/job-joy/article/202612252640d",
+          "img": "https://img.hankyung.com/photo/202612/AD.46850048.1.jpg"
         },
         {
-          "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
-          "desc": "점에서 AI 산업의 성장과 함께 주목받고 있는 사업이다. 현대차그룹 역시 이 같은 사업 모델을 도입한다. HMG... 다만 당분간 AI 인프라 활용의 우선순위는 그룹 계열사들의 기술 경쟁력 강화에 맞춰질 것으로 보인다....",
-          "src": "news",
+          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
+          "desc": "리퀴드엑스는 액화 공기 에너지저장 기술인 LAES에 냉열 활용과 AI 제어를 결합하는 에너지 기술기업이다.... 성능과 도입 경제성을 검증할 계획이다. “초기에는 냉각설비에 제어 소프트웨어를 적용해 현장 데이터를...",
+          "src": "한국경제",
           "date": "12/25",
-          "url": "https://n.news.naver.com/mnews/article/648/0000053802?sid=101",
-          "img": "https://cdn.bizwatch.co.kr/news/photo/2026/07/08/1c36927ea7f2830f509cb03d7883660f.jpg"
+          "url": "https://magazine.hankyung.com/job-joy/article/202612252639d",
+          "img": "https://img.hankyung.com/photo/202612/AD.46850029.1.jpg"
         },
         {
-          "title": "AI 시대, 자영업의 생존과 경쟁력을 확보하기 위한 전략은?",
-          "desc": "예비창업자는 사업 준비 단계부터 AI의 활용 범위와 정보관리 기준을 마련하여 기술 도입에 따른 경영 위험을 줄일 필요가 있다. ◇온오프라인 연계를 통한 매장 경쟁력 강화 온라인 소비시장이 확대되면서 고객의 구매...",
-          "src": "m-economynews",
+          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
+          "desc": "드란비는 이미 존재하는 컴퓨팅 자원을 더 안정적이고 효율적으로 활용할 수 있도록 만드는 기업이 되고자 합니다. AI가 얼마나 빠르게 계산하는가뿐 아니라, 얼마나 안정적으로 실행되는가도 중요한 기술 경쟁력이...",
+          "src": "한국경제",
           "date": "12/25",
-          "url": "https://www.m-economynews.com/news/article.html?no=74632",
-          "img": "https://www.m-economynews.com/data/photos/20261251/art_17977487947076_e70d5c.jpg"
+          "url": "https://magazine.hankyung.com/job-joy/article/202612252637d",
+          "img": "https://img.hankyung.com/photo/202612/AD.46850013.1.jpg"
         },
         {
-          "title": "농식품부, 지능형 농기계 6,000대 보급 추진",
-          "desc": "AI 농업기계 도입 부담 낮춘다 첨단 농업기계의 현장 활용도를 높이기 위해 기술 개발과 함께 농업인의 초기 구입 부담을 줄이는 지원체계를 마련한다. 2027년부터 농업법인과 기업·선도농가 컨소시엄 등을 대상으로 AI...",
-          "src": "farmnmarket",
+          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
+          "desc": "“지난 10여년간 ‘3D프린터 하나만 들여놓으면 되겠네’라는 생각으로 치과의원에서 도입 시도가... R&D 활용전략과 연구개발계획서 작성법을 교육으로 배우고, 기술 개발 단계(TRL)와 사업화 단계를 구분해 계획을...",
+          "src": "한국경제",
           "date": "12/25",
-          "url": "https://www.farmnmarket.com/news/article.html?no=29220",
-          "img": "https://www.farmnmarket.com/data/design/logo/default_image_share_20200122102723.png"
+          "url": "https://magazine.hankyung.com/job-joy/article/202612252636d",
+          "img": "https://img.hankyung.com/photo/202612/AD.46850010.1.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "종무식 대신 연말 휴가… 재계, 재충전하며 새해 경영 채비",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3460651",
-      "img": "https://cdn.newscj.com/news/thumbnail/202612/3460651_3593204_4049_v150.jpg"
+      "title": "설거지에 드릴까지…불붙은 로봇 '손끝' 경쟁",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413173?sid=101",
+      "img": "https://img.sbs.co.kr/newimg/news/20261225/202253519_1280.jpg"
+    },
+    {
+      "title": "[재계 이슈] 닛케이 “SK하이닉스, 日 미야기현에 후공정 공장 추진” |...",
+      "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800046.html",
+      "img": "https://economychosun.com/site/data/img_dir/2026/12/18/2026121800046_0.jpg"
     },
     {
       "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
@@ -280,11 +285,6 @@ window.NEWS_DATA = {
       "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517874_501859_4738_v150.jpg"
-    },
-    {
-      "title": "HS효성 788억 투자 이어 유라코퍼레이션도 멕시코 내륙 산업단지 둘러봤...",
-      "url": "https://www.g-enews.com/view.php?ud=202610281445054271fbbec65dfb_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026102814485208047fbbec65dfb22210812861.jpg"
     }
   ]
 };
