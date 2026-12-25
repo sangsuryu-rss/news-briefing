@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.25 (금) 22:54",
+  "updatedAt": "2026.12.26 (토) 04:53",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
           "src": "busan",
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
+          "img": ""
         }
       ]
     },
@@ -186,7 +186,7 @@ window.NEWS_DATA = {
           "src": "전자신문",
           "date": "12/18",
           "url": "https://n.news.naver.com/mnews/article/030/0003498525?sid=102",
-          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.845fea31184545a683b77fe70aa7841c_P1.png"
+          "img": ""
         },
         {
           "title": "[한국단자 줌인]① 車 넘어 휴머노이드…글로벌 공급망 확대 승부수는",
@@ -221,36 +221,36 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
-          "desc": "확보한 투자금은 공간지능 AI 기술 고도화와 서비스 상용화, 글로벌 고객 확보에 집중적으로 활용할 계획이다. 이후 2027년 해외시장 진출을 통해 고객 도입과 매출 성과를 확보하고, 이를 기반으로 하반기에는 Pre-A...",
-          "src": "한국경제",
-          "date": "12/25",
-          "url": "https://magazine.hankyung.com/job-joy/article/202612252640d",
-          "img": "https://img.hankyung.com/photo/202612/AD.46850048.1.jpg"
+          "title": "“AI가 사이버전 성격 바꾼다”…미 국방부, 중국 겨냥 사이버 전략 발...",
+          "desc": "이상 징후를 찾아 실시간으로 대응하는 시스템을 도입하고 침입자를 속이는 기만 기술도 활용한다. 군사용 AI 모델과 데이터, 기반 시설을 탈취와 조작에서 보호하는 일도 과제로 꼽았다. 동맹 정책은 선별 지원에...",
+          "src": "디지털데일리",
+          "date": "12/26",
+          "url": "https://n.news.naver.com/mnews/article/138/0002253357?sid=105",
+          "img": "https://www.ddaily.co.kr/photos/2026/12/26/2026122604253099835_l.png"
         },
         {
-          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
-          "desc": "리퀴드엑스는 액화 공기 에너지저장 기술인 LAES에 냉열 활용과 AI 제어를 결합하는 에너지 기술기업이다.... 성능과 도입 경제성을 검증할 계획이다. “초기에는 냉각설비에 제어 소프트웨어를 적용해 현장 데이터를...",
-          "src": "한국경제",
-          "date": "12/25",
-          "url": "https://magazine.hankyung.com/job-joy/article/202612252639d",
-          "img": "https://img.hankyung.com/photo/202612/AD.46850029.1.jpg"
+          "title": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결",
+          "desc": "인공지능(AI) 안경이 대중화를 앞두고 각국에서 규제 장벽에 부딪히고 있다. 한국에선 최근 AI 안경을 활용한... 위한 기술을 도입하고 있다. AI 업계 관계자는 “AI 안경이 스마트폰처럼 대중화되기까지는 기술적 문제뿐...",
+          "src": "조선일보",
+          "date": "12/26",
+          "url": "https://n.news.naver.com/mnews/article/023/0004017606?sid=105",
+          "img": "https://www.chosun.com/resizer/v2/G44TIOLBMUYDCZTCGAYDOYJQHA.jpg?auth=0f87ea253f94713fbaecc7fec7159cdd9f5bd527bf894e5e5ffbea8575af88bc&width=1200&height=630&smart=true"
         },
         {
-          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
-          "desc": "드란비는 이미 존재하는 컴퓨팅 자원을 더 안정적이고 효율적으로 활용할 수 있도록 만드는 기업이 되고자 합니다. AI가 얼마나 빠르게 계산하는가뿐 아니라, 얼마나 안정적으로 실행되는가도 중요한 기술 경쟁력이...",
-          "src": "한국경제",
-          "date": "12/25",
-          "url": "https://magazine.hankyung.com/job-joy/article/202612252637d",
-          "img": "https://img.hankyung.com/photo/202612/AD.46850013.1.jpg"
+          "title": "[통신리뷰] LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시(12월4...",
+          "desc": "웹브라우저 기반 서비스 'Picknow'도 도입해 IVI 서비스 활용 범위를 넓혔다. 운전자 취향에 따라 보안체계가... 기억하는 AI 기술을 통해 고객의 일상을 더욱 편리하게 만들고자 하는 LG유플러스의 고객 중심 가치를 차...",
+          "src": "더구루",
+          "date": "12/26",
+          "url": "https://www.theguru.co.kr/news/article.html?no=111545",
+          "img": "https://www.theguru.co.kr/data/photos/20261252/art_17981173445274_7c83d1.jpg"
         },
         {
-          "title": "[2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대...",
-          "desc": "“지난 10여년간 ‘3D프린터 하나만 들여놓으면 되겠네’라는 생각으로 치과의원에서 도입 시도가... R&D 활용전략과 연구개발계획서 작성법을 교육으로 배우고, 기술 개발 단계(TRL)와 사업화 단계를 구분해 계획을...",
-          "src": "한국경제",
-          "date": "12/25",
-          "url": "https://magazine.hankyung.com/job-joy/article/202612252636d",
-          "img": "https://img.hankyung.com/photo/202612/AD.46850010.1.jpg"
+          "title": "['26 격랑] 세계로 뻗은 K-조선·방산…수출 넘어 현지화·미래 기술로",
+          "desc": "KAI는 미국 쉴드AI의 자율운용 소프트웨어 개발 플랫폼 '하이브마인드 엔터프라이즈'를 활용해 자체 AI... AI·무인체계 분야에서는 공동개발한 기술의 성능 검증을 거쳐 군의 도입과 수출로 이어질 수 있을지가 협력의...",
+          "src": "더팩트",
+          "date": "12/26",
+          "url": "https://n.news.naver.com/mnews/article/629/0000565398?sid=101",
+          "img": "https://img.tf.co.kr/article/home/2026/12/23/202648361798011967.jpg"
         }
       ]
     }
