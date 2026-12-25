@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.25 (금) 07:58",
+  "updatedAt": "2026.12.25 (금) 15:09",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, 베트남서 596L 냉장고 공개… 설날 대목 공략",
-          "desc": "삼성전자가 베트남 시장에 596L 차세대 4도어 냉장고 2종을 선보였다. 베트남 매체 SOHA는 12월 24일(현지시각)... 시장조사기관 GfK가 2025년 7월부터 올해 6월까지 집계한 자료를 보면 1500만 동(약 77만 원) 이상 가전제품...",
-          "src": "g-enews",
-          "date": "12/25",
-          "url": "https://www.g-enews.com/view.php?ud=2026122507254144798c1ed9d56c_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261225072934071168c1ed9d56c145186144.jpg"
-        },
-        {
-          "title": "\"'현대' 붙으면 다 오른다\"…한 달 새 79% 뛴 대반전 종목 [분석+]",
-          "desc": "최대 가전·정보기술(IT) 전시회 'CES 2027'을 앞두고 로봇과 자율주행 등 그룹의 신사업에 대한 기대가... 이재용 삼성전자 회장이 현대차의 최고급 전기 스포츠유틸리티차량(SUV)인 제네시스 GV90의 재계 총수 1호 고객이...",
+          "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시...",
+          "desc": "내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'을 앞두고 증시에서도 관련 기업의 주가가... CES에 참가하는 국내 대기업 중에서는 삼성전자가 자체 휴머노이드를 공개하고, LG전자는 이족 보행...",
           "src": "한국경제",
           "date": "12/25",
-          "url": "https://n.news.naver.com/mnews/article/015/0005369688?sid=101",
+          "url": "https://n.news.naver.com/mnews/article/015/0005369757?sid=101",
           "img": ""
         },
         {
-          "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
-          "desc": "행사에는 삼성전자 세일 페스타(삼세페), LG전자 엘라쇼, 하이마트 오픈런 등 연초 가전 할인 행사가 함께 진행된다. 포항과 경주 지역 소비자를 대상으로 TV, 냉장고, 김치냉장고, 세탁기, 건조기, 에어컨, 로봇청소기 등...",
-          "src": "gosiweek",
-          "date": "12/24",
-          "url": "https://www.gosiweek.com/article/1065574358078660",
-          "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
+          "title": "종무식 대신 연말 휴가… 재계, 재충전하며 새해 경영 채비",
+          "desc": "25일 연합뉴스에 따르면 삼성전자는 올해도 별도의 종무식을 열지 않는다. 지난달 정기 임원 인사와 조직... 연말 주요 경영 일정을 마무리한 만큼 내년 1월 6∼9일 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027...",
+          "src": "newscj",
+          "date": "12/25",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3460651",
+          "img": "https://cdn.newscj.com/news/thumbnail/202612/3460651_3593204_4049_v150.jpg"
         },
         {
-          "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
-          "desc": "특히 삼성전자 세일 페스타(삼세페), LG전자 엘라쇼, 하이마트 오픈런 등 연초 대표 가전 할인 행사가... 에어컨, 로봇청소기 등 주요 인기 가전제품을 대상으로 특별 할인 행사를 마련했다. 대표 행사 상품으로는 LG...",
-          "src": "ksilbo",
-          "date": "12/24",
-          "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
-          "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
+          "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
+          "desc": "국내 가전 '양강' 삼성전자와 LG전자가 다음 달 열리는 세계 최대 IT·가전 전시회 'CES 2027'에서 로봇... 일체형 세탁건조기 '비스포크 AI 콤보'에는 AI로 세탁·건조가 까다로운 고급 소재와 기능성 의류를 관리하는...",
+          "src": "wolyo",
+          "date": "12/25",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322632",
+          "img": "https://cdn.wolyo.co.kr/news/photo/202612/322632_233052_3522.png"
+        },
+        {
+          "title": "[2026 전자·반도체업계 결산] 호황과 고전 사이…2027년 AI 수익화 승부",
+          "desc": "로봇청소기 시장에서는 AI 기반 사물 인식과 보안 기능을 앞세워 중국 업체와의 차별화를 꾀하고 있다. 삼성전자는 투명한 액체까지 인식하는 기술과 자체 보안 솔루션 '녹스(Knox)'를 적용했으며 LG전자는 홈봇 '로니...",
+          "src": "F투데이",
+          "date": "12/25",
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372824",
+          "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372824_383526_4616_v150.jpg"
         }
       ]
     },
@@ -82,7 +82,7 @@ window.NEWS_DATA = {
           "src": "newsprime",
           "date": "12/24",
           "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
-          "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
+          "img": ""
         },
         {
           "title": "[밀물썰물] 테슬라 FSD",
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
           "src": "busan",
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
+          "img": ""
         }
       ]
     },
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "[청년발언대] 반도체 공급 전쟁의 숨은 승부처…'설비 이상탐지'",
+          "desc": "나아가 부품의 잔존 수명을 예측하는 '예지보전'으로 기술이 발전하고 있다. ◆ 2030년 '자율 공장' 내건 반도체 업계 국내 반도체 업계는 이 기술을 공장 운영 전반으로 넓히고 있다. 삼성전자와 SK하이닉스는 모두...",
+          "src": "유스경제",
+          "date": "12/25",
+          "url": "https://www.youthdaily.co.kr/news/article.html?no=231621",
+          "img": "https://www.youthdaily.co.kr/data/photos/20261252/art_17980787516271_01c42b.jpg"
+        },
+        {
           "title": "내년 AI 서버 성장률 전망치 또 하향…美 규제·공급난 '겹악재'",
           "desc": "실제 엔비디아는 지난달 델과 수퍼마이크로 등 서버 제조 협력사에 말레이시아·싱가포르·태국... AI 서버 시장의 성장률 하향 조정은 삼성전자와 SK하이닉스 등 국내 메모리 반도체 기업의 중장기 실적에도 영향을...",
           "src": "아주경제",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/24",
           "url": "https://www.theguru.co.kr/news/article.html?no=111534",
           "img": "https://www.theguru.co.kr/data/photos/20261252/art_1798095476236_60b7d8.jpg"
-        },
-        {
-          "title": "[뉴스+]삼성·LG·현대차, 로봇으로 맞붙는다…CES 2027 달굴 'K피지컬 A...",
-          "desc": "아틀라스가 부품 이동을 시연하고 있다. /사진=연합뉴스 삼성전자와 LG전자, 현대자동차그룹이 로봇... 류재철 LG전자 최고경영자(CEO)가 직접 연사로 나서 미디어와 협력사 관계자 1000여명을 대상으로 피지컬 AI 사업...",
-          "src": "비즈니스플러스",
-          "date": "12/24",
-          "url": "https://www.businessplus.kr/news/articleView.html?idxno=122055",
-          "img": "https://cdn.businessplus.kr/news/thumbnail/202612/122055_124997_2033_v150.jpg"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[로봇 온사이트] '상용화' 시작된 휴머노이드, 2027년 경쟁 본격화",
-          "desc": "초기에는 부품 분류 등 안전성과 효과가 검증된 공정부터 도입하고, 2030년 이후 조립 공정까지 확대한다는... 반복적으로 활용될 수 있는 제품을 만들고 수익성을 확보해야 한다. 미국 기업들은 AI와 로봇 기술의...",
-          "src": "더구루",
+          "title": "AI 확산 시 2035년 실질GDP 3.21% 증가…IT 고용은 ‘AI서비스 수입’이 ...",
+          "desc": "인공지능(AI)이 산업 전반에 확산되면 2035년 한국의 실질 국내총생산(GDP) 규모가 인공지능을 도입하지... 반면 인공지능 도입 속도가 빨라지고 기술적 활용 범위도 크게 넓어지는 ‘급진적 확산’ 시나리오에서는 6.94%에...",
+          "src": "한겨레",
           "date": "12/25",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111543",
-          "img": "https://www.theguru.co.kr/data/photos/20261252/art_17981157201912_2c50d7.jpg"
+          "url": "https://n.news.naver.com/mnews/article/028/0002838564?sid=101",
+          "img": "https://flexible.img.hani.co.kr/flexible/normal/1000/563/imgdb/original/2026/1225/20261225501132.webp"
         },
         {
-          "title": "'김택진 원톱' 엔씨·'강대현 시대' 넥슨…게임업계 새판 짜기",
-          "desc": "이에 김택진 창업자는 창사 27년 만에 공동대표 체제를 도입, 전문경영인과 역할을 나눴다. 김 대표는 게임... 약화와 AI 기술 변화, 새로운 IP 확보 경쟁 등 후속 역할의 중요성을 강조했다. 넥슨도 내년 3월 수장이...",
-          "src": "weekly",
+          "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
+          "desc": "점에서 AI 산업의 성장과 함께 주목받고 있는 사업이다. 현대차그룹 역시 이 같은 사업 모델을 도입한다. HMG... 다만 당분간 AI 인프라 활용의 우선순위는 그룹 계열사들의 기술 경쟁력 강화에 맞춰질 것으로 보인다....",
+          "src": "news",
           "date": "12/25",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199579",
-          "img": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7199579_259956_5615_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/648/0000053802?sid=101",
+          "img": "https://cdn.bizwatch.co.kr/news/photo/2026/07/08/1c36927ea7f2830f509cb03d7883660f.jpg"
         },
         {
-          "title": "AI 투자 급락은 성장 둔화 공포…\"데이터센터 수요가 공급 크게 웃돌아...",
-          "desc": "AI 투자 관련 주식의 급락은 기술주 강세장 속 성장 둔화 공포에서 비롯됐으며, 데이터센터 수요가 공급을... 기업들이 AI 활용 사례를 실제로 도입하고 매출과 투자수익을 확인하는 과정도 필요하다고 했다. 아이브스는...",
-          "src": "tokenpost",
+          "title": "AI 시대, 자영업의 생존과 경쟁력을 확보하기 위한 전략은?",
+          "desc": "예비창업자는 사업 준비 단계부터 AI의 활용 범위와 정보관리 기준을 마련하여 기술 도입에 따른 경영 위험을 줄일 필요가 있다. ◇온오프라인 연계를 통한 매장 경쟁력 강화 온라인 소비시장이 확대되면서 고객의 구매...",
+          "src": "m-economynews",
           "date": "12/25",
-          "url": "https://www.tokenpost.kr/news/cryptocurrency/460188",
-          "img": ""
+          "url": "https://www.m-economynews.com/news/article.html?no=74632",
+          "img": "https://www.m-economynews.com/data/photos/20261251/art_17977487947076_e70d5c.jpg"
         },
         {
-          "title": "나스닥100 편입 후 급락 딛고 반등…앤트로픽의 질주 어디까지",
-          "desc": "기업들이 업무 자동화와 소프트웨어 개발에 AI를 적극적으로 도입하면서 고성능 모델을 제공하는 업체의 사업 기회가 커지고 있다. 클로드가 개발자와 기업 고객을 중심으로 활용도를 높이면 구독료와 기업용 서비스...",
-          "src": "핀포인트뉴스",
+          "title": "농식품부, 지능형 농기계 6,000대 보급 추진",
+          "desc": "AI 농업기계 도입 부담 낮춘다 첨단 농업기계의 현장 활용도를 높이기 위해 기술 개발과 함께 농업인의 초기 구입 부담을 줄이는 지원체계를 마련한다. 2027년부터 농업법인과 기업·선도농가 컨소시엄 등을 대상으로 AI...",
+          "src": "farmnmarket",
           "date": "12/25",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517877",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517877_501862_1036_v150.jpg"
+          "url": "https://www.farmnmarket.com/news/article.html?no=29220",
+          "img": "https://www.farmnmarket.com/data/design/logo/default_image_share_20200122102723.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, 베트남서 596L 냉장고 공개… 설날 대목 공략",
-      "url": "https://www.g-enews.com/view.php?ud=2026122507254144798c1ed9d56c_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261225072934071168c1ed9d56c145186144.jpg"
+      "title": "종무식 대신 연말 휴가… 재계, 재충전하며 새해 경영 채비",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3460651",
+      "img": "https://cdn.newscj.com/news/thumbnail/202612/3460651_3593204_4049_v150.jpg"
     },
     {
-      "title": "포항 롯데하이마트 오광장점, 2027년 1월 1일 그랜드 오픈…새해 첫 대규...",
-      "url": "https://www.gosiweek.com/article/1065574358078660",
-      "img": "https://www.gosiweek.com/news/data/2026/12/23/p1065574358078660_352_thum.png"
+      "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322632",
+      "img": "https://cdn.wolyo.co.kr/news/photo/202612/322632_233052_3522.png"
     },
     {
-      "title": "롯데하이마트 오광장점, 1월 1일 오픈… 입주·혼수가전 특별 할인",
-      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076009",
-      "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076009_653466_5112.png"
+      "title": "[2026 전자·반도체업계 결산] 호황과 고전 사이…2027년 AI 수익화 승부",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372824",
+      "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372824_383526_4616_v150.jpg"
     },
     {
       "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
@@ -282,9 +282,9 @@ window.NEWS_DATA = {
       "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517874_501859_4738_v150.jpg"
     },
     {
-      "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
-      "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
+      "title": "HS효성 788억 투자 이어 유라코퍼레이션도 멕시코 내륙 산업단지 둘러봤...",
+      "url": "https://www.g-enews.com/view.php?ud=202610281445054271fbbec65dfb_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026102814485208047fbbec65dfb22210812861.jpg"
     }
   ]
 };
