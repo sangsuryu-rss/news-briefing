@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.27 (일) 03:53",
+  "updatedAt": "2026.12.27 (일) 08:41",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,6 +21,14 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
+          "title": "삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환",
+          "desc": "경영진에 대한 출석 요구까지 이뤄지면서 인도 가전사업의 통상 및 세무 불확실성이 커지고 있다. 24일 로이터는 인도 세입정보국이 삼성전자 서남아시아 사업을 총괄하는 박종범 사장과 주요 임원들에게 이달 초 소환을...",
+          "src": "jemin",
+          "date": "12/27",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855410",
+          "img": "https://cdn.jemin.com/news/thumbnail/202612/855410_443379_3812_v150.jpg"
+        },
+        {
           "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
           "desc": "삼성전자서비스는 제트봇 등 일부 로봇청소기의 충전대 주변에 좌우 각각 0.5m, 앞쪽 1m 이상 장애물이 없는 공간을 두도록 안내한다. 같은 안내에서는 충전대 앞에 사람이나 장애물이 있으면 적외선 신호가 반사돼...",
           "src": "vegannews",
@@ -35,14 +43,6 @@ window.NEWS_DATA = {
           "date": "12/26",
           "url": "https://www.vegannews.co.kr/news/article.html?no=430973",
           "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982924985209.jpg"
-        },
-        {
-          "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대",
-          "desc": "반도체·AI·로봇·가전·부동산 서비스주 등이 약세를 보인 반면, 희토류... 24일 삼성전자는 전일 대비 2900원(1.60%) 오른 18만3700원, SK하이닉스는 1000원(0.08%) 상승한...",
-          "src": "breaknews",
-          "date": "12/26",
-          "url": "http://www.breaknews.com/1264233",
-          "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122638018441.jpg"
         },
         {
           "title": "1월의 라이프스타일 뉴스",
@@ -221,41 +221,46 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새...",
-          "desc": "규모…AI 활용 후보물질 발굴, 민간 투자와 글로벌 기술이전 연결을\"  국회미래연구원은 글로벌 신약 개발... 보고서에 따르면 아스트라제네카는 AI 디지털 솔루션을 50개 이상 도입해 생산성을 56% 높이고 신제품...",
-          "src": "issuenbiz",
+          "title": "AI 에이전트 비용 절감 경쟁…솔트룩스·코난테크놀로지 매수 쏟아질까",
+          "desc": "중국 AI 기업 문샷AI의 사례가 이를 보여준다. 회사는 '키미 K2.5'를 활용하는 서비스의 월간 활성 이용자가... 코난테크놀로지 역시 검색과 언어처리 기술을 바탕으로 기업·공공기관의 AI 도입 확대에 따른 수요를 기대할 수...",
+          "src": "핀포인트뉴스",
           "date": "12/27",
-          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83036",
-          "img": "https://cdn.issuenbiz.com/news/thumbnail/202612/83036_83752_5954_v150.jpg"
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518051",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/518051_502001_361_v150.jpg"
         },
         {
-          "title": "콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모...",
-          "desc": "인공지능(AI)을 활용한 게임 개발 역량을 강화하고 실제 글로벌 시장에 게임을 출시하는 교육과정을 도입한... 김성준 콘진원 게임신기술본부장은 \"앞으로 게임 개발자의 경쟁력은 인공지능(AI)을 얼마나 잘 다루느냐를...",
-          "src": "econovill",
+          "title": "[비즈 인사이트] 'AX' 외친 삼성, 1년의 성적표…이재용 새해 화두는 'A...",
+          "desc": "공식 도입했다. 임직원들이 업무별 목적에 맞는 AI를 활용할 수 있도록 선택지를 넓힌 것이다. 이는 AI를 일부 개발자나 특정 부서의 기술로 한정하지 않고 조직 전반의 업무 방식에 접목하려는 시도로 볼 수 있다....",
+          "src": "moneystorm",
           "date": "12/27",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=761527",
-          "img": "https://cdn.econovill.com/news/thumbnail/202612/761527_740678_3521_v150.jpg"
+          "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10050",
+          "img": "https://cdn.moneystorm.kr/news/photo/202612/10050_10179_2527.jpg"
         },
         {
-          "title": "‘2026 숲(SOOP) 스트리머 대상’ 빛낸 별 ‘봉준’… 25만 시청자 운집...",
-          "desc": "올해 처음 도입된 단일 통합 대상과 콘텐츠 대상을 동시에 거머쥐며 2관왕에 올랐고, 신설된 최우수 부문... 숲은 앞으로 온라인 환경에서는 AI ‘쌀사’를, 오프라인 현장에서는 휴머노이드 로봇 ‘수퍼스’를 활용해...",
-          "src": "osen",
+          "title": "미국 수출 통제 '5번째 도미노'…대만 대형 ODM 독주·중국 AI 고립 심화",
+          "desc": "많이 활용하고 최첨단 학습을 더 적은 자원으로 수행할 방법을 계속 찾을 전망이다. 카운터포인트리서치 보고서는 각자 칩, 소프트웨어, 모델을 갖춘 미국 AI 스택과 중국 AI 스택으로 나뉘는 분열이 한층 강화되고...",
+          "src": "financialpost",
           "date": "12/27",
-          "url": "https://n.news.naver.com/mnews/article/109/0005658437?sid=105",
-          "img": "http://file.osen.co.kr/article_thumb/2026/12/26/202612262349775882_6b2fdf0ddf04d_300x.jpg"
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308920",
+          "img": "https://cdn.financialpost.co.kr/news/photo/202612/308920_419499_490.jpg"
         },
         {
-          "title": "글로벌 AI 신약개발 시장 연 30% 성장…韓 바이오 기회",
-          "desc": "이르기까지 AI 기술을 적극적으로 활용해야 한다는 제언이 나왔다. 26일 국회미래연구원의 'AI 기반... 아스트라제네카는 50개 이상의 AI 디지털 솔루션을 도입해 생산성을 56% 높이고 신제품 출시 기간을 67% 단축했다....",
-          "src": "kjdaily",
+          "title": "KT·LG U+, 피클과 맞손…AI 서비스 고도화 지원",
+          "desc": "KT는 AI가 건 전화임을 수신자에게 미리 알리는 인증 체계 마련에 나서고 LG U+는 피클의 기술을 통화·쇼핑... 또 고객센터와 멤버십 기능을 통합한 애플리케이션(앱) 'U+ONE'을 활용한 AI 쇼핑 사업을 피클과 함께...",
+          "src": "g-enews",
           "date": "12/27",
-          "url": "http://www.kjdaily.com/article.php?aid=1798297657696371276",
-          "img": ""
+          "url": "https://www.g-enews.com/view.php?ud=2026122409570526213d7a510102_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261224140003048903d7a51010222114721494.jpg"
         }
       ]
     }
   ],
   "ranking": [
+    {
+      "title": "삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855410",
+      "img": "https://cdn.jemin.com/news/thumbnail/202612/855410_443379_3812_v150.jpg"
+    },
     {
       "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
       "url": "https://www.vegannews.co.kr/news/article.html?no=431084",
@@ -265,11 +270,6 @@ window.NEWS_DATA = {
       "title": "세탁망 망목 따라 달라지는 물길과 옷감 보호",
       "url": "https://www.vegannews.co.kr/news/article.html?no=430973",
       "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982924985209.jpg"
-    },
-    {
-      "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대",
-      "url": "http://www.breaknews.com/1264233",
-      "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122638018441.jpg"
     },
     {
       "title": "1월의 라이프스타일 뉴스",
