@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.26 (토) 14:58",
+  "updatedAt": "2026.12.26 (토) 22:13",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성 130인치·LG 116인치…초대형 TV 경쟁 가열",
-          "desc": "삼성전자와 LG전자도 초대형 제품군을 확대하면서 시장을 선점한 중국 업체들과 내년 본격적인 경쟁을... LG전자는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서...",
-          "src": "서울경제TV",
+          "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대",
+          "desc": "반도체·AI·로봇·가전·부동산 서비스주 등이 약세를 보인 반면, 희토류... 24일 삼성전자는 전일 대비 2900원(1.60%) 오른 18만3700원, SK하이닉스는 1000원(0.08%) 상승한...",
+          "src": "breaknews",
           "date": "12/26",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612260019",
-          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/26/sentv20261226000015.jpg"
+          "url": "http://www.breaknews.com/1264233",
+          "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122638018441.jpg"
         },
         {
-          "title": "AI 냉장고 띄우는 삼성전자…시험용 SW에 멈춰선 냉각 기능",
-          "desc": "TV나 세탁기와 달리 냉장고는 하루 24시간, 1년 365일 작동해야 한다. 명절을 앞두고 평소보다 많은 식재료를 구입한 가정은 제품 고장에 따른 불편뿐 아니라 식재료 변질에 따른 재산 피해에도 노출됐다. 삼성전자는...",
-          "src": "gpkorea",
+          "title": "“가루세제가 세탁기 세제함에 남아요”…물기·세제량 확인",
+          "desc": "세제함을 빼낸 뒤 본체 내부를 청소할 때는 세탁기 안쪽으로 호스를 이용해 물을 뿌리지 않는다. 삼성전자서비스는 감전·화재 위험을 들며 모델마다 분리 방법이 다를 수 있으므로 해당 제품의 사용설명서를 확인하도록...",
+          "src": "vegannews",
           "date": "12/26",
-          "url": "https://www.gpkorea.com/news/articleView.html?idxno=149845",
-          "img": "https://cdn.gpkorea.com/news/photo/202612/149845_319097_1611.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=430825",
+          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982749778968.jpg"
         },
         {
           "title": "1월의 라이프스타일 뉴스",
@@ -82,7 +82,7 @@ window.NEWS_DATA = {
           "src": "newsprime",
           "date": "12/24",
           "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
-          "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
+          "img": ""
         },
         {
           "title": "[밀물썰물] 테슬라 FSD",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되...",
+          "desc": "반면 기관은 대장주 삼성전자와 SK하이닉스를 중심으로 매수에 나섰다. 지난주 외국인·개미 주식... 아래 부품은 기존 자동차 협력사가 공급하는 구조라고 분석했다. 중국의 수출 규제는 변수다. 중국은 29일부터...",
+          "src": "한국경제",
+          "date": "12/26",
+          "url": "https://n.news.naver.com/mnews/article/015/0005369986?sid=101",
+          "img": "https://img.hankyung.com/photo/202612/99.33181049.1.jpg"
+        },
+        {
           "title": "애플의 절제된 AI 전략... LG이노텍·삼성전기에 미칠 영향은?",
           "desc": "공급업체와 협력사에 지급하는 대금도 가능한 한 늦춰 사업 운영에 필요한 자본을 줄이는 방식으로 현금... 애플의 제품 판매가 견조하게 유지되면 카메라 모듈을 공급하는 LG이노텍과 기판·전자부품을 공급하는 삼성전...",
           "src": "핀포인트뉴스",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/24",
           "url": "https://www.ajunews.com/view/20261224191114164",
           "img": "https://image.ajunews.com/content/image/2026/12/24/20261224191416825718.jpg"
-        },
-        {
-          "title": "[뉴스락 특별기획] 한국판 IRA 공개 임박...기업 발길 돌릴까",
-          "desc": "삼성전자와 SK하이닉스가 올해 집행하는 반도체 설비투자만 120조원대에 달한다. 삼성전자는 지난 16일... 로봇부품 등이 어디까지 포함되느냐에 따라 중소·중견 협력사의 수혜 여부가 갈리기 때문이다. 김 교수는...",
-          "src": "newslock",
-          "date": "12/24",
-          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143374",
-          "img": "https://cdn.newslock.co.kr/news/thumbnail/202612/143374_130203_1639_v150.jpg"
         }
       ]
     },
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "이 대통령 “핵잠 건조절차 이미 시작…강력한 자력방위 시대열것”",
-          "desc": "이 대통령은 “핵잠은 우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”며 “이제 그 절차의... 이어 “초·중등, 대학, 평생교육에 막대한 국가 예산을 쓴다”며 “AI 활용을 못 하면 생존조차 어려운 시대가...",
-          "src": "매일경제",
+          "title": "SOOP, 내년 콘텐츠·이벤트에 120억 투입…별풍선에 춤추는 AI 로봇 공개",
+          "desc": "방송에 필요한 장비와 송출 기술 등도 제공한다. 이용자 참여 행사에 대한 지원 규모는 올해 60억원에서... 시청자는 AI를 활용해 수 시간 분량의 다시보기 영상에서 원하는 장면을 찾을 수 있게 된다. 예컨대 게임...",
+          "src": "뉴시스",
           "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/009/0005782941?sid=100",
-          "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.0787e7f887a2428a95455e540bde632a_R.jpg"
+          "url": "https://n.news.naver.com/mnews/article/003/0014407678?sid=101",
+          "img": "https://img1.newsis.com/2026/12/26/NISI20261226_0002331715_web.jpg"
         },
         {
-          "title": "LH, 비전AI로 임대주택 하자 접수 간소화…24시간 신청 서비스 도입",
-          "desc": "한국토지주택공사(LH)가 인공지능(AI)을 활용해 임대주택 유지보수 신청 절차를 간소화한다. 입주민이... 입주민 의견을 반영해 서비스 완성도를 높이고 지속적인 기술 혁신으로 주거 서비스 개선에 앞장서겠다\"고 말했다.",
-          "src": "핀포인트뉴스",
+          "title": "AI가 대신 답하는 시대, 시험 감독도 진화한다… 세븐아이의 행동인지 ...",
+          "desc": "보관과 활용 범위, 개인정보 보호, 탐지 결과에 대한 이의제기 절차까지 명확하게 마련해야 한다. 기술의 도입 자체보다 공정하고 투명하게 운영할 수 있는 제도적 기반이 먼저 갖춰져야 한다는 의미다. 생성형 AI가...",
+          "src": "조선일보",
           "date": "12/26",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518028",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/518028_501986_2047_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/076/0004478562?sid=105",
+          "img": "https://www.sportschosun.com/article/html/2026/12/26/2026122501001515500114161_w.jpg"
         },
         {
-          "title": "'앵커 청년'과 '농업 숙련기능인력 비자', 인력난 해법으로 주목",
-          "desc": "청년층이 아무래도 디지털 기술과 첨단 농기계 활용도가 높기 때문. 앵커 청년들이 공유 농기계 운영이나... 국회 미래연구원은 그동안 (AI 기술혁명과 미·중 경쟁 환경 속에서) 산업보조금·지원 정책 재설계, 장기요양...",
-          "src": "youngnong",
+          "title": "미 국방부, 사이버 작전 전반에 AI 적용",
+          "desc": "중국을 겨냥한 사이버·정보 활동 통합, 사이버군 양성 체계 개편, AI와 기계학습 도입 확대, 민간 협력... 미 국방부가 목표를 설정하고 감독하면, 민간기업이 기술·인프라·전문 인력을 활용해 임무 수행 결과를...",
+          "src": "ZDNet코리아",
           "date": "12/26",
-          "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73151",
-          "img": "https://cdn.youngnong.co.kr/news/photo/202612/73151_63446_1030.jpeg"
+          "url": "https://n.news.naver.com/mnews/article/092/0002450967?sid=105",
+          "img": "https://image.zdnet.co.kr/2026/12/26/e1bad0ae8fc3d470225adf10204d3b57.png"
         },
         {
-          "title": "[피플H] ①\"코스피 좌우하는 반도체…AI 투자 다음 주자는 CPU\"",
-          "desc": "AI 산업은 기술 발전 속도가 빠르고 새로운 기업과 사업모델이 잇따라 등장하는 분야다. 산업의 승자와... 하지만 AI 활용 방식이 단순한 생성형 AI에서 에이전트 AI로 확장되면서 CPU의 역할도 커질 수 있다는 전망이다....",
-          "src": "한스경제",
+          "title": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인...",
+          "desc": "이러한 활동은 일반적인 사이버 첩보 활동과 달리 유사시 시스템 파괴와 서비스 중단을 목적으로 활용될... 첨단 AI 기반 방어기술을 도입하는 동시에 기존 보안체계에 축적된 구조적 취약성을 제거하는 작업이...",
+          "src": "dailysecu",
           "date": "12/26",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898479",
-          "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/898479_926137_317_v150.jpg"
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
+          "img": "https://cdn.dailysecu.com/news/photo/202612/210510_211647_5850.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성 130인치·LG 116인치…초대형 TV 경쟁 가열",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612260019",
-      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/26/sentv20261226000015.jpg"
+      "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대",
+      "url": "http://www.breaknews.com/1264233",
+      "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122638018441.jpg"
     },
     {
-      "title": "AI 냉장고 띄우는 삼성전자…시험용 SW에 멈춰선 냉각 기능",
-      "url": "https://www.gpkorea.com/news/articleView.html?idxno=149845",
-      "img": "https://cdn.gpkorea.com/news/photo/202612/149845_319097_1611.jpg"
+      "title": "“가루세제가 세탁기 세제함에 남아요”…물기·세제량 확인",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=430825",
+      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982749778968.jpg"
     },
     {
       "title": "1월의 라이프스타일 뉴스",
