@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.26 (토) 04:53",
+  "updatedAt": "2026.12.26 (토) 09:04",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "설거지에 드릴까지…불붙은 로봇 '손끝' 경쟁",
-          "desc": "그래서 정교하면서도 오래 쓸 수 있는 손을 만드는 건 기술적으로 매우 어려운 문제입니다.] 다음 달 미국에서 열리는 세계 최대 가전·IT 전시회 CES에서는 삼성전자 등 국내 기업들도 로봇 손기술을 선보일 예정입니다....",
-          "src": "news",
-          "date": "12/25",
-          "url": "https://n.news.naver.com/mnews/article/055/0001413173?sid=101",
-          "img": "https://img.sbs.co.kr/newimg/news/20261225/202253519_1280.jpg"
+          "title": "빛의 3원색에 청록색까지…한·중, 차세대 RGB TV 놓고 격돌",
+          "desc": "LG전자와 중국 하이센스가 내년 초 세계 최대 IT·가전 전시회 'CES 2027'에서 나란히 관련 기술을... 삼성전자와 중국 TCL도 프리미엄 LCD TV 기술 경쟁을 이어가고 있다. 다만 양사는 아직 4색 RGB TV 공개 계획을 밝히지...",
+          "src": "디지털데일리",
+          "date": "12/26",
+          "url": "https://n.news.naver.com/mnews/article/138/0002253363?sid=105",
+          "img": "https://www.ddaily.co.kr/photos/2026/12/16/2026121609143350945_l.jpg"
         },
         {
-          "title": "[재계 이슈] 닛케이 “SK하이닉스, 日 미야기현에 후공정 공장 추진” |...",
-          "desc": "장남은 UAE 파병, 장녀는 구글 입사이재용 회장 두 자녀, 삼성 밖에서 경력이재용 삼성전자 회장의 두... 인증에는 미국 테네시 세탁기 공장에서 기술 검증(PoC) 중인 로봇 ‘LG 클로이드’의 데이터를 활용했다. 이...",
+          "title": "폴더블 힌지 품은 삼성, 두 발로 선 LG…CES 달굴 ‘K-휴머노이드’",
+          "desc": "내달 6일(현지시간) 미국 라스베이거스에서 개막하는 세계 최대 가전·IT 전시회 ‘CES 2027’에서 삼성전자와... 클로이드는 미국 테네시 세탁기 공장에서 상판 운반 등 사전 실증을 거쳤다. 글로벌 안전인증기관...",
+          "src": "서울경제TV",
+          "date": "12/26",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612240098",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2026/02/08/sentv20260208000011.jpg"
+        },
+        {
+          "title": "1월의 라이프스타일 뉴스",
+          "desc": "문의 1588-5858 7 삼성전자, '비스포크 AI' 세탁건조기·에어드레서 제안 하이브리드 히트펌프 기술로 추운 날씨에도 안정적으로 건조하는 '비스포크 AI 콤보'와 패딩·코트·니트 등을 섬세하게 케어하는 '비스포크 AI...",
           "src": "조선일보",
-          "date": "12/25",
-          "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800046.html",
-          "img": "https://economychosun.com/site/data/img_dir/2026/12/18/2026121800046_0.jpg"
-        },
-        {
-          "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
-          "desc": "국내 가전 '양강' 삼성전자와 LG전자가 다음 달 열리는 세계 최대 IT·가전 전시회 'CES 2027'에서 로봇... 일체형 세탁건조기 '비스포크 AI 콤보'에는 AI로 세탁·건조가 까다로운 고급 소재와 기능성 의류를 관리하는...",
-          "src": "wolyo",
-          "date": "12/25",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322632",
-          "img": "https://cdn.wolyo.co.kr/news/photo/202612/322632_233052_3522.png"
+          "date": "12/26",
+          "url": "http://woman.chosun.com/news/articleView.html?idxno=127043",
+          "img": "https://cdn.woman.chosun.com/news/thumbnail/202612/127043_157375_40_v150.jpg"
         },
         {
           "title": "[2026 전자·반도체업계 결산] 호황과 고전 사이…2027년 AI 수익화 승부",
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
           "src": "busan",
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-          "img": ""
+          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
         }
       ]
     },
@@ -186,7 +186,7 @@ window.NEWS_DATA = {
           "src": "전자신문",
           "date": "12/18",
           "url": "https://n.news.naver.com/mnews/article/030/0003498525?sid=102",
-          "img": ""
+          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.845fea31184545a683b77fe70aa7841c_P1.png"
         },
         {
           "title": "[한국단자 줌인]① 車 넘어 휴머노이드…글로벌 공급망 확대 승부수는",
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "“AI가 사이버전 성격 바꾼다”…미 국방부, 중국 겨냥 사이버 전략 발...",
-          "desc": "이상 징후를 찾아 실시간으로 대응하는 시스템을 도입하고 침입자를 속이는 기만 기술도 활용한다. 군사용 AI 모델과 데이터, 기반 시설을 탈취와 조작에서 보호하는 일도 과제로 꼽았다. 동맹 정책은 선별 지원에...",
-          "src": "디지털데일리",
+          "title": "[개인정보 유출시대 생존법]③ 9계명 \"나를 얼리고 비밀번호 없애라\"",
+          "desc": "과학기술정보통신부와 한국인터넷진흥원(KISA)이 펴낸 '2026년 상반기 사이버 위협 동향 보고서'에 따르면... 금융회사들이 AI를 활용한 해킹에 잇따라 뚫렸다. 하반기에는 할리스, 금융보안원, 한국전력, 인터넷우체국...",
+          "src": "thebigdata",
           "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/138/0002253357?sid=105",
-          "img": "https://www.ddaily.co.kr/photos/2026/12/26/2026122604253099835_l.png"
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612232336099326d0a8833aad_23",
+          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261223233845054720d0a8833aad1230188205.jpg&nmt=23"
         },
         {
-          "title": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결",
-          "desc": "인공지능(AI) 안경이 대중화를 앞두고 각국에서 규제 장벽에 부딪히고 있다. 한국에선 최근 AI 안경을 활용한... 위한 기술을 도입하고 있다. AI 업계 관계자는 “AI 안경이 스마트폰처럼 대중화되기까지는 기술적 문제뿐...",
-          "src": "조선일보",
+          "title": "비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털...",
+          "desc": "가상화폐 시장에 충격을 안겼던 AI가 비트코인의 보안 강화에도 활용될 수 있다는 기대가 커지면서다. AI... 대응 기술이 도입될 확률은 일주일 새 30%대에서 60%로 뛰었다. 매트 호건 비트와이즈 최고투자책임자(CIO)는...",
+          "src": "서울경제",
           "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/023/0004017606?sid=105",
-          "img": "https://www.chosun.com/resizer/v2/G44TIOLBMUYDCZTCGAYDOYJQHA.jpg?auth=0f87ea253f94713fbaecc7fec7159cdd9f5bd527bf894e5e5ffbea8575af88bc&width=1200&height=630&smart=true"
+          "url": "https://n.news.naver.com/mnews/article/011/0004696651?sid=101",
+          "img": "https://wimg.sedaily.com/news/cms/2026/12/25/news-p.v1.20260626.6d25c61434624ef1a67085a5dfe34c8d_P1.jpg"
         },
         {
-          "title": "[통신리뷰] LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시(12월4...",
-          "desc": "웹브라우저 기반 서비스 'Picknow'도 도입해 IVI 서비스 활용 범위를 넓혔다. 운전자 취향에 따라 보안체계가... 기억하는 AI 기술을 통해 고객의 일상을 더욱 편리하게 만들고자 하는 LG유플러스의 고객 중심 가치를 차...",
-          "src": "더구루",
+          "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
+          "desc": "한화생명은 지난 5월 마이크로소프트의 업무용 생성형 AI 서비스인 'M365 코파일럿'을 전사에 도입했다.... 이 대표는 \"AI 혁신의 핵심은 기술 자체가 아니라 이를 활용해 일하는 방식을 바꾸는 데 있다\"며 \"임직원의...",
+          "src": "뉴시스",
           "date": "12/26",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111545",
-          "img": "https://www.theguru.co.kr/data/photos/20261252/art_17981173445274_7c83d1.jpg"
+          "url": "https://n.news.naver.com/mnews/article/003/0014407183?sid=101",
+          "img": "https://img1.newsis.com/2026/12/24/NISI20261224_0002330478_web.jpg"
         },
         {
-          "title": "['26 격랑] 세계로 뻗은 K-조선·방산…수출 넘어 현지화·미래 기술로",
-          "desc": "KAI는 미국 쉴드AI의 자율운용 소프트웨어 개발 플랫폼 '하이브마인드 엔터프라이즈'를 활용해 자체 AI... AI·무인체계 분야에서는 공동개발한 기술의 성능 검증을 거쳐 군의 도입과 수출로 이어질 수 있을지가 협력의...",
-          "src": "더팩트",
+          "title": "4대 금융지주, '포용금융·AI 보안'으로 내년 판 다시 짠다",
+          "desc": "정부의 포용금융 확대 기조와 AI·양자컴퓨터 등 기술 환경 변화가 맞물리면서, 4대 금융지주의 내년 조직개편 키워드는 '포용'과 '보안'으로 수렴하고 있다. 금융당국의 평가 체계 도입으로 포용금융은 더 이상...",
+          "src": "newsroad",
           "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/629/0000565398?sid=101",
-          "img": "https://img.tf.co.kr/article/home/2026/12/23/202648361798011967.jpg"
+          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70280",
+          "img": "https://cdn.newsroad.co.kr/news/thumbnail/202612/70280_95617_258_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "설거지에 드릴까지…불붙은 로봇 '손끝' 경쟁",
-      "url": "https://n.news.naver.com/mnews/article/055/0001413173?sid=101",
-      "img": "https://img.sbs.co.kr/newimg/news/20261225/202253519_1280.jpg"
+      "title": "빛의 3원색에 청록색까지…한·중, 차세대 RGB TV 놓고 격돌",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253363?sid=105",
+      "img": "https://www.ddaily.co.kr/photos/2026/12/16/2026121609143350945_l.jpg"
     },
     {
-      "title": "[재계 이슈] 닛케이 “SK하이닉스, 日 미야기현에 후공정 공장 추진” |...",
-      "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800046.html",
-      "img": "https://economychosun.com/site/data/img_dir/2026/12/18/2026121800046_0.jpg"
+      "title": "폴더블 힌지 품은 삼성, 두 발로 선 LG…CES 달굴 ‘K-휴머노이드’",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612240098",
+      "img": "https://www.sentv.co.kr/data/sentv/image/2026/02/08/sentv20260208000011.jpg"
     },
     {
-      "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
-      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322632",
-      "img": "https://cdn.wolyo.co.kr/news/photo/202612/322632_233052_3522.png"
+      "title": "1월의 라이프스타일 뉴스",
+      "url": "http://woman.chosun.com/news/articleView.html?idxno=127043",
+      "img": "https://cdn.woman.chosun.com/news/thumbnail/202612/127043_157375_40_v150.jpg"
     },
     {
       "title": "[2026 전자·반도체업계 결산] 호황과 고전 사이…2027년 AI 수익화 승부",
