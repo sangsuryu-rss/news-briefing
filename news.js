@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.26 (토) 22:13",
+  "updatedAt": "2026.12.27 (일) 03:53",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,6 +21,22 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
+          "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
+          "desc": "삼성전자서비스는 제트봇 등 일부 로봇청소기의 충전대 주변에 좌우 각각 0.5m, 앞쪽 1m 이상 장애물이 없는 공간을 두도록 안내한다. 같은 안내에서는 충전대 앞에 사람이나 장애물이 있으면 적외선 신호가 반사돼...",
+          "src": "vegannews",
+          "date": "12/27",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=431084",
+          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17983057577133.jpg"
+        },
+        {
+          "title": "세탁망 망목 따라 달라지는 물길과 옷감 보호",
+          "desc": "삼성전자서비스의 플렉스워시 상부 세탁기 안내는 양말·장갑·스타킹·손수건처럼 작고 가벼운 세탁물을 세탁망에 넣어 사용하도록 안내한다. 해당 제품 안내에서는 세탁망 안에 플라스틱 가이드가 있는 경우 사용하지...",
+          "src": "vegannews",
+          "date": "12/26",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=430973",
+          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982924985209.jpg"
+        },
+        {
           "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대",
           "desc": "반도체·AI·로봇·가전·부동산 서비스주 등이 약세를 보인 반면, 희토류... 24일 삼성전자는 전일 대비 2900원(1.60%) 오른 18만3700원, SK하이닉스는 1000원(0.08%) 상승한...",
           "src": "breaknews",
@@ -29,28 +45,12 @@ window.NEWS_DATA = {
           "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122638018441.jpg"
         },
         {
-          "title": "“가루세제가 세탁기 세제함에 남아요”…물기·세제량 확인",
-          "desc": "세제함을 빼낸 뒤 본체 내부를 청소할 때는 세탁기 안쪽으로 호스를 이용해 물을 뿌리지 않는다. 삼성전자서비스는 감전·화재 위험을 들며 모델마다 분리 방법이 다를 수 있으므로 해당 제품의 사용설명서를 확인하도록...",
-          "src": "vegannews",
-          "date": "12/26",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=430825",
-          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982749778968.jpg"
-        },
-        {
           "title": "1월의 라이프스타일 뉴스",
           "desc": "문의 1588-5858 7 삼성전자, '비스포크 AI' 세탁건조기·에어드레서 제안 하이브리드 히트펌프 기술로 추운 날씨에도 안정적으로 건조하는 '비스포크 AI 콤보'와 패딩·코트·니트 등을 섬세하게 케어하는 '비스포크 AI...",
           "src": "조선일보",
           "date": "12/26",
           "url": "http://woman.chosun.com/news/articleView.html?idxno=127043",
           "img": "https://cdn.woman.chosun.com/news/thumbnail/202612/127043_157375_40_v150.jpg"
-        },
-        {
-          "title": "[2026 전자·반도체업계 결산] 호황과 고전 사이…2027년 AI 수익화 승부",
-          "desc": "로봇청소기 시장에서는 AI 기반 사물 인식과 보안 기능을 앞세워 중국 업체와의 차별화를 꾀하고 있다. 삼성전자는 투명한 액체까지 인식하는 기술과 자체 보안 솔루션 '녹스(Knox)'를 적용했으며 LG전자는 홈봇 '로니...",
-          "src": "F투데이",
-          "date": "12/25",
-          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372824",
-          "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372824_383526_4616_v150.jpg"
         }
       ]
     },
@@ -82,7 +82,7 @@ window.NEWS_DATA = {
           "src": "newsprime",
           "date": "12/24",
           "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
-          "img": ""
+          "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
         },
         {
           "title": "[밀물썰물] 테슬라 FSD",
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "SOOP, 내년 콘텐츠·이벤트에 120억 투입…별풍선에 춤추는 AI 로봇 공개",
-          "desc": "방송에 필요한 장비와 송출 기술 등도 제공한다. 이용자 참여 행사에 대한 지원 규모는 올해 60억원에서... 시청자는 AI를 활용해 수 시간 분량의 다시보기 영상에서 원하는 장면을 찾을 수 있게 된다. 예컨대 게임...",
-          "src": "뉴시스",
-          "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/003/0014407678?sid=101",
-          "img": "https://img1.newsis.com/2026/12/26/NISI20261226_0002331715_web.jpg"
+          "title": "[뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새...",
+          "desc": "규모…AI 활용 후보물질 발굴, 민간 투자와 글로벌 기술이전 연결을\"  국회미래연구원은 글로벌 신약 개발... 보고서에 따르면 아스트라제네카는 AI 디지털 솔루션을 50개 이상 도입해 생산성을 56% 높이고 신제품...",
+          "src": "issuenbiz",
+          "date": "12/27",
+          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83036",
+          "img": "https://cdn.issuenbiz.com/news/thumbnail/202612/83036_83752_5954_v150.jpg"
         },
         {
-          "title": "AI가 대신 답하는 시대, 시험 감독도 진화한다… 세븐아이의 행동인지 ...",
-          "desc": "보관과 활용 범위, 개인정보 보호, 탐지 결과에 대한 이의제기 절차까지 명확하게 마련해야 한다. 기술의 도입 자체보다 공정하고 투명하게 운영할 수 있는 제도적 기반이 먼저 갖춰져야 한다는 의미다. 생성형 AI가...",
-          "src": "조선일보",
-          "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/076/0004478562?sid=105",
-          "img": "https://www.sportschosun.com/article/html/2026/12/26/2026122501001515500114161_w.jpg"
+          "title": "콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모...",
+          "desc": "인공지능(AI)을 활용한 게임 개발 역량을 강화하고 실제 글로벌 시장에 게임을 출시하는 교육과정을 도입한... 김성준 콘진원 게임신기술본부장은 \"앞으로 게임 개발자의 경쟁력은 인공지능(AI)을 얼마나 잘 다루느냐를...",
+          "src": "econovill",
+          "date": "12/27",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=761527",
+          "img": "https://cdn.econovill.com/news/thumbnail/202612/761527_740678_3521_v150.jpg"
         },
         {
-          "title": "미 국방부, 사이버 작전 전반에 AI 적용",
-          "desc": "중국을 겨냥한 사이버·정보 활동 통합, 사이버군 양성 체계 개편, AI와 기계학습 도입 확대, 민간 협력... 미 국방부가 목표를 설정하고 감독하면, 민간기업이 기술·인프라·전문 인력을 활용해 임무 수행 결과를...",
-          "src": "ZDNet코리아",
-          "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/092/0002450967?sid=105",
-          "img": "https://image.zdnet.co.kr/2026/12/26/e1bad0ae8fc3d470225adf10204d3b57.png"
+          "title": "‘2026 숲(SOOP) 스트리머 대상’ 빛낸 별 ‘봉준’… 25만 시청자 운집...",
+          "desc": "올해 처음 도입된 단일 통합 대상과 콘텐츠 대상을 동시에 거머쥐며 2관왕에 올랐고, 신설된 최우수 부문... 숲은 앞으로 온라인 환경에서는 AI ‘쌀사’를, 오프라인 현장에서는 휴머노이드 로봇 ‘수퍼스’를 활용해...",
+          "src": "osen",
+          "date": "12/27",
+          "url": "https://n.news.naver.com/mnews/article/109/0005658437?sid=105",
+          "img": "http://file.osen.co.kr/article_thumb/2026/12/26/202612262349775882_6b2fdf0ddf04d_300x.jpg"
         },
         {
-          "title": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인...",
-          "desc": "이러한 활동은 일반적인 사이버 첩보 활동과 달리 유사시 시스템 파괴와 서비스 중단을 목적으로 활용될... 첨단 AI 기반 방어기술을 도입하는 동시에 기존 보안체계에 축적된 구조적 취약성을 제거하는 작업이...",
-          "src": "dailysecu",
-          "date": "12/26",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
-          "img": "https://cdn.dailysecu.com/news/photo/202612/210510_211647_5850.jpg"
+          "title": "글로벌 AI 신약개발 시장 연 30% 성장…韓 바이오 기회",
+          "desc": "이르기까지 AI 기술을 적극적으로 활용해야 한다는 제언이 나왔다. 26일 국회미래연구원의 'AI 기반... 아스트라제네카는 50개 이상의 AI 디지털 솔루션을 도입해 생산성을 56% 높이고 신제품 출시 기간을 67% 단축했다....",
+          "src": "kjdaily",
+          "date": "12/27",
+          "url": "http://www.kjdaily.com/article.php?aid=1798297657696371276",
+          "img": ""
         }
       ]
     }
   ],
   "ranking": [
     {
+      "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=431084",
+      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17983057577133.jpg"
+    },
+    {
+      "title": "세탁망 망목 따라 달라지는 물길과 옷감 보호",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=430973",
+      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982924985209.jpg"
+    },
+    {
       "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대",
       "url": "http://www.breaknews.com/1264233",
       "img": "https://www.breaknews.com/data/breaknews_com/bigimg/2026122638018441.jpg"
     },
     {
-      "title": "“가루세제가 세탁기 세제함에 남아요”…물기·세제량 확인",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=430825",
-      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982749778968.jpg"
-    },
-    {
       "title": "1월의 라이프스타일 뉴스",
       "url": "http://woman.chosun.com/news/articleView.html?idxno=127043",
       "img": "https://cdn.woman.chosun.com/news/thumbnail/202612/127043_157375_40_v150.jpg"
-    },
-    {
-      "title": "[2026 전자·반도체업계 결산] 호황과 고전 사이…2027년 AI 수익화 승부",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372824",
-      "img": "https://cdn.ftoday.co.kr/news/thumbnail/202612/372824_383526_4616_v150.jpg"
     },
     {
       "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
