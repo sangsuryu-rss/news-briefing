@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.26 (토) 09:04",
+  "updatedAt": "2026.12.26 (토) 14:58",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "빛의 3원색에 청록색까지…한·중, 차세대 RGB TV 놓고 격돌",
-          "desc": "LG전자와 중국 하이센스가 내년 초 세계 최대 IT·가전 전시회 'CES 2027'에서 나란히 관련 기술을... 삼성전자와 중국 TCL도 프리미엄 LCD TV 기술 경쟁을 이어가고 있다. 다만 양사는 아직 4색 RGB TV 공개 계획을 밝히지...",
-          "src": "디지털데일리",
-          "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/138/0002253363?sid=105",
-          "img": "https://www.ddaily.co.kr/photos/2026/12/16/2026121609143350945_l.jpg"
-        },
-        {
-          "title": "폴더블 힌지 품은 삼성, 두 발로 선 LG…CES 달굴 ‘K-휴머노이드’",
-          "desc": "내달 6일(현지시간) 미국 라스베이거스에서 개막하는 세계 최대 가전·IT 전시회 ‘CES 2027’에서 삼성전자와... 클로이드는 미국 테네시 세탁기 공장에서 상판 운반 등 사전 실증을 거쳤다. 글로벌 안전인증기관...",
+          "title": "삼성 130인치·LG 116인치…초대형 TV 경쟁 가열",
+          "desc": "삼성전자와 LG전자도 초대형 제품군을 확대하면서 시장을 선점한 중국 업체들과 내년 본격적인 경쟁을... LG전자는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서...",
           "src": "서울경제TV",
           "date": "12/26",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612240098",
-          "img": "https://www.sentv.co.kr/data/sentv/image/2026/02/08/sentv20260208000011.jpg"
+          "url": "https://www.sentv.co.kr/article/view/sentv202612260019",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/26/sentv20261226000015.jpg"
+        },
+        {
+          "title": "AI 냉장고 띄우는 삼성전자…시험용 SW에 멈춰선 냉각 기능",
+          "desc": "TV나 세탁기와 달리 냉장고는 하루 24시간, 1년 365일 작동해야 한다. 명절을 앞두고 평소보다 많은 식재료를 구입한 가정은 제품 고장에 따른 불편뿐 아니라 식재료 변질에 따른 재산 피해에도 노출됐다. 삼성전자는...",
+          "src": "gpkorea",
+          "date": "12/26",
+          "url": "https://www.gpkorea.com/news/articleView.html?idxno=149845",
+          "img": "https://cdn.gpkorea.com/news/photo/202612/149845_319097_1611.jpg"
         },
         {
           "title": "1월의 라이프스타일 뉴스",
@@ -141,6 +141,14 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "애플의 절제된 AI 전략... LG이노텍·삼성전기에 미칠 영향은?",
+          "desc": "공급업체와 협력사에 지급하는 대금도 가능한 한 늦춰 사업 운영에 필요한 자본을 줄이는 방식으로 현금... 애플의 제품 판매가 견조하게 유지되면 카메라 모듈을 공급하는 LG이노텍과 기판·전자부품을 공급하는 삼성전...",
+          "src": "핀포인트뉴스",
+          "date": "12/26",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518007",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/518007_501965_2951_v150.jpg"
+        },
+        {
           "title": "[청년발언대] 반도체 공급 전쟁의 숨은 승부처…'설비 이상탐지'",
           "desc": "나아가 부품의 잔존 수명을 예측하는 '예지보전'으로 기술이 발전하고 있다. ◆ 2030년 '자율 공장' 내건 반도체 업계 국내 반도체 업계는 이 기술을 공장 운영 전반으로 넓히고 있다. 삼성전자와 SK하이닉스는 모두...",
           "src": "유스경제",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/24",
           "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143374",
           "img": "https://cdn.newslock.co.kr/news/thumbnail/202612/143374_130203_1639_v150.jpg"
-        },
-        {
-          "title": "LG전자, 中 디스플레이 HKC에 '최우수 공급업체상' 수여…\"품질 문제 적...",
-          "desc": "LG전자의 올해 패널 협력사 5곳을 대상으로 한 종합평가에서 1위를 차지하며 처음으로 상을 받았다.... HKC는 LG전자 외에 삼성전자와 일본 소니, 중국 하이센스·TCL·샤오미 등 글로벌 TV 제조사를 고객사로 두고...",
-          "src": "더구루",
-          "date": "12/24",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111534",
-          "img": "https://www.theguru.co.kr/data/photos/20261252/art_1798095476236_60b7d8.jpg"
         }
       ]
     },
@@ -221,50 +221,50 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[개인정보 유출시대 생존법]③ 9계명 \"나를 얼리고 비밀번호 없애라\"",
-          "desc": "과학기술정보통신부와 한국인터넷진흥원(KISA)이 펴낸 '2026년 상반기 사이버 위협 동향 보고서'에 따르면... 금융회사들이 AI를 활용한 해킹에 잇따라 뚫렸다. 하반기에는 할리스, 금융보안원, 한국전력, 인터넷우체국...",
-          "src": "thebigdata",
+          "title": "이 대통령 “핵잠 건조절차 이미 시작…강력한 자력방위 시대열것”",
+          "desc": "이 대통령은 “핵잠은 우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”며 “이제 그 절차의... 이어 “초·중등, 대학, 평생교육에 막대한 국가 예산을 쓴다”며 “AI 활용을 못 하면 생존조차 어려운 시대가...",
+          "src": "매일경제",
           "date": "12/26",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202612232336099326d0a8833aad_23",
-          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261223233845054720d0a8833aad1230188205.jpg&nmt=23"
+          "url": "https://n.news.naver.com/mnews/article/009/0005782941?sid=100",
+          "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.0787e7f887a2428a95455e540bde632a_R.jpg"
         },
         {
-          "title": "비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털...",
-          "desc": "가상화폐 시장에 충격을 안겼던 AI가 비트코인의 보안 강화에도 활용될 수 있다는 기대가 커지면서다. AI... 대응 기술이 도입될 확률은 일주일 새 30%대에서 60%로 뛰었다. 매트 호건 비트와이즈 최고투자책임자(CIO)는...",
-          "src": "서울경제",
+          "title": "LH, 비전AI로 임대주택 하자 접수 간소화…24시간 신청 서비스 도입",
+          "desc": "한국토지주택공사(LH)가 인공지능(AI)을 활용해 임대주택 유지보수 신청 절차를 간소화한다. 입주민이... 입주민 의견을 반영해 서비스 완성도를 높이고 지속적인 기술 혁신으로 주거 서비스 개선에 앞장서겠다\"고 말했다.",
+          "src": "핀포인트뉴스",
           "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/011/0004696651?sid=101",
-          "img": "https://wimg.sedaily.com/news/cms/2026/12/25/news-p.v1.20260626.6d25c61434624ef1a67085a5dfe34c8d_P1.jpg"
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518028",
+          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/518028_501986_2047_v150.jpg"
         },
         {
-          "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
-          "desc": "한화생명은 지난 5월 마이크로소프트의 업무용 생성형 AI 서비스인 'M365 코파일럿'을 전사에 도입했다.... 이 대표는 \"AI 혁신의 핵심은 기술 자체가 아니라 이를 활용해 일하는 방식을 바꾸는 데 있다\"며 \"임직원의...",
-          "src": "뉴시스",
+          "title": "'앵커 청년'과 '농업 숙련기능인력 비자', 인력난 해법으로 주목",
+          "desc": "청년층이 아무래도 디지털 기술과 첨단 농기계 활용도가 높기 때문. 앵커 청년들이 공유 농기계 운영이나... 국회 미래연구원은 그동안 (AI 기술혁명과 미·중 경쟁 환경 속에서) 산업보조금·지원 정책 재설계, 장기요양...",
+          "src": "youngnong",
           "date": "12/26",
-          "url": "https://n.news.naver.com/mnews/article/003/0014407183?sid=101",
-          "img": "https://img1.newsis.com/2026/12/24/NISI20261224_0002330478_web.jpg"
+          "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73151",
+          "img": "https://cdn.youngnong.co.kr/news/photo/202612/73151_63446_1030.jpeg"
         },
         {
-          "title": "4대 금융지주, '포용금융·AI 보안'으로 내년 판 다시 짠다",
-          "desc": "정부의 포용금융 확대 기조와 AI·양자컴퓨터 등 기술 환경 변화가 맞물리면서, 4대 금융지주의 내년 조직개편 키워드는 '포용'과 '보안'으로 수렴하고 있다. 금융당국의 평가 체계 도입으로 포용금융은 더 이상...",
-          "src": "newsroad",
+          "title": "[피플H] ①\"코스피 좌우하는 반도체…AI 투자 다음 주자는 CPU\"",
+          "desc": "AI 산업은 기술 발전 속도가 빠르고 새로운 기업과 사업모델이 잇따라 등장하는 분야다. 산업의 승자와... 하지만 AI 활용 방식이 단순한 생성형 AI에서 에이전트 AI로 확장되면서 CPU의 역할도 커질 수 있다는 전망이다....",
+          "src": "한스경제",
           "date": "12/26",
-          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70280",
-          "img": "https://cdn.newsroad.co.kr/news/thumbnail/202612/70280_95617_258_v150.jpg"
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898479",
+          "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/898479_926137_317_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "빛의 3원색에 청록색까지…한·중, 차세대 RGB TV 놓고 격돌",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253363?sid=105",
-      "img": "https://www.ddaily.co.kr/photos/2026/12/16/2026121609143350945_l.jpg"
+      "title": "삼성 130인치·LG 116인치…초대형 TV 경쟁 가열",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612260019",
+      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/26/sentv20261226000015.jpg"
     },
     {
-      "title": "폴더블 힌지 품은 삼성, 두 발로 선 LG…CES 달굴 ‘K-휴머노이드’",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612240098",
-      "img": "https://www.sentv.co.kr/data/sentv/image/2026/02/08/sentv20260208000011.jpg"
+      "title": "AI 냉장고 띄우는 삼성전자…시험용 SW에 멈춰선 냉각 기능",
+      "url": "https://www.gpkorea.com/news/articleView.html?idxno=149845",
+      "img": "https://cdn.gpkorea.com/news/photo/202612/149845_319097_1611.jpg"
     },
     {
       "title": "1월의 라이프스타일 뉴스",
