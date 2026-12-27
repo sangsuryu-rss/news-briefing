@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.27 (일) 08:41",
+  "updatedAt": "2026.12.27 (일) 14:51",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,12 +21,20 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환",
-          "desc": "경영진에 대한 출석 요구까지 이뤄지면서 인도 가전사업의 통상 및 세무 불확실성이 커지고 있다. 24일 로이터는 인도 세입정보국이 삼성전자 서남아시아 사업을 총괄하는 박종범 사장과 주요 임원들에게 이달 초 소환을...",
-          "src": "jemin",
+          "title": "삼성 이재용, 새해 1월2일 사장단 소집…미래 성장사업 전략 논의",
+          "desc": "이재용 삼성전자 회장이 새해 첫 주말부터 계열사 사장단을 소집해 미래 성장사업 전략을 논의하는 것으로... 이번에는 내년 1월6일 미국 라스베이거스에서 개막하는 세계 최대 IT·가전 전시회 'CES 2027'에 참석하는...",
+          "src": "shinailbo",
           "date": "12/27",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855410",
-          "img": "https://cdn.jemin.com/news/thumbnail/202612/855410_443379_3812_v150.jpg"
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099569",
+          "img": "https://cdn.shinailbo.co.kr/news/photo/202612/5099569_2096544_2310.png"
+        },
+        {
+          "title": "휴머노이드부터 AI 가전까지…K-가전, CES서 미래 기술 패권 경쟁",
+          "desc": "삼성전자는 개막에 앞서 4일 윈 호텔에서 '더 퍼스트 룩'을 개최한다. LG전자는 이튿날 만달레이베이에서... 미국 테네시주 세탁기 공장에서 로봇의 작업 능력을 검증하는 한편 엔비디아와 협력해 내년까지 누적 50만...",
+          "src": "m-i",
+          "date": "12/27",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2035191",
+          "img": "https://cdn.m-i.kr/news/photo/202612/2035191_2036577_101.jpg"
         },
         {
           "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
@@ -35,14 +43,6 @@ window.NEWS_DATA = {
           "date": "12/27",
           "url": "https://www.vegannews.co.kr/news/article.html?no=431084",
           "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17983057577133.jpg"
-        },
-        {
-          "title": "세탁망 망목 따라 달라지는 물길과 옷감 보호",
-          "desc": "삼성전자서비스의 플렉스워시 상부 세탁기 안내는 양말·장갑·스타킹·손수건처럼 작고 가벼운 세탁물을 세탁망에 넣어 사용하도록 안내한다. 해당 제품 안내에서는 세탁망 안에 플라스틱 가이드가 있는 경우 사용하지...",
-          "src": "vegannews",
-          "date": "12/26",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=430973",
-          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982924985209.jpg"
         },
         {
           "title": "1월의 라이프스타일 뉴스",
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
           "src": "busan",
           "date": "12/24",
           "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
-          "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/24/2026122417344263592_l.jpg"
+          "img": ""
         }
       ]
     },
@@ -146,7 +146,7 @@ window.NEWS_DATA = {
           "src": "한국경제",
           "date": "12/26",
           "url": "https://n.news.naver.com/mnews/article/015/0005369986?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/99.33181049.1.jpg"
+          "img": ""
         },
         {
           "title": "애플의 절제된 AI 전략... LG이노텍·삼성전기에 미칠 영향은?",
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI 에이전트 비용 절감 경쟁…솔트룩스·코난테크놀로지 매수 쏟아질까",
-          "desc": "중국 AI 기업 문샷AI의 사례가 이를 보여준다. 회사는 '키미 K2.5'를 활용하는 서비스의 월간 활성 이용자가... 코난테크놀로지 역시 검색과 언어처리 기술을 바탕으로 기업·공공기관의 AI 도입 확대에 따른 수요를 기대할 수...",
-          "src": "핀포인트뉴스",
+          "title": "AI에이전트는 늘어나는데 국가차원 활용·관리실태 파악도 안된다",
+          "desc": "경제협력개발기구(OECD) 등 국제기구에도 공식 통계로 제공돼 주요국의 기술 도입·활용 수준을 비교하고 국내 산업의 현주소를 진단하는 지표로 쓰인다. AI 에이전트, 네트워크 타고 전체 시스템 위협하기도 AI...",
+          "src": "파이낸셜뉴스",
           "date": "12/27",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518051",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/518051_502001_361_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/014/0005624946?sid=105",
+          "img": "https://image.fnnews.com/resource/media/image/2026/12/17/202612171120251412_e.jpg"
         },
         {
-          "title": "[비즈 인사이트] 'AX' 외친 삼성, 1년의 성적표…이재용 새해 화두는 'A...",
-          "desc": "공식 도입했다. 임직원들이 업무별 목적에 맞는 AI를 활용할 수 있도록 선택지를 넓힌 것이다. 이는 AI를 일부 개발자나 특정 부서의 기술로 한정하지 않고 조직 전반의 업무 방식에 접목하려는 시도로 볼 수 있다....",
-          "src": "moneystorm",
+          "title": "[뉴겜 브리프] 브이파이브, 모바일 MMORPG '드로이얀M' 사전예약 外",
+          "desc": "사냥과 AI 모드도 지원한다. 정식 출시와 함께 첫 시즌인 S0 '집결'을 운영한다. 앞서 48만 명 이상의 이용자가 참여한 시즌제 도입 투표에서 89%의 찬성을 얻었다. 첫 시즌에서는 '신의 폐허' 보스전, '신운쟁패...",
+          "src": "worktoday",
           "date": "12/27",
-          "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10050",
-          "img": "https://cdn.moneystorm.kr/news/photo/202612/10050_10179_2527.jpg"
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94467",
+          "img": "http://www.worktoday.co.kr/news/thumbnail/202612/94467_136026_4341_v150.jpg"
         },
         {
-          "title": "미국 수출 통제 '5번째 도미노'…대만 대형 ODM 독주·중국 AI 고립 심화",
-          "desc": "많이 활용하고 최첨단 학습을 더 적은 자원으로 수행할 방법을 계속 찾을 전망이다. 카운터포인트리서치 보고서는 각자 칩, 소프트웨어, 모델을 갖춘 미국 AI 스택과 중국 AI 스택으로 나뉘는 분열이 한층 강화되고...",
-          "src": "financialpost",
+          "title": "강원도, 공무원 임용시험 부정행위 방지 강화…전파탐지기 16대 도입",
+          "desc": "시범 도입을 완료했다. 이번 대책은 AI 기술 발전과 스마트기기 확산으로 육안 식별이 어려운 초소형 카메라와 스마트안경 등을 활용한 부정행위 가능성이 높아지면서 마련됐다. 도는 기존 사후 적발 중심의 시험...",
+          "src": "shinailbo",
           "date": "12/27",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308920",
-          "img": "https://cdn.financialpost.co.kr/news/photo/202612/308920_419499_490.jpg"
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099535",
+          "img": "https://www.shinailbo.co.kr/image/logo/snslogotrans_20260213013714.png"
         },
         {
-          "title": "KT·LG U+, 피클과 맞손…AI 서비스 고도화 지원",
-          "desc": "KT는 AI가 건 전화임을 수신자에게 미리 알리는 인증 체계 마련에 나서고 LG U+는 피클의 기술을 통화·쇼핑... 또 고객센터와 멤버십 기능을 통합한 애플리케이션(앱) 'U+ONE'을 활용한 AI 쇼핑 사업을 피클과 함께...",
-          "src": "g-enews",
+          "title": "분당차병원 상급종합병원 지정…2029년 새 병원·첨단바이오 거점 추진",
+          "desc": "병원은 이번 지정을 계기로 중증질환 패스트트랙을 도입해 진단부터 치료까지 걸리는 시간을 줄이고... 패스트트랙과 글로벌 신약 임상시험을 확대하고 AI 기술을 활용한 의료 혁신을 추진하겠다\"고 말했다. 성남=",
+          "src": "kihoilbo",
           "date": "12/27",
-          "url": "https://www.g-enews.com/view.php?ud=2026122409570526213d7a510102_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261224140003048903d7a51010222114721494.jpg"
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045312",
+          "img": "https://cdn.kihoilbo.co.kr/news/photo/202612/3045312_590311_3950.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=855410",
-      "img": "https://cdn.jemin.com/news/thumbnail/202612/855410_443379_3812_v150.jpg"
+      "title": "삼성 이재용, 새해 1월2일 사장단 소집…미래 성장사업 전략 논의",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099569",
+      "img": "https://cdn.shinailbo.co.kr/news/photo/202612/5099569_2096544_2310.png"
+    },
+    {
+      "title": "휴머노이드부터 AI 가전까지…K-가전, CES서 미래 기술 패권 경쟁",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035191",
+      "img": "https://cdn.m-i.kr/news/photo/202612/2035191_2036577_101.jpg"
     },
     {
       "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
       "url": "https://www.vegannews.co.kr/news/article.html?no=431084",
       "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17983057577133.jpg"
-    },
-    {
-      "title": "세탁망 망목 따라 달라지는 물길과 옷감 보호",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=430973",
-      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17982924985209.jpg"
     },
     {
       "title": "1월의 라이프스타일 뉴스",
