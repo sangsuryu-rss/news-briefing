@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.27 (일) 14:51",
+  "updatedAt": "2026.12.27 (일) 22:25",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성 이재용, 새해 1월2일 사장단 소집…미래 성장사업 전략 논의",
-          "desc": "이재용 삼성전자 회장이 새해 첫 주말부터 계열사 사장단을 소집해 미래 성장사업 전략을 논의하는 것으로... 이번에는 내년 1월6일 미국 라스베이거스에서 개막하는 세계 최대 IT·가전 전시회 'CES 2027'에 참석하는...",
-          "src": "shinailbo",
+          "title": "이재용 회장, CES 앞두고 삼성 사장단 소집…1월 2일 신년 만찬",
+          "desc": "인더스트리뉴스 한원석 기자  이재용 삼성전자 회장이 내년 1월 2일 서울 서초사옥에서 삼성 전 계열사 사장단과 만나 새해 경영 전략을 논의한다. 오는 1월 6일 개막하는 IT·가전 전시회 'CES 2027'을 앞두고 휴머노이드...",
+          "src": "인더스트리뉴스",
           "date": "12/27",
-          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099569",
-          "img": "https://cdn.shinailbo.co.kr/news/photo/202612/5099569_2096544_2310.png"
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92306",
+          "img": "https://cdn.industrynews.co.kr/news/photo/202612/92306_114749_3237.jpg"
         },
         {
-          "title": "휴머노이드부터 AI 가전까지…K-가전, CES서 미래 기술 패권 경쟁",
-          "desc": "삼성전자는 개막에 앞서 4일 윈 호텔에서 '더 퍼스트 룩'을 개최한다. LG전자는 이튿날 만달레이베이에서... 미국 테네시주 세탁기 공장에서 로봇의 작업 능력을 검증하는 한편 엔비디아와 협력해 내년까지 누적 50만...",
-          "src": "m-i",
+          "title": "삼성전자, 에어컨·보일러 하나로…냉방할 때 버리는 열로 온수 만든다",
+          "desc": "검증 ▲ 삼성전자가 공개한 가정용 히트펌프 ‘EHS 올인원’ 실외기 제품 이미지. [삼성전자] 삼성전자가... 가정에서 흔히 사용하는 에어컨과 냉장고도 같은 원리로 작동한다. 겨울철에는 실외기의 냉매가 외부 공기에서...",
+          "src": "sateconomy",
           "date": "12/27",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2035191",
-          "img": "https://cdn.m-i.kr/news/photo/202612/2035191_2036577_101.jpg"
+          "url": "https://sateconomy.co.kr/news/view/1065613199186649",
+          "img": "https://sateconomy.co.kr/news/data/20261227/p1065613199186649_643_thum.png?12"
         },
         {
-          "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
-          "desc": "삼성전자서비스는 제트봇 등 일부 로봇청소기의 충전대 주변에 좌우 각각 0.5m, 앞쪽 1m 이상 장애물이 없는 공간을 두도록 안내한다. 같은 안내에서는 충전대 앞에 사람이나 장애물이 있으면 적외선 신호가 반사돼...",
-          "src": "vegannews",
+          "title": "스스로 알아서 일하는 가전·로봇…CES 2027 ‘피지컬AI’ 격전",
+          "desc": "- 美 라스베이거스서 1월 6일부터 - 최고혁신상 46개 중 30개 韓기업 - 삼성전자, ‘더 퍼스트 룩’ 행사서... 세탁건조기 신제품을 선보일 예정이다. 삼성디스플레이는 나노갭 공정을 적용해 최대 밝기를 5200니트...",
+          "src": "kookje",
           "date": "12/27",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=431084",
-          "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17983057577133.jpg"
+          "url": "https://n.news.naver.com/mnews/article/658/0000165018?sid=101",
+          "img": "https://db.kookje.co.kr/news2000/photo/2026/1228/L20261228.22014008855i1.jpg?30"
         },
         {
-          "title": "1월의 라이프스타일 뉴스",
-          "desc": "문의 1588-5858 7 삼성전자, '비스포크 AI' 세탁건조기·에어드레서 제안 하이브리드 히트펌프 기술로 추운 날씨에도 안정적으로 건조하는 '비스포크 AI 콤보'와 패딩·코트·니트 등을 섬세하게 케어하는 '비스포크 AI...",
-          "src": "조선일보",
-          "date": "12/26",
-          "url": "http://woman.chosun.com/news/articleView.html?idxno=127043",
-          "img": "https://cdn.woman.chosun.com/news/thumbnail/202612/127043_157375_40_v150.jpg"
+          "title": "中가전, 韓 데이터센터 냉각시장 침투",
+          "desc": "중국 기업이 TV와 로봇청소기 등 가전을 넘어 한국 데이터센터 냉각 시장까지 진입한다. 마이디어는 국내... 삼성전자와 LG전자가 데이터센터 냉각 분야를 신성장 동력으로 낙점한 것과 마찬가지로 마이디어 역시...",
+          "src": "전자신문",
+          "date": "12/27",
+          "url": "https://n.news.naver.com/mnews/article/030/0003501063?sid=105",
+          "img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.a9b93c099a9e499e80cc6c118e492db6_P1.png"
         }
       ]
     },
@@ -60,6 +60,14 @@ window.NEWS_DATA = {
       "title": "자동차",
       "color": "#0d9488",
       "items": [
+        {
+          "title": "'현대냐? 삼성이냐?'…세계 3위 일궈낸 정주영의 결단",
+          "desc": "자동차산업에 막 뛰어든 삼성으로선 단숨에 현대차와 어깨를 나란히 할 기회가 생겼다. 포드는 아시아 시장 공략의 교두보로 기아차를 점찍었다. 새 주인을 찾기는 쉽지 않았다. 걸림돌은 기아차와 자회사...",
+          "src": "한국경제",
+          "date": "12/27",
+          "url": "https://n.news.naver.com/mnews/article/015/0005370149?sid=101",
+          "img": "https://img.hankyung.com/photo/202612/AA.46858144.1.jpg"
+        },
         {
           "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
           "desc": "다만 증권사들은 내년 현대차와 기아의 자동차 판매량이 증가할 것으로 내다보면서도 영업이익 개선 여부를 놓고는 상반된 전망을 내놨다. 하나증권은 내년 현대차와 기아의 합산 자동차 판매량을 올해보다 약 4...",
@@ -82,14 +90,6 @@ window.NEWS_DATA = {
           "src": "newsprime",
           "date": "12/24",
           "url": "http://www.newsprime.co.kr/news/article.html?no=760788",
-          "img": "https://www.newsprime.co.kr/data/photos/cdn/20261252/art_760788_1798101459.png"
-        },
-        {
-          "title": "[밀물썰물] 테슬라 FSD",
-          "desc": "그 와중에 애플은 기아에게 자동차 생산을 함께 하자고 타진하기도 했다. 10년 후, 2024년 애플은 결국... 현대차는 늦었다는 것을 인정하고 2년 후엔 따라잡겠다고 밝혔다. 국토교통부도 내년 3000대 실험 차량을 도시에...",
-          "src": "busan",
-          "date": "12/24",
-          "url": "https://n.news.naver.com/mnews/article/082/0001413434?sid=110",
           "img": ""
         }
       ]
@@ -141,12 +141,20 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "삼성전자도 뚫렸다…제조 대기업 덮치는 해킹 공포",
+          "desc": "영국 정부는 부품 공급망의 연쇄적인 피해를 막기 위해 금융지원에 나섰다. 영국 사이버모니터링센터(CMC)... 국내 제조기업 가운데 대규모 정보보호 투자를 집행하는 삼성전자도 협력사의 보안 취약점을 이용한 사이버...",
+          "src": "4th",
+          "date": "12/27",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2124985",
+          "img": "https://cdn.4th.kr/news/thumbnail/202612/2124985_229354_5146_v150.jpg"
+        },
+        {
           "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되...",
           "desc": "반면 기관은 대장주 삼성전자와 SK하이닉스를 중심으로 매수에 나섰다. 지난주 외국인·개미 주식... 아래 부품은 기존 자동차 협력사가 공급하는 구조라고 분석했다. 중국의 수출 규제는 변수다. 중국은 29일부터...",
           "src": "한국경제",
           "date": "12/26",
           "url": "https://n.news.naver.com/mnews/article/015/0005369986?sid=101",
-          "img": ""
+          "img": "https://img.hankyung.com/photo/202612/99.33181049.1.jpg"
         },
         {
           "title": "애플의 절제된 AI 전략... LG이노텍·삼성전기에 미칠 영향은?",
@@ -163,14 +171,6 @@ window.NEWS_DATA = {
           "date": "12/25",
           "url": "https://www.youthdaily.co.kr/news/article.html?no=231621",
           "img": "https://www.youthdaily.co.kr/data/photos/20261252/art_17980787516271_01c42b.jpg"
-        },
-        {
-          "title": "내년 AI 서버 성장률 전망치 또 하향…美 규제·공급난 '겹악재'",
-          "desc": "실제 엔비디아는 지난달 델과 수퍼마이크로 등 서버 제조 협력사에 말레이시아·싱가포르·태국... AI 서버 시장의 성장률 하향 조정은 삼성전자와 SK하이닉스 등 국내 메모리 반도체 기업의 중장기 실적에도 영향을...",
-          "src": "아주경제",
-          "date": "12/24",
-          "url": "https://www.ajunews.com/view/20261224191114164",
-          "img": "https://image.ajunews.com/content/image/2026/12/24/20261224191416825718.jpg"
         }
       ]
     },
@@ -221,70 +221,70 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "AI에이전트는 늘어나는데 국가차원 활용·관리실태 파악도 안된다",
-          "desc": "경제협력개발기구(OECD) 등 국제기구에도 공식 통계로 제공돼 주요국의 기술 도입·활용 수준을 비교하고 국내 산업의 현주소를 진단하는 지표로 쓰인다. AI 에이전트, 네트워크 타고 전체 시스템 위협하기도 AI...",
-          "src": "파이낸셜뉴스",
+          "title": "대구시, '패션 제조 소싱 플랫폼(FAMP)' 서비스 개시",
+          "desc": "대구·경북 제조 기업 558개 사 정보 집약 AI 기반 맞춤형 생산처 매칭 서비스 도입 대구광역시(시장 추경호)가... 섬유개발연구원은 향후 AI 기술을 접목해 제품 특성과 발주 조건에 적합한 생산처를 추천하고, 생산 단가와...",
+          "src": "apparelnews",
           "date": "12/27",
-          "url": "https://n.news.naver.com/mnews/article/014/0005624946?sid=105",
-          "img": "https://image.fnnews.com/resource/media/image/2026/12/17/202612171120251412_e.jpg"
+          "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229878",
+          "img": "https://www.apparelnews.co.kr/upfiles/manage/202612/d3fff9630705e926c46e560dbd9a6aba.png"
         },
         {
-          "title": "[뉴겜 브리프] 브이파이브, 모바일 MMORPG '드로이얀M' 사전예약 外",
-          "desc": "사냥과 AI 모드도 지원한다. 정식 출시와 함께 첫 시즌인 S0 '집결'을 운영한다. 앞서 48만 명 이상의 이용자가 참여한 시즌제 도입 투표에서 89%의 찬성을 얻었다. 첫 시즌에서는 '신의 폐허' 보스전, '신운쟁패...",
-          "src": "worktoday",
+          "title": "[칼럼] 이덕훈 전 총장의 '한일경제공동체와 안보공동체의 가능성(2)'",
+          "desc": "과거 한일 경제협력이 일본의 자본과 기술을 한국이 도입하는 수직적·보완적 관계를 중심으로... 효율적 활용 최 회장은 양국이 경제적으로 통합할 경우 약 6조 달러 규모의 경제권을 형성하고, 미국·EU·중국에 이어...",
+          "src": "gukjenews",
           "date": "12/27",
-          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94467",
-          "img": "http://www.worktoday.co.kr/news/thumbnail/202612/94467_136026_4341_v150.jpg"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793822",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3793822_3982898_3844.png"
         },
         {
-          "title": "강원도, 공무원 임용시험 부정행위 방지 강화…전파탐지기 16대 도입",
-          "desc": "시범 도입을 완료했다. 이번 대책은 AI 기술 발전과 스마트기기 확산으로 육안 식별이 어려운 초소형 카메라와 스마트안경 등을 활용한 부정행위 가능성이 높아지면서 마련됐다. 도는 기존 사후 적발 중심의 시험...",
-          "src": "shinailbo",
+          "title": "경북농업의 달라진 1년 … AI가 일하는 밭, 중국으로 간 국산 포도",
+          "desc": "의성에서는 전국 최초로 자두 다축평면수형을 도입했다. 2027년에는 영주 참깨와 영천 마늘, 상주 기능성 검정콩 등 신규 특화작목 모델을 발굴해 기술 보급을 확대할 계획이다. ■ 경험에 의존하던 농업, AI·로봇으로...",
+          "src": "pressian",
           "date": "12/27",
-          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099535",
-          "img": "https://www.shinailbo.co.kr/image/logo/snslogotrans_20260213013714.png"
+          "url": "https://n.news.naver.com/mnews/article/002/0002472205?sid=102",
+          "img": ""
         },
         {
-          "title": "분당차병원 상급종합병원 지정…2029년 새 병원·첨단바이오 거점 추진",
-          "desc": "병원은 이번 지정을 계기로 중증질환 패스트트랙을 도입해 진단부터 치료까지 걸리는 시간을 줄이고... 패스트트랙과 글로벌 신약 임상시험을 확대하고 AI 기술을 활용한 의료 혁신을 추진하겠다\"고 말했다. 성남=",
-          "src": "kihoilbo",
+          "title": "[한국보건산업진흥원 2026년 창업도약패키지 선정기업] 아파트 등 공동...",
+          "desc": "둘째는 AI 및 데이터 기술을 활용한 자산·가동률 관리 역량이다. 자체 AI 운영 플랫폼을 통해 충전기... 전면 도입해 실생활 충전 장벽을 낮췄습니다. 아울러 최근에는 낮 시간대 충전을 독려하는 정부의 전력 수급...",
+          "src": "한국경제",
           "date": "12/27",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045312",
-          "img": "https://cdn.kihoilbo.co.kr/news/photo/202612/3045312_590311_3950.jpg"
+          "url": "https://magazine.hankyung.com/job-joy/article/202612262715d",
+          "img": "https://img.hankyung.com/photo/202612/AD.46850455.1.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성 이재용, 새해 1월2일 사장단 소집…미래 성장사업 전략 논의",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099569",
-      "img": "https://cdn.shinailbo.co.kr/news/photo/202612/5099569_2096544_2310.png"
+      "title": "이재용 회장, CES 앞두고 삼성 사장단 소집…1월 2일 신년 만찬",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92306",
+      "img": "https://cdn.industrynews.co.kr/news/photo/202612/92306_114749_3237.jpg"
     },
     {
-      "title": "휴머노이드부터 AI 가전까지…K-가전, CES서 미래 기술 패권 경쟁",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035191",
-      "img": "https://cdn.m-i.kr/news/photo/202612/2035191_2036577_101.jpg"
+      "title": "삼성전자, 에어컨·보일러 하나로…냉방할 때 버리는 열로 온수 만든다",
+      "url": "https://sateconomy.co.kr/news/view/1065613199186649",
+      "img": "https://sateconomy.co.kr/news/data/20261227/p1065613199186649_643_thum.png?12"
     },
     {
-      "title": "로봇청소기 충전대 옆 공간, 복귀할 때 필요",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=431084",
-      "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17983057577133.jpg"
+      "title": "스스로 알아서 일하는 가전·로봇…CES 2027 ‘피지컬AI’ 격전",
+      "url": "https://n.news.naver.com/mnews/article/658/0000165018?sid=101",
+      "img": "https://db.kookje.co.kr/news2000/photo/2026/1228/L20261228.22014008855i1.jpg?30"
     },
     {
-      "title": "1월의 라이프스타일 뉴스",
-      "url": "http://woman.chosun.com/news/articleView.html?idxno=127043",
-      "img": "https://cdn.woman.chosun.com/news/thumbnail/202612/127043_157375_40_v150.jpg"
+      "title": "中가전, 韓 데이터센터 냉각시장 침투",
+      "url": "https://n.news.naver.com/mnews/article/030/0003501063?sid=105",
+      "img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.a9b93c099a9e499e80cc6c118e492db6_P1.png"
+    },
+    {
+      "title": "'현대냐? 삼성이냐?'…세계 3위 일궈낸 정주영의 결단",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370149?sid=101",
+      "img": "https://img.hankyung.com/photo/202612/AA.46858144.1.jpg"
     },
     {
       "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
       "url": "https://www.newsway.co.kr/news/view?ud=2026122314505677653",
       "img": "https://nimage.newsway.co.kr/photo/2026/12/23/20261223009703_1200.png"
-    },
-    {
-      "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
-      "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517874_501859_4738_v150.jpg"
     }
   ]
 };
