@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.28 (월) 15:44",
+  "updatedAt": "2026.12.29 (화) 04:07",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자 \"700만원 쏜다\" 파격…갤럭시 폰도 싸게 판다",
-          "desc": "행사 품목을 구독할 경우 7개월간 월 가전 구독료가 50% 할인된다. 삼성전자 멤버십 포인트도 최대 7%로 적립할 수 있다. 신규 고객이 2개 이상 품목을 구독하면 추가로 최대 7% 할인 혜택이 주어진다. 구독 제휴카드로...",
-          "src": "한국경제",
-          "date": "12/28",
-          "url": "https://n.news.naver.com/mnews/article/015/0005370427?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/01.46865607.1.jpg"
+          "title": "붉은 양의 해 첫 달, 증시 붉게 물들까",
+          "desc": "1월 초 삼성전자 4분기 잠정실적과 주주환원 발표도 챙겨야 할 이벤트다. 김 이사는 \"1월 국내 증시에서... 이어 \"상승세가 둔화했던 업종에는 저가매수세가 유입될 수 있다\"며 \"하드웨어와 가전이 해당한다. 최근 많이...",
+          "src": "머니투데이",
+          "date": "12/29",
+          "url": "https://n.news.naver.com/mnews/article/008/0005461123?sid=101",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122819485028862_1.jpg"
         },
         {
-          "title": "[단독] 삼성전자, '휘어지는 회전축' 로봇손 특허…작고 가벼워도 강한...",
-          "desc": "삼성전자는 내달 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드를 처음 선보일 예정이다. 이 휴머노이드는 한 손당 20개씩 양손에 총 40개의 모터를 탑재한...",
-          "src": "이데일리",
+          "title": "삼성전자, 2027 세일 페스타 1월 1일 시작…가전·스마트폰 구매 시 최대...",
+          "desc": "따라 삼성전자 포인트를 제공하는 '삼세페 패키지'를 마련하고 최대 700만원 상당의 혜택을 제공한다. 대상 품목은 △TV·모니터·사이니지 △냉장고·오븐·후드·식기세척기 등 주방 가전 △세탁건조기·의류청정기 등...",
+          "src": "woodkorea",
           "date": "12/28",
-          "url": "https://n.news.naver.com/mnews/article/018/0006431732?sid=105",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122801003313000347271.jpg"
+          "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93463",
+          "img": "https://cdn.woodkorea.co.kr/news/photo/202612/93463_107058_116.jpg"
         },
         {
-          "title": "[줌인] 삼성전자가 AI에 거는 승부...TV를 팔고 끝나는 시대는 지났다",
-          "desc": "스마트폰에 이어 거실의 AI 주도권까지 삼성전자의 AI TV 전략은 콘텐츠 사업에만 한정되지 않는다. 냉장고와 세탁기, 에어컨, 스마트폰 등을 연결하는 스마트홈 사업과도 맞물려 있다. 삼성전자가 공개한 자료에...",
-          "src": "dailypop",
+          "title": "구독·렌털 상품 총비용 공개 '움직임'…삼성·LG 영향은",
+          "desc": "총비용 표시 의무 품목 냉장고·세탁기 등으로 '확대' 이은희 교수 \"프리미엄 차별화 없을 시 소비자 외면 '우려'\" 삼성전자와 LG전자 불황에 강한 구독 사업을 키우고 있는 가운데 향후 사업에 영향을 끼칠 수 있는 정책...",
+          "src": "srtimes",
           "date": "12/28",
-          "url": "http://www.dailypop.kr/news/articleView.html?idxno=106316",
-          "img": "http://www.dailypop.kr/news/thumbnail/202612/106316_175577_112_v150.jpg"
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=221482",
+          "img": "https://cdn.srtimes.kr/news/thumbnail/202612/221482_226588_2542_v150.jpg"
         },
         {
           "title": "알아서 다 해주는 ‘스마트홈’ 기술 어디까지 왔을까",
@@ -82,7 +82,7 @@ window.NEWS_DATA = {
           "src": "핀포인트뉴스",
           "date": "12/24",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
-          "img": "https://www.pinpointnews.co.kr/news/photo/202612/517874_501859_4738.png"
+          "img": "https://cdn.pinpointnews.co.kr/news/photo/202612/517874_501859_4738.png"
         },
         {
           "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "이재용, 홍콩서 새해 승부수 찾을까…사장단 만찬 앞둔 연말 행보",
-          "desc": "중화권 고객·협력사와 쌓아온 관계를 돌아보며 삼성의 다음 사업 기회를 점검하는 계기가 될지 주목된다.... 삼성전자는 반도체와 디스플레이, 삼성전기의 전자부품, 하만의 차량용 오디오·인포테인먼트 등 자동차에...",
-          "src": "mydaily",
+          "title": "[개인정보 이럴수가-상] 유출 신고 3.4배 폭증…기업 대응은 여전히 늑...",
+          "desc": "삼성전자 반도체 부문에서는 협력사의 소스코드 저장소가 해킹되면서 업무용 클라우드 인증서가... 자동차부품 업체는 20여일이 걸렸다. 시스템 재구축과 매출 감소 등을 합산한 피해는 44억원으로 추산됐다. 올해...",
+          "src": "newskr",
           "date": "12/28",
-          "url": "https://n.news.naver.com/mnews/article/117/0004136544?sid=105",
-          "img": "https://img.mydaily.co.kr/photos/2026/12/28/2026122811520612773_x.jpg"
+          "url": "http://www.newskr.kr/news/articleView.html?idxno=109327",
+          "img": "https://cdn.newskr.kr/news/thumbnail/202612/109327_98960_4814_v150.jpg"
         },
         {
-          "title": "산골 소년에서 ‘회장님’으로…삼성 사로잡고 ‘1조 기업’ 노린다[비...",
-          "desc": "삼성전자 휴대전화 부품 협력사에서 근무하던 곽 회장의 눈에 들어온 것은 산업용 테이프였다. 당시만 해도 점착제와 접착제의 차이조차 몰랐던 그는 글로벌 소재 기업인 3M의 연구소를 찾아가 제조 공정부터 성능 시험...",
-          "src": "헤럴드경제",
+          "title": "4000억원 쓴 삼성도 당했다…보안 아킬레스건 된 협력사",
+          "desc": "삼성전자가 외부 협력사 해킹 여파로 임직원 개인정보 유출 피해를 입으면서 파장이 일고 있다. 연간... 2024년 현대자동차와 기아는 1차 부품 협력사가 해킹당하면서 신차 개발 현황과 양산 일정, 국내외 공장별...",
+          "src": "newsway",
           "date": "12/28",
-          "url": "https://n.news.naver.com/mnews/article/016/0002742151?sid=101",
-          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/28/news-p.v1.20261228.afcc9061aa3f48c9976409ac5c6eae13_P1.png"
+          "url": "https://www.newsway.co.kr/news/view?ud=2026122812055824030",
+          "img": "https://nimage.newsway.co.kr/photo/2026/12/28/20261228009837_1200.png"
         },
         {
-          "title": "[데스크칼럼] 8K TV, 지금은 접을 때가 아니다...삼성전자가 지켜가는 미...",
-          "desc": "주요 TV 제조사 가운데 8K 라인업을 유지하는 곳은 사실상 삼성전자만 남았다. 시장조사업체 옴디아에... 연구 인력은 흩어지고, 부품 공급망은 사라지고, 협력사는 다른 일감을 찾아 떠난다. 수요가 생긴 뒤에 다시...",
-          "src": "koreareport",
+          "title": "“반도체 웃을 때 디스플레이 운다”… 내년 시장 성장률 0.1% ‘제자리...",
+          "desc": "등 전자기기 제조사들은 디스플레이 협력사에 패널 납품가를 낮추도록 압박하고 있다. 이와 더불어 디스플레이 제조사들은 화면에 전기 신호를 발신하는 구동칩 등 반도체 부품 가격 상승으로 자체적인 생산 단가...",
+          "src": "kmib",
           "date": "12/28",
-          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56445",
-          "img": "https://cdn.koreareport.co.kr/news/photo/202612/56445_60175_346.jpg"
+          "url": "https://n.news.naver.com/mnews/article/005/0001893827?sid=101",
+          "img": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/28/.cache/512/20261228500979.jpg"
         },
         {
-          "title": "[SV 리포트] 반도체에 친환경 기술을 입히다…삼성전자의 ESG 혁신",
-          "desc": "◇ 협력사가 성장해야 반도체도 성장…상생경영으로 산업 생태계 강화 삼성전자는 반도체 소재·부품·장비(소부장) 협력사의 기술 경쟁력 강화와 ESG 경영 확산에도 힘을 쏟고 있다. 반도체 산업은 소재와 부품, 장비...",
-          "src": "socialvalue",
+          "title": "[집중취재] 휴머노이드 97% 장악한 중국, 기술 수출통제…K로봇엔 오히...",
+          "desc": "또한 삼성전자 로봇사업부는 현대차그룹의 부품 협력사들과 협업 가능성을 타진한 것으로 알려졌는데요. 로봇의 관절을 움직이는 액추에이터와 감속기 등 구동장치가 주요 협력 대상으로 꼽힙니다. 삼성은 반도체와...",
+          "src": "MBN",
           "date": "12/28",
-          "url": "https://www.socialvalue.kr/news/view/1065593629164938",
-          "img": "http://www.socialvalue.kr/news/data/20261224/p1065593629164938_668_thum.jpg"
+          "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993365",
+          "img": "https://imgmm.mbn.co.kr/vod/news/103/2026/12/28/20261228161038_10_103_0_MM1005993365_4_322.jpg"
         }
       ]
     },
@@ -186,7 +186,7 @@ window.NEWS_DATA = {
           "src": "전자신문",
           "date": "12/18",
           "url": "https://n.news.naver.com/mnews/article/030/0003498525?sid=102",
-          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.845fea31184545a683b77fe70aa7841c_P1.png"
+          "img": ""
         },
         {
           "title": "[한국단자 줌인]① 車 넘어 휴머노이드…글로벌 공급망 확대 승부수는",
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "조선·해운 상생, 중소조선·연안해운까지 넓힌다",
-          "desc": "일감·금융·기술 3대 과제를 중심으로 한 중소조선 지원책을 내놓고, 대형 조선·해운사 중심이던... 중소조선이 활용할 수 있는 운항·기관 AI 모델을 개발한다. 해상풍력 지원선(CTV, SOV), 친환경 예인선 등 새로운...",
-          "src": "weeklytrade",
-          "date": "12/28",
-          "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=102933",
+          "title": "감독관 홀로 갑질 판단…불복 악순환 불렀다",
+          "desc": "방식을 도입해야 한다고 제언한다. 김성호 노무법인 해담 노무사는 “조사는 감독관, 실질적 판단은... 소위원회로 운영해 감독관의 부담도 덜어야 한다”고 설명했다. [본 이미지는 AI 기술을 활용해 제작되었습니다.]",
+          "src": "이데일리",
+          "date": "12/29",
+          "url": "https://n.news.naver.com/mnews/article/018/0006431929?sid=102",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122901003411400357891.jpg"
+        },
+        {
+          "title": "'나이트 크로우W' 개발사 매드엔진, 게임 개발 전반에 AI 접목…전사 교...",
+          "desc": "앞서 매드엔진은 올해 사내 첫 AI 전문 조직인 AI 기술센터를 신설한 바 있다. 이 센터는 각 조직이 AI를 업무에 도입하고 활용할 수 있게 다양한 분야에서 지원하는 역할을 맡고 있다. 현재 개발 중인 작품 중 '나이트...",
+          "src": "xportsnews",
+          "date": "12/29",
+          "url": "https://m.sports.naver.com/esports/article/311/0002094020",
           "img": ""
         },
         {
-          "title": "[52시간제 딜레마] 해외는 R&D 근로시간 유연화…한국은 노사 대립 여전",
-          "desc": "com [사진=게티이미지뱅크] 반도체·인공지능(AI) 등 첨단산업의 연구개발(R&D) 경쟁력 확보를 위한 주 52시간제 적용 예외를 두고 노사 간 이견이 이어지고 있다. 산업계는 기술 경쟁에서 연구개발 속도를 높이려면...",
-          "src": "아주경제",
-          "date": "12/28",
-          "url": "https://www.ajunews.com/view/20261228142619927",
-          "img": "https://image.ajunews.com/content/image/2026/12/28/20261228152821661755.jpg"
+          "title": "'도구' 넘어 '동반자'로 사람과 공존…AI 사피엔스 시대 열렸다",
+          "desc": "기술이 앞서고 규칙이 뒤따르는 사이 선택은 개인과 기업, 국가 모두의 몫이 됐다. 빌 게이츠 MS 창업자는 AI 도입을 막거나 늦추는 '인간전용구역'을 제안했다. 돌봄과 보육처럼 사람의 공감이 필요한 분야가...",
+          "src": "머니투데이",
+          "date": "12/29",
+          "url": "https://n.news.naver.com/mnews/article/008/0005461129?sid=105",
+          "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122008415075819_3.jpg"
         },
         {
-          "title": "금융위, 금융권 양자내성암호 전환 추진…인터넷뱅킹·카드결제부터 적...",
-          "desc": "양자컴퓨터를 활용한 공격에도 대응할 수 있도록 설계된 차세대 암호기술이다. 금융당국은 인공지능(AI)과... 기술적인 검토를 지원한다. ◆ 국민은행 기술검증·하나카드 시범 적용…네이버페이·토스페이먼츠 도입 일부...",
-          "src": "팝콘뉴스",
-          "date": "12/28",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=145665",
-          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/145665_173138_390_v150.jpg"
-        },
-        {
-          "title": "무신사, 신입 개발자 ‘프로덕트 엔지니어’로 선발…무키즈 2기 모집",
-          "desc": "AI를 활용해 문제를 해결하고, 개발한 기능이 실제 고객 경험과 사업 지표에 어떤 변화를 가져왔는지 확인하는 역할까지 맡는다. 무신사는 경력직 채용에 먼저 도입한 PE 체계를 신입 공채로 확대했다. 신입 개발자들이...",
-          "src": "news2day",
-          "date": "12/28",
-          "url": "https://www.news2day.co.kr/article/20261228500183",
-          "img": "https://cdn.news2day.co.kr/data2/content/image/2026/12/28/.cache/512/20261228500181.jpg"
+          "title": "SKT·카카오, '모두의 AI' 손본다...전화 처리 용량 4배로 늘리고 예약 ...",
+          "desc": "27일 과학기술정보통신부는 지난 15일 모두아이 출시 이후 국민들이 보내온 의견을 반영한 서비스 개선 사항과 신규 기능 도입 계획을 공개했다.SK텔레콤은 이달 마지막 주 이용자의 전화를 AI에 연결해 주는 서버를...",
+          "src": "insight",
+          "date": "12/29",
+          "url": "https://www.insight.co.kr/news/587625",
+          "img": "https://img.insight.co.kr/static/2026/12/28/1200/img_20261228231826_k0cqq2c1.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자 \"700만원 쏜다\" 파격…갤럭시 폰도 싸게 판다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370427?sid=101",
-      "img": "https://img.hankyung.com/photo/202612/01.46865607.1.jpg"
+      "title": "붉은 양의 해 첫 달, 증시 붉게 물들까",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461123?sid=101",
+      "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122819485028862_1.jpg"
     },
     {
-      "title": "[단독] 삼성전자, '휘어지는 회전축' 로봇손 특허…작고 가벼워도 강한...",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431732?sid=105",
-      "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122801003313000347271.jpg"
+      "title": "삼성전자, 2027 세일 페스타 1월 1일 시작…가전·스마트폰 구매 시 최대...",
+      "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93463",
+      "img": "https://cdn.woodkorea.co.kr/news/photo/202612/93463_107058_116.jpg"
     },
     {
-      "title": "[줌인] 삼성전자가 AI에 거는 승부...TV를 팔고 끝나는 시대는 지났다",
-      "url": "http://www.dailypop.kr/news/articleView.html?idxno=106316",
-      "img": "http://www.dailypop.kr/news/thumbnail/202612/106316_175577_112_v150.jpg"
+      "title": "구독·렌털 상품 총비용 공개 '움직임'…삼성·LG 영향은",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=221482",
+      "img": "https://cdn.srtimes.kr/news/thumbnail/202612/221482_226588_2542_v150.jpg"
     },
     {
       "title": "알아서 다 해주는 ‘스마트홈’ 기술 어디까지 왔을까",
