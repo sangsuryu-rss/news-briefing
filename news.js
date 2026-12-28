@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.28 (월) 08:57",
+  "updatedAt": "2026.12.28 (월) 15:44",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자, ‘2027 삼성전자 세일 페스타’ 개최…\"최대 700만원 포인트 ...",
-          "desc": "삼성전자가 내년 1월 1일부터 2월 15일까지 전국 오프라인 매장과 삼성닷컴 등 온라인 채널에서 ‘2027 삼성전자 세일 페스타’를 진행한다고 28일 밝혔다. 7회째를 맞는 이번 행사는 기존 가전과 IT 제품에 갤럭시 Z...",
-          "src": "서울경제TV",
+          "title": "삼성전자 \"700만원 쏜다\" 파격…갤럭시 폰도 싸게 판다",
+          "desc": "행사 품목을 구독할 경우 7개월간 월 가전 구독료가 50% 할인된다. 삼성전자 멤버십 포인트도 최대 7%로 적립할 수 있다. 신규 고객이 2개 이상 품목을 구독하면 추가로 최대 7% 할인 혜택이 주어진다. 구독 제휴카드로...",
+          "src": "한국경제",
           "date": "12/28",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612280014",
-          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/28/sentv20261228000010.jpg"
+          "url": "https://n.news.naver.com/mnews/article/015/0005370427?sid=101",
+          "img": "https://img.hankyung.com/photo/202612/01.46865607.1.jpg"
         },
         {
-          "title": "삼성전자, 내년 1월 1일부터 '2027 삼성전자 세일 페스타'…스마트폰까...",
-          "desc": "따라 삼성전자 포인트를 지급하는 '삼세페 패키지'를 운영한다. 구매 조건에 따라 최대 700만원 상당의 혜택을 제공한다. 대상 품목은 TV·모니터·사이니지, 냉장고·오븐·후드·식기세척기 등 주방 가전, 세탁건조기...",
-          "src": "econonews",
+          "title": "[단독] 삼성전자, '휘어지는 회전축' 로봇손 특허…작고 가벼워도 강한...",
+          "desc": "삼성전자는 내달 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드를 처음 선보일 예정이다. 이 휴머노이드는 한 손당 20개씩 양손에 총 40개의 모터를 탑재한...",
+          "src": "이데일리",
           "date": "12/28",
-          "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449286",
-          "img": "https://cdn.econonews.co.kr/news/thumbnail/202612/449286_378658_1556_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/018/0006431732?sid=105",
+          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122801003313000347271.jpg"
         },
         {
-          "title": "삼성전자, 2027 삼성전자 세일 페스타 진행",
-          "desc": "삼성전자 세일 페스타'를 진행한다고 28일 밝혔다. 사진은 모델이 '2027 삼성전자 세일 페스타' 행사 제품인 비스포크 AI 세탁기와 건조기를 체험하는 모습. (사진=삼성전자 제공) 2026.12.28. *재판매 및 DB 금지",
-          "src": "뉴시스",
+          "title": "[줌인] 삼성전자가 AI에 거는 승부...TV를 팔고 끝나는 시대는 지났다",
+          "desc": "스마트폰에 이어 거실의 AI 주도권까지 삼성전자의 AI TV 전략은 콘텐츠 사업에만 한정되지 않는다. 냉장고와 세탁기, 에어컨, 스마트폰 등을 연결하는 스마트홈 사업과도 맞물려 있다. 삼성전자가 공개한 자료에...",
+          "src": "dailypop",
           "date": "12/28",
-          "url": "https://n.news.naver.com/mnews/article/003/0014408844?sid=101",
-          "img": "https://img1.newsis.com/2026/12/28/NISI20261228_0002332487_web.jpg"
+          "url": "http://www.dailypop.kr/news/articleView.html?idxno=106316",
+          "img": "http://www.dailypop.kr/news/thumbnail/202612/106316_175577_112_v150.jpg"
         },
         {
           "title": "알아서 다 해주는 ‘스마트홈’ 기술 어디까지 왔을까",
@@ -82,7 +82,7 @@ window.NEWS_DATA = {
           "src": "핀포인트뉴스",
           "date": "12/24",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
-          "img": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/517874_501859_4738_v150.jpg"
+          "img": "https://www.pinpointnews.co.kr/news/photo/202612/517874_501859_4738.png"
         },
         {
           "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "이재용, 홍콩서 새해 승부수 찾을까…사장단 만찬 앞둔 연말 행보",
+          "desc": "중화권 고객·협력사와 쌓아온 관계를 돌아보며 삼성의 다음 사업 기회를 점검하는 계기가 될지 주목된다.... 삼성전자는 반도체와 디스플레이, 삼성전기의 전자부품, 하만의 차량용 오디오·인포테인먼트 등 자동차에...",
+          "src": "mydaily",
+          "date": "12/28",
+          "url": "https://n.news.naver.com/mnews/article/117/0004136544?sid=105",
+          "img": "https://img.mydaily.co.kr/photos/2026/12/28/2026122811520612773_x.jpg"
+        },
+        {
+          "title": "산골 소년에서 ‘회장님’으로…삼성 사로잡고 ‘1조 기업’ 노린다[비...",
+          "desc": "삼성전자 휴대전화 부품 협력사에서 근무하던 곽 회장의 눈에 들어온 것은 산업용 테이프였다. 당시만 해도 점착제와 접착제의 차이조차 몰랐던 그는 글로벌 소재 기업인 3M의 연구소를 찾아가 제조 공정부터 성능 시험...",
+          "src": "헤럴드경제",
+          "date": "12/28",
+          "url": "https://n.news.naver.com/mnews/article/016/0002742151?sid=101",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/28/news-p.v1.20261228.afcc9061aa3f48c9976409ac5c6eae13_P1.png"
+        },
+        {
           "title": "[데스크칼럼] 8K TV, 지금은 접을 때가 아니다...삼성전자가 지켜가는 미...",
           "desc": "주요 TV 제조사 가운데 8K 라인업을 유지하는 곳은 사실상 삼성전자만 남았다. 시장조사업체 옴디아에... 연구 인력은 흩어지고, 부품 공급망은 사라지고, 협력사는 다른 일감을 찾아 떠난다. 수요가 생긴 뒤에 다시...",
           "src": "koreareport",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "12/28",
           "url": "https://www.socialvalue.kr/news/view/1065593629164938",
           "img": "http://www.socialvalue.kr/news/data/20261224/p1065593629164938_668_thum.jpg"
-        },
-        {
-          "title": "최태원이 판을 깔고, 곽노정이 그 위에 반도체를 쌓았다",
-          "desc": "삼성전자와 마이크론이 추격하는 가운데 두 사람이 HBM 선두를 지킬 수 있을지가 내년의 과제다. 최태원... 국내 소재·부품·장비 협력사 육성에는 5년간 1조4000억원을 투입하고, 1000억원 규모의 ‘R&D 도전 보상제’...",
-          "src": "economist",
-          "date": "12/28",
-          "url": "https://n.news.naver.com/mnews/article/243/0000107641?sid=105",
-          "img": "https://economist.co.kr/data/ecn/image/2026/12/21/ecn20261221000025.800x.0.jpg"
-        },
-        {
-          "title": "삼성전자도 뚫렸다…제조 대기업 덮치는 해킹 공포",
-          "desc": "영국 정부는 부품 공급망의 연쇄적인 피해를 막기 위해 금융지원에 나섰다. 영국 사이버모니터링센터(CMC)... 국내 제조기업 가운데 대규모 정보보호 투자를 집행하는 삼성전자도 협력사의 보안 취약점을 이용한 사이버...",
-          "src": "4th",
-          "date": "12/27",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2124985",
-          "img": "https://cdn.4th.kr/news/thumbnail/202612/2124985_229354_5146_v150.jpg"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "경기콘텐츠진흥원, 게임 개발 AI 가이드북 4종 공개",
-          "desc": "AI 활용 방법, 실제 프롬프트, 결과물 검증 기준과 함께 개발 과정에서 발생한 시행착오와 기술적 한계, 해결 방안 등이 수록됐다. 탁용석 경콘진 원장은 “이번 가이드북이 AI 기술 도입에 어려움을 겪는 중소 게임...",
-          "src": "서울신문",
+          "title": "조선·해운 상생, 중소조선·연안해운까지 넓힌다",
+          "desc": "일감·금융·기술 3대 과제를 중심으로 한 중소조선 지원책을 내놓고, 대형 조선·해운사 중심이던... 중소조선이 활용할 수 있는 운항·기관 AI 모델을 개발한다. 해상풍력 지원선(CTV, SOV), 친환경 예인선 등 새로운...",
+          "src": "weeklytrade",
           "date": "12/28",
-          "url": "https://www.metroseoul.co.kr/article/20261228500060",
+          "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=102933",
           "img": ""
         },
         {
-          "title": "케이뱅크, 구로에 AI 전용 데이터센터 신설…GPU 통합관리 체계 구축",
-          "desc": "기존 뱅킹 시스템의 안정성을 유지하면서 새로운 AI 기술을 금융서비스에 적용할 수 있도록 설계했다. GPU 플랫폼을 활용한 연산 자원 관리 방식도 도입했다. AI 서비스마다 연산 자원을 개별적으로 배정하는 방식에서...",
+          "title": "[52시간제 딜레마] 해외는 R&D 근로시간 유연화…한국은 노사 대립 여전",
+          "desc": "com [사진=게티이미지뱅크] 반도체·인공지능(AI) 등 첨단산업의 연구개발(R&D) 경쟁력 확보를 위한 주 52시간제 적용 예외를 두고 노사 간 이견이 이어지고 있다. 산업계는 기술 경쟁에서 연구개발 속도를 높이려면...",
+          "src": "아주경제",
+          "date": "12/28",
+          "url": "https://www.ajunews.com/view/20261228142619927",
+          "img": "https://image.ajunews.com/content/image/2026/12/28/20261228152821661755.jpg"
+        },
+        {
+          "title": "금융위, 금융권 양자내성암호 전환 추진…인터넷뱅킹·카드결제부터 적...",
+          "desc": "양자컴퓨터를 활용한 공격에도 대응할 수 있도록 설계된 차세대 암호기술이다. 금융당국은 인공지능(AI)과... 기술적인 검토를 지원한다. ◆ 국민은행 기술검증·하나카드 시범 적용…네이버페이·토스페이먼츠 도입 일부...",
           "src": "팝콘뉴스",
           "date": "12/28",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=145579",
-          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/145579_173046_5515_v150.jpg"
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=145665",
+          "img": "https://cdn.popcornnews.net/news/thumbnail/202612/145665_173138_390_v150.jpg"
         },
         {
-          "title": "이기형 김포시장 , 내년도 시민 삶의 질 높인다…\" 안전망 강화·도시 인...",
-          "desc": "통진도호부와 덕포진, 문수산성 등 역사문화자원은 보존과 활용을 병행한다. 지역 축제와 관광사업도... 구래파출소 신설 지원과 방범 CCTV 확대, AI 보안관제 도입을 통해 생활안전 체계도 보완한다. 환경 분야는 폐기물...",
-          "src": "ic",
+          "title": "무신사, 신입 개발자 ‘프로덕트 엔지니어’로 선발…무키즈 2기 모집",
+          "desc": "AI를 활용해 문제를 해결하고, 개발한 기능이 실제 고객 경험과 사업 지표에 어떤 변화를 가져왔는지 확인하는 역할까지 맡는다. 무신사는 경력직 채용에 먼저 도입한 PE 체계를 신입 공채로 확대했다. 신입 개발자들이...",
+          "src": "news2day",
           "date": "12/28",
-          "url": "https://ic.newdaily.co.kr/site/data/html/2026/12/28/2026122850038.html",
-          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/28/2026122850038_0.jpg?u=20261228085501"
-        },
-        {
-          "title": "씨엔티테크 창작뮤지컬 '닥터 두리틀', 뮤지컬 주간 랭킹 2위…벤처스튜...",
-          "desc": "새로운 기술과 전문역량을 결합하고 시장 변화에 기민하게 대응할 수 있다는 것이 차별화된 경쟁력”이라고 말했다. 이어 “'닥터 두리틀'은 공연 제작의 디지털 전환뿐만 아니라 퍼포먼스 마케팅과 AI 에이전트를 활용해...",
-          "src": "전자신문",
-          "date": "12/28",
-          "url": "https://n.news.naver.com/mnews/article/030/0003501145?sid=101",
-          "img": "https://img.etnews.com/news/article/2026/12/28/news-p.v1.20261228.3b4d0a57a9e448d2bf302d8e0857b596_P1.jpg"
+          "url": "https://www.news2day.co.kr/article/20261228500183",
+          "img": "https://cdn.news2day.co.kr/data2/content/image/2026/12/28/.cache/512/20261228500181.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성전자, ‘2027 삼성전자 세일 페스타’ 개최…\"최대 700만원 포인트 ...",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612280014",
-      "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/28/sentv20261228000010.jpg"
+      "title": "삼성전자 \"700만원 쏜다\" 파격…갤럭시 폰도 싸게 판다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370427?sid=101",
+      "img": "https://img.hankyung.com/photo/202612/01.46865607.1.jpg"
     },
     {
-      "title": "삼성전자, 내년 1월 1일부터 '2027 삼성전자 세일 페스타'…스마트폰까...",
-      "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449286",
-      "img": "https://cdn.econonews.co.kr/news/thumbnail/202612/449286_378658_1556_v150.jpg"
+      "title": "[단독] 삼성전자, '휘어지는 회전축' 로봇손 특허…작고 가벼워도 강한...",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431732?sid=105",
+      "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122801003313000347271.jpg"
     },
     {
-      "title": "삼성전자, 2027 삼성전자 세일 페스타 진행",
-      "url": "https://n.news.naver.com/mnews/article/003/0014408844?sid=101",
-      "img": "https://img1.newsis.com/2026/12/28/NISI20261228_0002332487_web.jpg"
+      "title": "[줌인] 삼성전자가 AI에 거는 승부...TV를 팔고 끝나는 시대는 지났다",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=106316",
+      "img": "http://www.dailypop.kr/news/thumbnail/202612/106316_175577_112_v150.jpg"
     },
     {
       "title": "알아서 다 해주는 ‘스마트홈’ 기술 어디까지 왔을까",
