@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.29 (화) 11:59",
+  "updatedAt": "2026.12.29 (화) 21:38",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "삼성전자 노조 임단협 교섭창구 단일화 협상 결렬, 초기업노조 '과반수...",
-          "desc": "2027년 임금·단체협약을 앞두고 삼성전자 노조 간 자율적 교섭창구 단일화가 결렬되면서 최대 노조인... 월 기본급의 100%인 반면 모바일경험(MX)·영상디스플레이(VD)사업부는 25%, 생활가전(DA)사업부는 12.5%에 그쳤다.",
-          "src": "비즈니스포스트",
+          "title": "쇼 넘어 실전으로…CES에서 베일 벗는 'K-로봇'",
+          "desc": "삼성전자는 이번 CES에서 다양한 가전 신제품과 함께 자체 개발한 휴머노이드 로봇 두 종류를 최초로 공개합니다. 폴더블폰의 힌지 기술을 적용해 사람처럼 섬세한 손동작을 강조할 것으로 보입니다. 중국 업체들이...",
+          "src": "MBN",
           "date": "12/29",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455509",
+          "url": "https://n.news.naver.com/mnews/article/057/0001984753?sid=102",
+          "img": "http://img.vod.mbn.co.kr/vod2/552/2026/12/29/20261229195755_20_552_1437238_1080_7.jpg"
+        },
+        {
+          "title": "삼성전자, 스타트업들과 CES 2027 간다…'C랩 전시관'",
+          "desc": "/사진=삼성전자 삼성전자가 내년 1월6일부터 9일까지 미국 라스베이거스에서 열리는 IT·가전 전시회 CES 2027에 'C랩 전시관'을 마련하고 C랩을 통해 육성한 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다....",
+          "src": "financialreview",
+          "date": "12/29",
+          "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47607",
+          "img": "http://www.financialreview.co.kr/news/thumbnail/202612/47607_72608_4824_v150.jpg"
+        },
+        {
+          "title": "삼성은 ‘손’, LG는 ‘관절’에 꽂혔다…가전 맞수의 로봇 전쟁 [CES 20...",
+          "desc": "로봇 제조원가에서 가장 큰 비중을 차지하는 부품이기도 하다. LG전자는 냉장고와 건조기, 청소기 등에... 삼성전자가 로봇으로 전 세계 자사 공장의 생산 방식을 바꾸겠다는 목표를 세웠다면, LG전자는 부품과 기업용...",
+          "src": "kukinews",
+          "date": "12/29",
+          "url": "https://www.kukinews.com/article/view/kuk202612290198?mtm_campaign=naver",
           "img": ""
         },
         {
-          "title": "삼성은 '정밀한 손', LG는 '두 다리'…CES 휴머노이드 경쟁 본격화",
-          "desc": "삼성전자와 LG전자가 세계 최대 정보기술(IT)·가전 전시회 'CES 2027'에서 휴머노이드 로봇 사업 경쟁을... 현재 미국 테네시 공장 세탁기 생산라인에 클로이드를 투입해 세탁기 상판 운반, 배수펌프 정렬·적재 등 실제...",
-          "src": "뉴스핌",
+          "title": "[컬처N펫] 스마트폰 속 강아지의 하루… 데이터가 된 반려생활",
+          "desc": "삼성전자는 일부 AI 로봇청소기에 반려동물 관찰과 짖음 감지 기능을 적용했다. 청소기에 내장된 카메라를 활용해 집 안을 살피고 반려견의 짖음이 감지되면 보호자에게 알림을 전달하는 방식이다. 국내 기업...",
+          "src": "nc",
           "date": "12/29",
-          "url": "https://www.newspim.com/news/view/20261229000308",
-          "img": "https://img.newspim.com/news/2026/12/29/2612291012130900_t1.jpg"
-        },
-        {
-          "title": "\"가장 신뢰받는 브랜드\"…K-가전, 북미·유럽 무대서 잇따라 '호평'",
-          "desc": "삼성전자는 전기 레인지와 일체형·타워형 세탁건조기가 최고로 뽑혔다. LG전자는 식기세척기와 인덕션 레인지로 이름을 올렸다. 이 인덕션 레인지에서는 식재료를 알아보고 조리법을 추천하는 인공지능(AI)...",
-          "src": "news",
-          "date": "12/29",
-          "url": "https://news.ifm.kr/news/articleView.html?idxno=488607",
-          "img": "https://cdn.news.ifm.kr/news/thumbnail/202612/488607_161839_543_v150.jpg"
-        },
-        {
-          "title": "중국 가전의 다음 타깃은 데이터센터…삼성·LG, 안방도 안심 못 한다",
-          "desc": "중국 가전기업들의 국내 시장 공략이 TV와 로봇청소기 등 소비재에서 산업용 냉각설비로 확대되고 있다. 인공지능(AI) 데이터센터 냉각 사업을 차세대 성장동력으로 육성하고 있는 삼성전자와 LG전자로서는 내수...",
-          "src": "wolyo",
-          "date": "12/29",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322847",
-          "img": "https://cdn.wolyo.co.kr/news/photo/202612/322847_233312_3235.png"
+          "url": "https://www.nc.press/news/articleView.html?idxno=634209",
+          "img": "https://cdn.nc.press/news/photo/202612/634209_878476_4349.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "SK하이닉스, 첫 태양광 PPA〈직접전력거래계약〉 2년 만에 해지",
-          "desc": "SK하이닉스뿐 아니라 삼성전자도 PPA 확대에 공을 들이고 있다. 삼성전자 반도체(DS)부문은 지난해... 애플은 2030년까지 공급망 전체를 100% 재생에너지로 전환하겠다며 협력사에 이행을 요구하고 있고, 구글도...",
-          "src": "헤럴드경제",
+          "title": "쇼 넘어 실전으로…CES에서 베일 벗는 'K-로봇'",
+          "desc": "저희 협력사도 있고.\" 올해 CES에서 바퀴 달린 홈로봇 '클로이드'를 공개한 LG전자는 두 발로 걷는 진화형... 업계의 가장 큰 관심을 받는 곳은 삼성전자입니다. 삼성전자는 이번 CES에서 다양한 가전 신제품과 함께 자체...",
+          "src": "MBN",
           "date": "12/29",
-          "url": "https://n.news.naver.com/mnews/article/016/0002742776?sid=101",
-          "img": "https://wimg.heraldcorp.com"
+          "url": "https://n.news.naver.com/mnews/article/057/0001984753?sid=102",
+          "img": "http://img.vod.mbn.co.kr/vod2/552/2026/12/29/20261229195755_20_552_1437238_1080_7.jpg"
         },
         {
-          "title": "SK하이닉스, 첫 태양광 PPA 2년 만에 해지…탑선 매각 추진 여파 [비즈3...",
-          "desc": "SK하이닉스뿐 아니라 삼성전자도 PPA 확대에 공을 들이고 있다. 삼성전자 반도체(DS)부문은 지난해... 애플은 2030년까지 공급망 전체를 100% 재생에너지로 전환하겠다며 협력사에 이행을 요구하고 있고, 구글도...",
-          "src": "헤럴드경제",
+          "title": "메타도 제쳤다… AI 글래스 판 뒤집는 ‘中 디스플레이 공세’ [中 AI 글...",
+          "desc": "제조 협력사, 음향부품 공급사에 이르기까지 비교적 성숙한 AR 글래스 생태계를 구축했다”며 “중국... 삼성전자가 10일 국내에 출시한 디스플레이 미탑재 AI 글래스의 가격은 65만~70만원이다. 중국 로키드가 10월...",
+          "src": "이투데이",
           "date": "12/29",
-          "url": "https://n.news.naver.com/mnews/article/016/0002742655?sid=101",
-          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20250903.be6a7ef10dc646be9cb97f6d8b37d3e7_P1.jpg"
+          "url": "https://www.etoday.co.kr/news/view/2666457",
+          "img": "https://img.etoday.co.kr/pto_db/2026/12/20261229173517_2440750_431_391.jpg"
         },
         {
-          "title": "[생산적금융 1년]은행도 반도체에 곳간 열었다…어디에 돈 댔나",
-          "desc": "대기업부터 협력사 운전자금까지 '낙수효과' 지난 1년간 4대 금융지주(KB·신한·우리·하나)는 반도체... KB금융이 국민성장펀드와 연계해 자금 공급에 참여한 대표적인 사업은 삼성전자의 평택캠퍼스 5라인(P5) 구축...",
-          "src": "news",
+          "title": "대외 불확실성 속 삼성·SK…호남으로 메모리 생산축 확대",
+          "desc": "[사진=광주특별시] 삼성전자와 SK하이닉스가 미국의 대중국 반도체 수출 통제 강화에 대응해 국내 메모리... 반도체 생산시설뿐 아니라 소재·부품·장비 협력사 입주 공간과 에너지 공급시설 등을 확보하기 위해서다....",
+          "src": "아주경제",
           "date": "12/29",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451621",
-          "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451621_366327_114_v150.jpg"
+          "url": "https://www.ajunews.com/view/20261229151701096",
+          "img": "https://image.ajunews.com/content/image/2026/12/29/20261229152817428059.jpg"
         },
         {
-          "title": "[Who Is ?] 유지범 성균관대학교 총장",
-          "desc": "규모의 부품·소재·장비 기업 협의체다. 이번 협약을 통해 협성회 임직원 대상 맞춤형 석·박사 인력 양성을 비롯 일반대학원 스마트팩토리융합학과 전용 트랙 신설, 삼성전자·삼성디스플레이 협력사 제조경쟁력...",
-          "src": "비즈니스포스트",
+          "title": "(초석 다진 2026 중기)지방으로 간 대기업, 성장판 열린 중소기업",
+          "desc": "앵커기업인 대기업이 국내에 생산설비를 지어야 협력사의 판로가 열리고, 기술벤처도 시제품을 실증해... 지난 6월 '3대 메가프로젝트 국민보고회'에서 삼성전자와 SK하이닉스가 서남권에 메모리 공장을 2기씩 짓는...",
+          "src": "newstomato",
           "date": "12/29",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455368",
-          "img": ""
+          "url": "http://www.newstomato.com/ReadNews.aspx?no=1325653&inflow=N",
+          "img": "https://image.newstomato.com/newsimg/2026/12/29/1325653/attach.jpg?v=202612291511"
         }
       ]
     },
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[재계의 차세대 주자들] ⑤ SK家 장녀 최윤정, 바이오·AI 아우른 역량…...",
-          "desc": "외부 기술과 연구 역량을 활용해 신약 개발의 가능성을 넓히는 작업이다. 세노바메이트에 이은 후속 성장동력을 얼마나 빠르게 확보하느냐가 회사의 중장기 기업가치를 좌우할 주요 변수로 꼽힌다. 최근에는 AI를...",
-          "src": "opinionnews",
+          "title": "박관열 광주시장, ‘직통행정’으로 50만 자족도시 미래 활짝 연다",
+          "desc": "이 가운데 18억원을 농업기술 보급에 투입해 생산성과 경쟁력을 높인다. 농산물 생산·가공에 체험과 관광을... 기존 퇴원 환자 연계와 건강관리 지원에 더해 AI 스마트돌봄과 생애 말기 지원사업을 도입해 돌봄 공백을...",
+          "src": "beyondpost",
           "date": "12/29",
-          "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149003",
-          "img": "http://www.opinionnews.co.kr/news/thumbnail/202612/149003_110366_5252_v150.jpg"
+          "url": "http://www.beyondpost.co.kr/view.php?ud=2026122920162223444c878f8fa1_30",
+          "img": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612292026480314204c878f8fa11224017169.jpg&nmt=30"
         },
         {
-          "title": "여수시, 남해화학 반도체 소재산업·친환경 전환 협력 방안 논의",
-          "desc": "맞는 AI 도입 방안을 검토하고 기업 진단과 전문인력 양성 등 지원 방향을... 재활용 기술개발과 실증사업, 이산화탄소 포집·활용(CCU) 기반 광물탄산화 등...",
-          "src": "breaknews",
+          "title": "구조조정 전문 유암코 ‘회수 중심’으로 체질 바꾼다",
+          "desc": "기술력을 갖춘 기업의 재기를 돕는 협력도 시작했다. 유암코는 올해 10월 기술보증기금(기보)과... 투자경영정보실은 인공지능(AI)을 활용한 업무 기반을 구축한다. 회사는 인공지능으로 업무시간의 20%를 줄이고 이를 직원...",
+          "src": "naeil",
           "date": "12/29",
-          "url": "http://www.breaknews.com/1264878",
-          "img": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/2026122914077081.jpg"
+          "url": "https://www.naeil.com/news/read/614024?ref=naver",
+          "img": "https://wimg.naeil.com/news/cms/2026/12/29/news-p.v1.20261229.868498ebe9cb4ff8822cfc589061df2e_R.png"
         },
         {
-          "title": "[AI 보안정책진단 ④] ISMS 심사에 AI 취약점 점검, 공공평가는 14배…보...",
-          "desc": "<편집자주> 정부가 정보보호 관리체계(ISMS) 인증심사에 인공지능(AI) 기반 취약점 점검을 도입하고 공공 보안평가 대상을 14배로 늘리기로 하면서 보안업계에 새로운 수요가 생길 것으로 전망된다. 지난 18일 과학기술정...",
-          "src": "디지털데일리",
+          "title": "식약처, 'AI 가짜 의사' 광고 등 365건 적발...국과수 '탐지 시스템' 활용",
+          "desc": "식약처는 8월부터 '딥페이크 AI 탐지 시스템'을 모니터링에 도입했으며, 기존 육안 확인 방식에서 나아가... 광고는 AI 기술을 활용한 부당광고일 가능성이 높다며 구매 전 주의를 당부했다. 이와 함께 앞으로도 AI 등...",
+          "src": "bizwnews",
           "date": "12/29",
-          "url": "https://n.news.naver.com/mnews/article/138/0002253614?sid=105",
-          "img": "https://www.ddaily.co.kr/photos/2026/08/27/2026082710123385155_l.jpg"
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=156893",
+          "img": "https://cdn.bizwnews.com/news/thumbnail/202612/156893_175406_1220_v150.jpg"
         },
         {
-          "title": "국정원 \"북한, 올해 가상자산 9조3000억 원 탈취... 역대 최대\"",
-          "desc": "정부 전산망·국가 핵심시설에 장기간 잠복한 해커들 국정원은 올해 인공지능(AI)을 활용한 해킹이... 암호기술인 '양자내성암호'나 로봇처럼 현실 세계에서 직접 움직이고 작업하는 '피지컬 AI'를 도입하는 과정에서...",
-          "src": "ohmynews",
+          "title": "K팝 아성 건재… AI·역주행 열기 뜨거웠다",
+          "desc": "2026년 대중음악계는 글로벌 무대에서 K팝의 저력을 재확인하는 한편 알고리즘과 AI 등 새로운 기술이... 대중음악계는 내년부턴 AI 음악 대책을 도입한다. 한국음악저작권협회는 다음달 4일부터 AI 활용곡도 작사...",
+          "src": "segye",
           "date": "12/29",
-          "url": "https://n.news.naver.com/mnews/article/047/0002541014?sid=100",
-          "img": "https://ojsfile.ohmynews.com/BIG_IMG_FILE/2026/1229/IE003716585_BIG.jpg"
+          "url": "https://m.entertain.naver.com/article/022/0004186715",
+          "img": "https://www.segye.com/content/image/2026/12/29/20261229517728.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "삼성은 '정밀한 손', LG는 '두 다리'…CES 휴머노이드 경쟁 본격화",
-      "url": "https://www.newspim.com/news/view/20261229000308",
-      "img": "https://img.newspim.com/news/2026/12/29/2612291012130900_t1.jpg"
+      "title": "쇼 넘어 실전으로…CES에서 베일 벗는 'K-로봇'",
+      "url": "https://n.news.naver.com/mnews/article/057/0001984753?sid=102",
+      "img": "http://img.vod.mbn.co.kr/vod2/552/2026/12/29/20261229195755_20_552_1437238_1080_7.jpg"
     },
     {
-      "title": "\"가장 신뢰받는 브랜드\"…K-가전, 북미·유럽 무대서 잇따라 '호평'",
-      "url": "https://news.ifm.kr/news/articleView.html?idxno=488607",
-      "img": "https://cdn.news.ifm.kr/news/thumbnail/202612/488607_161839_543_v150.jpg"
+      "title": "삼성전자, 스타트업들과 CES 2027 간다…'C랩 전시관'",
+      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47607",
+      "img": "http://www.financialreview.co.kr/news/thumbnail/202612/47607_72608_4824_v150.jpg"
     },
     {
-      "title": "중국 가전의 다음 타깃은 데이터센터…삼성·LG, 안방도 안심 못 한다",
-      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322847",
-      "img": "https://cdn.wolyo.co.kr/news/photo/202612/322847_233312_3235.png"
+      "title": "[컬처N펫] 스마트폰 속 강아지의 하루… 데이터가 된 반려생활",
+      "url": "https://www.nc.press/news/articleView.html?idxno=634209",
+      "img": "https://cdn.nc.press/news/photo/202612/634209_878476_4349.jpg"
     },
     {
       "title": "[알짜뉴스·창립 59주년] 현대차, 포니에서 세계 3위까지",
