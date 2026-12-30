@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.30 (수) 20:55",
+  "updatedAt": "2026.12.31 (목) 04:36",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "인도 물동량 늘어난 인천항… 정기 항로 재개설 모색",
-          "desc": "현대자동차는 이곳에서 완성차를, 삼성전자는 냉장고와 세탁기 등 생활가전을 생산하고 있다. 인천지역 기업들의 인도 수출 규모도 커지고 있다. 한국무역협회 인천지역본부 자료를 보면 올해 1~11월 인천지역 대(對)...",
-          "src": "kyeongin",
-          "date": "12/30",
-          "url": "https://www.kyeongin.com/article/1778025",
-          "img": "https://wimg.kyeongin.com/news/cms/2026/12/30/news-p.v1.20261230.8154f24e166c41ed92ba27ca2919eb57_R.jpg"
+          "title": "61조 원 향하는 인도 대형가전 시장…샤오미 가세 채비에 삼성은 절전·...",
+          "desc": "한 매장에서 맞붙는 가전업체…삼성전자는 구입 뒤 전기료에 주목 한국 업체가 만든 부품을 다른 회사도 쓸 수 있게 되면 매장에서 소비자에게 설명할 차이는 완제품을 어떻게 설계하고 관리하느냐에 달려 있다....",
+          "src": "g-enews",
+          "date": "12/31",
+          "url": "https://www.g-enews.com/view.php?ud=202612301921228132fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026123019251405102fbbec65dfb211211153121.jpg"
         },
         {
-          "title": "가전·완성차 강자들 떠난 자리…60주년 CES 주역 바뀐다",
-          "desc": "가전시장에서 경쟁해 온 삼성전자와 LG전자는 이번 CES를 통해 휴머노이드 로봇으로 경쟁 영역을 넓힌다. LG이노텍과 현대모비스 등 부품기업들도 스마트폰과 자동차에 적용해 온 기술을 로봇 분야로 확장한다. 기업...",
+          "title": "[전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수...",
+          "desc": "삼성전자와 SK하이닉스 등 메모리 제조기업에는 로봇 내부의 AI 추론용 저전력 메모리가 새로운 수요처가... 현대모비스는 12월 3일 내년 1월 열리는 세계 최대 정보기술·가전 전시회 CES 2027에서 관절 구동장치뿐...",
+          "src": "g-enews",
+          "date": "12/31",
+          "url": "https://www.g-enews.com/view.php?ud=2026123018134960562bd56fbc3c_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261230182635013622bd56fbc3c21121419978.jpg"
+        },
+        {
+          "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
+          "desc": "LG전자는 '트롬 오브제 워시타워(세탁기 25㎏·건조기 20㎏)'를 330만원대에, '오브제 컬렉션 칸 1시리즈(18형)' 에어컨을 220만원대에 판매한다. 삼성전자는 '키친핏 Max 4도어(640ℓ)' 냉장고를 240만원대에, '프리스탠딩...",
+          "src": "뉴스웍스",
+          "date": "12/30",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908683",
+          "img": "https://cdn.newsworks.co.kr/news/photo/202612/908683_912653_4745.jpg"
+        },
+        {
+          "title": "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화",
+          "desc": "260만원, 로봇 청소기도 10만원 지원 -지표 괜찮은데 체감경기 한파…美 덮친 ‘바이브세션’ -“인간 너무... 6종…삼성전자, CES서 공개 -SK하닉 9.3조원 투자…DUV 노광장비 도입 -가전·車에서 AI·로봇으로…CES 주역...",
           "src": "이데일리",
           "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/018/0006433014?sid=101",
-          "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003751700392841.jpg"
-        },
-        {
-          "title": "[미리보는 CES 2027] 선언 넘어 상용화…'일하는 AI·로봇' 전면전",
-          "desc": "삼성전자·LG전자·기아·현대모비스·LG이노텍 등 주요 기업이 줄줄이 출격한다. 참가사 절반 가까이가... TCL은 '일상 속 AI'를 주제로 AI 냉장고·세탁건조기·에어컨·로봇과 가정용 에너지 관리 시스템을 일제히...",
-          "src": "아주경제",
-          "date": "12/30",
-          "url": "https://www.ajunews.com/view/20261230153259504",
-          "img": "https://image.ajunews.com/content/image/2026/12/30/20261230155518629911.png"
-        },
-        {
-          "title": "얇은 발매트, 로봇청소기가 밀고 다니는 이유",
-          "desc": "삼성전자서비스는 자사 로봇청소기가 높이 40mm 이하의 가벼운 장애물을 청소 중 밀고 이동할 수 있다고 설명한다. 이는 삼성 제품 안내에 해당하는 내용으로, 모든 로봇청소기가 같은 높이와 조건에서 작동한다는 뜻은...",
-          "src": "vegannews",
-          "date": "12/30",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=433745",
-          "img": "https://www.vegannews.co.kr/data/photos/20261253/art_17986115205112.jpg"
+          "url": "https://n.news.naver.com/mnews/article/018/0006433039?sid=101",
+          "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
         }
       ]
     },
@@ -85,12 +85,12 @@ window.NEWS_DATA = {
           "img": "https://img.hankyung.com/photo/202612/0D.46022857.1.jpg"
         },
         {
-          "title": "[알짜뉴스·창립 59주년] 현대차, 포니에서 세계 3위까지",
-          "desc": "외환위기 당시인 1998년 기아자동차를 인수한 현대차는 정몽구 명예회장 체제에서 품질경영과 해외 생산기지 확대를 통해 글로벌 시장에서 입지를 넓혔다. 2015년 고급차 브랜드 제네시스를 출범시켰으며 2022년에는...",
+          "title": "[창립 59주년] 현대차, 포니에서 세계 3위까지",
+          "desc": "국내 자동차시장이 급격히 위축되고 자동차업계의 구조조정이 진행되는 가운데 현대차는 1998년 기아자동차를 인수했다. 2000년 현대그룹에서 계열 분리한 현대차는 기아와 함께 자동차 전문그룹으로 재편됐다. 양사의...",
           "src": "kfenews",
           "date": "12/29",
-          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670801",
-          "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670801_143986_3417_v150.jpg"
+          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670643",
+          "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670643_143843_5430_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "제조업 AI 대전환 가속…경북도, 29개 기관·기업 상생협력",
+          "desc": "특히 참여기업은 지역대학 졸업 청년 5명을 추가 채용했으며, 경일산업은 삼성전자 세탁기 부품 수주를 통해 납품 경쟁력 향상 가능성을 보여줬다. 현대성우캐스팅 포항공장은 협력사 8개사와 AI 기반 공동물류...",
+          "src": "gukjenews",
+          "date": "12/30",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797182",
+          "img": "https://cdn.gukjenews.com/news/photo/202612/3797182_3986768_202.jpg"
+        },
+        {
+          "title": "경북도, 제조기업 'AI 전환' 박차",
+          "desc": "경일산업은 삼성전자 세탁기 부품 수주 가능성을 확보하는 성과도 거뒀다. 이번 본사업에서는 기업별 특성에 맞춘 AI 플랫폼을 구축한다. 현대성우캐스팅 포항공장은 협력사 8곳과 'AI 기반 공동물류 통합관리 플랫폼'을...",
+          "src": "idaegu",
+          "date": "12/30",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570042",
+          "img": "https://cdn.idaegu.co.kr/news/photo/202612/570042_265715_1818.jpeg"
+        },
+        {
+          "title": "경북도, 대·중소기업 ‘AI 동반성장’으로 제조현장 혁신 본격화",
+          "desc": "앵커기업과 협력사가 함께 성장하는 경북형 제조혁신 모델을 본격 가동한다. 경북도는 30일 오후 도청... 시범사업 참여기업들은 지역 대학 출신 청년 5명을 신규 채용했으며 경일산업은 삼성전자 세탁기 부품을 수주하는...",
+          "src": "tk",
+          "date": "12/30",
+          "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050413.html",
+          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/30/2026123050413_0.jpg?u=20261230211129"
+        },
+        {
           "title": "중소기업 AI 문턱, 대기업과 손잡고 넘는다\"… 경북도, 'K-AI 경북형 동반...",
           "desc": "경상북도가 자금과 인력 부족으로 인공지능(AI) 도입에 엄두를 못 내던 중소 협력사를 위해 든든한... 이 과정에서 지역 대학 출신 청년 5명이 새로 일자리를 얻었으며, 참여사인 경일산업은 삼성전자 세탁기 부품을...",
           "src": "아이뉴스24",
           "date": "12/30",
           "url": "https://n.news.naver.com/mnews/article/031/0001088422?sid=102",
           "img": "https://image.inews24.com/v1/79408f4a92e449.jpg"
-        },
-        {
-          "title": "대기업이 협력사 AI 전환 이끈다…경북 제조업 상생 실험",
-          "desc": "/경북도 제공 경상북도가 기술력과 수주 역량을 갖춘 앵커기업을 중심으로 중소 협력사의 인공지능(AI)... 시범사업 참여기업인 경일산업은 삼성전자 세탁기 부품을 수주했다. 경북도와 경상북도경제진흥원은 11월 참여...",
-          "src": "4th",
-          "date": "12/30",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2125267",
-          "img": "https://cdn.4th.kr/news/thumbnail/202612/2125267_229760_2110_v150.jpg"
-        },
-        {
-          "title": "경북 협력사 15곳 AI 도입…시범사업선 하루 업무 92분 단축",
-          "desc": "경북에서 중소 협력사 15곳이 앵커기업 2곳과 함께 물류와 설비를 관리하는 인공지능(AI) 플랫폼을 구축한다.... 참여기업들은 지역 대학을 졸업한 청년 5명을 새로 채용했고, 경일산업은 삼성전자 세탁기 부품을...",
-          "src": "데일리안",
-          "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/119/0003172516?sid=102",
-          "img": "https://cdnimage.dailian.co.kr/news/202612/news_1798621554179_1734053_m_1.jpg"
-        },
-        {
-          "title": "[미리보는 CES 2027] 운전대 사라진 자동차, 누가 돈을 벌 것인가 ④",
-          "desc": "필수적인 협력사라고 평가했다. 우버는 차량 운영에 필요한 인프라 확보에도 나서고 있다. 지난 4월 글로벌... 삼성전자와 LG전자가 서로 다른 전략을 앞세워 미래 주거시장의 선점을 추진하는 배경이다.",
-          "src": "mstoday",
-          "date": "12/30",
-          "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200938",
-          "img": "https://cdn.mstoday.co.kr/news/photo/202612/200938_201125_12.png"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[2027년 유통업계 트렌드] \"AI 쇼핑에이전트 고도화·외국인 해외시장 '...",
-          "desc": "AI 서비스 검색·추천→구매 과정 개입 확대 유통업계가 올해 고객 상담·상품 추천에 머물던 AI 활용을... 신세계백화점은 내년 초 업무용 'AI 세일즈 에이전트'를 도입한다. 서울대와 개발한 고객 분석 기술로 영업...",
-          "src": "betanews",
-          "date": "12/30",
-          "url": "https://www.betanews.net/article/view/beta202612300118",
-          "img": "https://www.betanews.net/data/beta/image/2026/12/30/beta20261230000087.jpg"
+          "title": "가덕도 신공항, ‘AI 스마트공항’ 24개 과제 추진",
+          "desc": "분석 기술과 로봇 등이 투입된다. AI 기반 폐쇄회로(CC)TV 영상분석 시스템은 영상 속 움직임을 파악해 위험 상황을 식별하고, 사고가 발생하면 관련 영상을 분석해 원인 추적을 지원한다. 자율주행 로봇을 활용해 공항...",
+          "src": "동아일보",
+          "date": "12/31",
+          "url": "https://n.news.naver.com/mnews/article/020/0003773667?sid=102",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135295092.1.jpg"
         },
         {
-          "title": "충북개발공사, 산업재해 '제로' 달성… 안전관리 공로 인정",
-          "desc": "및 도입을 비롯해 작업중지요청제 활성화, 유관기관 합동 안전캠페인 등 근로자 보호를 위한 실질적인 예방대책을 추진했다. 공사는 이번 수상을 계기로 안전보건관리체계의 실효성을 높이고 스마트 기술 활용 확대와...",
-          "src": "ikld",
-          "date": "12/30",
-          "url": "http://www.ikld.kr/news/articleView.html?idxno=346619",
-          "img": "http://www.ikld.kr/news/thumbnail/202612/346619_193952_3459_v150.jpg"
+          "title": "AI 서비스 속도 높이고 운영 안정성 키우고… 고려사이버대학교, AI 플랫...",
+          "desc": "어떤 문제에 AI를 적용할지 판단하는 역량과 함께 도입 이후 성능과 운영 여건까지 검토하는 역량을 갖추면 현장의 경험을 구체적인 기술 연구 주제로 발전시킬 수 있다. ● 고려대 협력·자체 제작 강의로 직장인 학업...",
+          "src": "동아일보",
+          "date": "12/31",
+          "url": "https://n.news.naver.com/mnews/article/020/0003773628?sid=102",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135284744.3.png"
         },
         {
-          "title": "[인천권역 사회적기업 창업지원사업] 장애음 인식 AI 기반 말하기·듣기...",
-          "desc": "첫째는 장애음 인식 전용 음성인식(STT) 기술이다. “음성인식 AI는 대부분 비장애인의 발화로 학습하기... 정식 도입으로 연결하는 것이 우선 목표”라며 “이와 별도로 뇌졸중 후 마비말장애 환자를 위한 디지털...",
-          "src": "한국경제",
-          "date": "12/30",
-          "url": "https://magazine.hankyung.com/job-joy/article/202612302160d",
-          "img": "https://img.hankyung.com/photo/202612/AD.46888706.1.jpg"
+          "title": "간호학과 취업률 전국 4위·경찰행정학과 5위… “학생에게 투자한 만큼...",
+          "desc": "농산림을 중심으로 기계·바이오·전기반도체컴퓨터 기술을 AI로 잇는 ‘AI-AgroForeNics’가 핵심 교육... 체육, AI 융합 등 본인의 희망 진로와 적성에 맞는 학과를 먼저 정하고, 입학처 사전 상담을 활용해 자신에게 유리한...",
+          "src": "동아일보",
+          "date": "12/31",
+          "url": "https://n.news.naver.com/mnews/article/020/0003773627?sid=102",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135284626.3.jpg"
         },
         {
-          "title": "가스공사 홍의락 사장, 현장에서 답 찾는다…AI 혁신·안전 강화",
-          "desc": "홍 사장은 \"AI는 기술이기 이전에 문화\"라며 임직원이 함께 현장에 맞는 활용 방안을 찾아가자고 말했다. AI 도입을 개별 시스템 구축뿐 아니라 업무 방식의 변화와 연결하겠다는 방향이다. 트레이딩은 LNG 구매와 판매...",
-          "src": "energydaily",
-          "date": "12/30",
-          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206718",
-          "img": "https://cdn.energydaily.co.kr/news/photo/202612/206718_206277_1552.jpg"
+          "title": "여성 교육 120년 잇는 미래 혁신… AI 교육-첨단 연구 혁신 이끄는 숙명...",
+          "desc": "총 234개 교과목에 AI를 접목해 전공 지식과 AI 활용 역량을 결합하고 있다. 다른 전공의 교수들이 하나의 교과목을 공동 운영하는 융합 교육으로 AI를 기술적·인문학적 관점에서 탐구한다. 올해 도입한 교내 생성형 AI...",
+          "src": "동아일보",
+          "date": "12/31",
+          "url": "https://n.news.naver.com/mnews/article/020/0003773630?sid=102",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135284736.3.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "인도 물동량 늘어난 인천항… 정기 항로 재개설 모색",
-      "url": "https://www.kyeongin.com/article/1778025",
-      "img": "https://wimg.kyeongin.com/news/cms/2026/12/30/news-p.v1.20261230.8154f24e166c41ed92ba27ca2919eb57_R.jpg"
+      "title": "61조 원 향하는 인도 대형가전 시장…샤오미 가세 채비에 삼성은 절전·...",
+      "url": "https://www.g-enews.com/view.php?ud=202612301921228132fbbec65dfb_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026123019251405102fbbec65dfb211211153121.jpg"
     },
     {
-      "title": "가전·완성차 강자들 떠난 자리…60주년 CES 주역 바뀐다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006433014?sid=101",
-      "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003751700392841.jpg"
+      "title": "[전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수...",
+      "url": "https://www.g-enews.com/view.php?ud=2026123018134960562bd56fbc3c_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261230182635013622bd56fbc3c21121419978.jpg"
     },
     {
-      "title": "[미리보는 CES 2027] 선언 넘어 상용화…'일하는 AI·로봇' 전면전",
-      "url": "https://www.ajunews.com/view/20261230153259504",
-      "img": "https://image.ajunews.com/content/image/2026/12/30/20261230155518629911.png"
+      "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908683",
+      "img": "https://cdn.newsworks.co.kr/news/photo/202612/908683_912653_4745.jpg"
     },
     {
-      "title": "얇은 발매트, 로봇청소기가 밀고 다니는 이유",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=433745",
-      "img": "https://www.vegannews.co.kr/data/photos/20261253/art_17986115205112.jpg"
+      "title": "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화",
+      "url": "https://n.news.naver.com/mnews/article/018/0006433039?sid=101",
+      "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
     },
     {
       "title": "[2026 산업결산上] 친환경차로 버틴 자동차·통합 시대 연 항공...달라진...",
