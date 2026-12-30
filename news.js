@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.30 (수) 06:14",
+  "updatedAt": "2026.12.30 (수) 11:43",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "10년 쓰는 냉장고·TV… AI 시대, 수리만큼 중요해진 ‘보안 AS’",
-          "desc": "삼성전자는 2024년 이후 출시한 와이파이 탑재 가전에 최초 출시일부터 최대 7년간 소프트웨어 업데이트를 지원한다. 연결된 기기들이 서로 보안 상태를 점검하는 ‘녹스 매트릭스’도 소프트웨어 업데이트를 통해...",
-          "src": "조선일보",
+          "title": "[굿모닝! 30일 유통가 소식] 신세계·롯데하이마트·배달의민족·한샘·...",
+          "desc": "삼성전자 '갤럭시Z폴드8(256GB)'을 제휴카드 결제 및 행사 요금제 개통 조건으로 107만원에 판매한다. 다이슨... 롯데하이마트 매장과 온라인쇼핑몰에서 가전을 구매하면 구매금액의 1%를 롯데하이마트 전용 엘포인트로...",
+          "src": "goodkyung",
           "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/023/0004018287?sid=105",
-          "img": "https://www.chosun.com/resizer/v2/VSYMIXFEAVCA7CWJ4PRZ2TAPHE.png?auth=9e03537619f8367e845ae71c209edc88631c128f4cd0cdbcfb3dcbf7da2f1c51&width=1200&height=630&smart=true"
+          "url": "https://www.goodkyung.com/news/articleView.html?idxno=294973",
+          "img": "https://cdn.goodkyung.com/news/thumbnail/202612/294973_270659_3334_v150.jpg"
         },
         {
-          "title": "[2027 K-자동차, 성장의 해법] (完) AI 촉발 車원가 상승...현대차그룹 ...",
-          "desc": "삼성전자와 SK하이닉스, 현대차·기아, 현대모비스 등 세계 시장에서 경쟁하는 기업들을 한 국가에 두고... 현대차그룹이 다음달 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에서 로봇...",
-          "src": "뉴스핌",
+          "title": "“솜이불과 겨울 패드 같이 빨아도 될까?”…이불은 한 장씩 세탁",
+          "desc": "세탁기 제조사들은 이불을 여러 장 함께 넣기보다 한 장씩 세탁하도록 안내한다. 삼성전자서비스에 따르면 이불처럼 물을 많이 흡수하는 세탁물은 탈수 중 무게가 한쪽에 쏠릴 수 있다. 세탁기가 균형을 맞추려고 세탁물을...",
+          "src": "vegannews",
           "date": "12/30",
-          "url": "https://www.newspim.com/news/view/20261228000820",
-          "img": "https://img.newspim.com/news/2026/12/28/2612281528561160_t1.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=433608",
+          "img": "https://www.vegannews.co.kr/data/photos/20261253/art_17985969885288.jpg"
         },
         {
-          "title": "청소기·밥솥 구독료가 '0원'…롯데하이마트, 새해 첫 가전 할인전",
-          "desc": "LG전자 '트롬 오브제 워시타워(세탁기 25㎏·건조기 20㎏)'를 330만원대에, '오브제 컬렉션 칸 1시리즈(18형)' 에어컨을 220만원대에 판매한다. 삼성전자 '키친핏 맥스 4도어(640ℓ)' 냉장고는 240만원대에, '프리스탠딩...",
-          "src": "뉴시스",
+          "title": "'2026 대한민국 반려동물 산업대상'…8개 기업 선정",
+          "desc": "■ 삼성전자 삼성전자는 올해 1월 CES 2026 당시 단독 전시관에서 국내 반려동물 헬스케어 스타트업과 협업한... LG전자의 스팀 청소 로봇 ‘LG HOM-BOT AI 오브제컬렉션 RONi’는 100℃ 스팀 물걸레 청소 기능을 갖춘 AI 로봇...",
+          "src": "olchiolchi",
           "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/003/0014413711?sid=101",
-          "img": "https://img1.newsis.com/2026/12/29/NISI20261229_0002335607_web.jpg"
-        },
-        {
-          "title": "삼성은 ‘손’, LG는 ‘관절’에 꽂혔다…가전 맞수의 로봇 전쟁 [CES 20...",
-          "desc": "로봇 제조원가에서 가장 큰 비중을 차지하는 부품이기도 하다. LG전자는 냉장고와 건조기, 청소기 등에... 삼성전자가 로봇으로 전 세계 자사 공장의 생산 방식을 바꾸겠다는 목표를 세웠다면, LG전자는 부품과 기업용...",
-          "src": "kukinews",
-          "date": "12/29",
-          "url": "https://www.kukinews.com/article/view/kuk202612290198?mtm_campaign=naver",
+          "url": "https://www.olchiolchi.com/2026-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%eb%b0%98%eb%a0%a4%eb%8f%99%eb%ac%bc-%ec%82%b0%ec%97%85%eb%8c%80%ec%83%818%ea%b0%9c-%ea%b8%b0%ec%97%85-%ec%84%a0%ec%a0%95/",
           "img": ""
+        },
+        {
+          "title": "롯데하이마트, 1월 새해 할인 행사…갤럭시Z폴드8 107만원",
+          "desc": "롯데하이마트는 이런 기획안으로 삼성전자 '갤럭시Z폴드8(256GB)'를 제휴카드 결제 및 요금제 개통 시... LG전자 '트롬 오브제 워시타워(세탁기 25kg·건조기 20kg)'와 '오브제 컬렉션 칸 1시리즈(18형)' 에어컨은 각각...",
+          "src": "webeconomy",
+          "date": "12/30",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2433372",
+          "img": "https://cdn.webeconomy.co.kr/news/photo/202612/2433372_1245723_4052.jpg"
         }
       ]
     },
@@ -61,12 +61,12 @@ window.NEWS_DATA = {
       "color": "#0d9488",
       "items": [
         {
-          "title": "[창립 59주년] 현대차, 포니에서 세계 3위까지",
-          "desc": "국내 자동차시장이 급격히 위축되고 자동차업계의 구조조정이 진행되는 가운데 현대차는 1998년 기아자동차를 인수했다. 2000년 현대그룹에서 계열 분리한 현대차는 기아와 함께 자동차 전문그룹으로 재편됐다. 양사의...",
-          "src": "kfenews",
-          "date": "12/29",
-          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670643",
-          "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670643_143843_5430_v150.jpg"
+          "title": "유니켐, 로봇 촉각센서 사업 기대감에 '급등'",
+          "desc": "유니켐은 현대차와 기아에 자동차 시트용 천연가죽을 공급하는 업력 50년의 피혁 업체다. 앞서 유니켐은 지난 8월 미국 촉각센서 업체 루미아테크놀로지스 지분 100%를 약 600만달러(86억원)에 인수하는 방안을...",
+          "src": "한국경제",
+          "date": "12/30",
+          "url": "https://n.news.naver.com/mnews/article/015/0005371285?sid=101",
+          "img": "https://img.hankyung.com/photo/202612/0D.46022857.1.jpg"
         },
         {
           "title": "[알짜뉴스·창립 59주년] 현대차, 포니에서 세계 3위까지",
@@ -77,20 +77,20 @@ window.NEWS_DATA = {
           "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670801_143986_3417_v150.jpg"
         },
         {
+          "title": "[창립 59주년] 현대차, 포니에서 세계 3위까지",
+          "desc": "국내 자동차시장이 급격히 위축되고 자동차업계의 구조조정이 진행되는 가운데 현대차는 1998년 기아자동차를 인수했다. 2000년 현대그룹에서 계열 분리한 현대차는 기아와 함께 자동차 전문그룹으로 재편됐다. 양사의...",
+          "src": "kfenews",
+          "date": "12/29",
+          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670643",
+          "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670643_143843_5430_v150.jpg"
+        },
+        {
           "title": "[생산적금융 1년]은행도 반도체에 곳간 열었다…어디에 돈 댔나",
           "desc": "하나은행이 지난해 현대차·기아와 자동차 산업에서 시작한 수출공급망 강화금융은 올해 조선과 반도체, 방산 등으로 확대됐다. 하나은행이 SK하이닉스 협력업체 등에 마련한 금융공급 한도만 7천500억원에 달한다....",
           "src": "news",
           "date": "12/29",
           "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451621",
           "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451621_366327_114_v150.jpg"
-        },
-        {
-          "title": "삼성전자·SK하이닉스 주가 전망…코스피 배당락에 미국 쿠바 공습·반도...",
-          "desc": "현대차와 기아 등 자동차 기업은 원화 약세에 따른 수출 실적 개선 가능성이 있지만 글로벌 소비 둔화와 위험자산 회피 심리에는 영향을 받을 수 있다. 삼성바이오로직스와 셀트리온 등 바이오 기업은 반도체...",
-          "src": "topstarnews",
-          "date": "12/29",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312392",
-          "img": "https://cdn.topstarnews.net/news/photo/202612/16312392_2130256_913_crop.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
-          "title": "메모리값 폭등에 부품 절도 확산…SK하이닉스 협력사 직원은 1억 7천만 ...",
-          "desc": "PC 부품을 몰래 빼돌리는 사건이 잇따르고 있다. SK하이닉스 협력사 직원이 약 1억 7,000만 원어치 메모리... 부족 현상은 대용량 SSD와 일부 GPU로도 번졌다.조선비즈가 전한 국내 시세를 보면 삼성전자와 SK하이닉스의...",
-          "src": "wikitree",
+          "title": "삼성전자 최원준 사장, '미래폰'만큼 급한 성적표",
+          "desc": "업계에 따르면 삼성전자는 내년 스마트폰 생산계획을 2억5000만대로 잠정 설정해 협력사에 공유했다. 올해... 부품 가격 상승을 고려하면 2세대 역시 수천대 수준의 제한적인 물량으로 출시될 가능성이 있다. 이들...",
+          "src": "fntimes",
           "date": "12/30",
-          "url": "https://www.wikitree.co.kr/articles/1187510",
-          "img": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/30/img_20261230060706_1a2d67e9.jpeg"
+          "url": "https://www.fntimes.com/html/view.php?ud=2026123011320555147de3572ddd_18",
+          "img": "https://cfnimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612301133410147607de3572ddd211521823.jpg&nmt=18"
         },
         {
-          "title": "로봇 관절 만드는 車 부품사, 휴머노이드 얼굴 만드는 디스플레이 업체...",
-          "desc": "CTA는 신제품 개발사들이 양산에 필요한 기술과 협력사를 한자리에서 찾을 수 있도록 첨단 제조 전시관을... 로봇 부품 전용 전시 공간과 고객사 상담실을 마련하는 등 수주 채비에 나섰다. 삼성전자·LG전자·중국...",
-          "src": "조선일보",
+          "title": "경북 앵커기업 2곳, 협력사 15곳 AI 전환 이끈다",
+          "desc": "참여기업은 청년 5명을 신규 채용했으며, 경일산업은 삼성전자 세탁기 부품 수주 성과도 거뒀다. 현대성우캐스팅 포항공장은 협력사 8곳과 ‘AI 기반 공동물류 통합관리 플랫폼’을 구축한다. 납품부터 출하·운송...",
+          "src": "dnews",
           "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/366/0001214735?sid=105",
-          "img": "https://biz.chosun.com/resizer/v2/ZYSEGAVX6JH7ZLUCXAPK7PPRS4.png?auth=ed95366a529521dde974ef219b219c0d4822ccb7963c466f67b4999cb20a506f&width=1200&height=630&smart=true"
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300831532710249",
+          "img": "https://image.dnews.co.kr/photo/photo/2026/12/30/202612300831532710249-2-716766.png"
         },
         {
-          "title": "[포커스] 5대 금융의 '생산적 금융' 1년…돈의 물꼬는 어디로 트였나",
-          "desc": "과거 영업적자를 낸 항공기 부품사의 기술력과 수주 전망을 살펴 대출을 승인하는가 하면 부산 신발... 수출 협력사의 운영자금을 마련하는 데도 금융이 동원됐다. KB금융은 삼성전자 평택 P5 반도체 생산시설 구축과...",
-          "src": "startuptoday",
-          "date": "12/29",
-          "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823373",
-          "img": "https://cdn.startuptoday.co.kr/news/photo/202612/823373_622153_5443.png"
+          "title": "[패트롤]경북도-경북소방본부-경북개발공사-한국국학진흥원",
+          "desc": "앵커기업이 협력사의 AI 전환을 이끄는 공급망 중심의 동반성장 모델을 도입했다. 앵커기업과 협력기업이... 경일산업은 삼성전자 세탁기 부품을 수주하는 성과도 거뒀다. ▲ 물류부터 설비관리까지…기업 맞춤형 AI...",
+          "src": "ekn",
+          "date": "12/30",
+          "url": "https://www.ekn.kr/web/view.php?key=20261230021119463",
+          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261230.6badec2bf4a942f7ac85ceb49413a2f5_R.jpg"
         },
         {
-          "title": "쇼 넘어 실전으로…CES에서 베일 벗는 'K-로봇'",
-          "desc": "저희 협력사도 있고.\" 올해 CES에서 바퀴 달린 홈로봇 '클로이드'를 공개한 LG전자는 두 발로 걷는 진화형... 업계의 가장 큰 관심을 받는 곳은 삼성전자입니다. 삼성전자는 이번 CES에서 다양한 가전 신제품과 함께 자체...",
-          "src": "MBN",
-          "date": "12/29",
-          "url": "https://n.news.naver.com/mnews/article/057/0001984753?sid=102",
-          "img": "http://img.vod.mbn.co.kr/vod2/552/2026/12/29/20261229195755_20_552_1437238_1080_7.jpg"
+          "title": "[내가 쓰는 반도체③] 벤츠·BMW·볼보에 테슬라까지…전 세계 자동차 5...",
+          "desc": "삼성전자와 SK하이닉스의 실적에 관심이 쏠리고 엔비디아의 반도체 하나에 세계 증시가 출렁이기도 한다.... 거래 및 협력 관계를 맺고 있는 글로벌 완성차 업체는 70개사를 넘어섰으며 자동차 1·2차 부품 협력사도...",
+          "src": "wolyo",
+          "date": "12/30",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322921",
+          "img": "https://cdn.wolyo.co.kr/news/photo/202612/322921_233442_1926.png"
         }
       ]
     },
@@ -186,7 +186,7 @@ window.NEWS_DATA = {
           "src": "전자신문",
           "date": "12/18",
           "url": "https://n.news.naver.com/mnews/article/030/0003498525?sid=102",
-          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.845fea31184545a683b77fe70aa7841c_P1.png"
+          "img": ""
         },
         {
           "title": "[K-배터리쇼 2026] “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "돌아보는 2026 방송계: 희망편 [2026 연말결산]",
-          "desc": "새로운 기술의 도입이 방송가 풍경을 바꾸기 시작했다. 생성형 인공지능(AI)이 드라마의 일부 장면 제작에도 활용되기 시작했고, SBS 드라마 ‘김부장’ 속 소지섭의 얼굴까지 AI로 구현해 만든 3분 가량의 액션신은...",
-          "src": "isplus",
+          "title": "보험금 5兆 가까이 불었는데...생보사, 새 고객 확보도 ‘막막’",
+          "desc": "신지급여력제도(K-ICS·킥스) 비율이 도입될 때 사업비·대재해 위험과 함께 추가됐던 장수 위험이... 인공지능(AI) 등을 활용해 의료 이용 패턴과 보험금 청구 패턴을 분석해 이상청구를 탐지하는 방식이다. 건강관리...",
+          "src": "ekn",
           "date": "12/30",
-          "url": "https://m.entertain.naver.com/article/241/0003548931",
-          "img": "https://isplus.com/data/isp/image/2026/12/29/isp20261229000155.800x.0.jpg"
+          "url": "https://www.ekn.kr/web/view.php?key=20261230025508976",
+          "img": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261230.b92336e122ce43d299f2f6fef8f298e4_R.jpg"
         },
         {
-          "title": "55년생 식품업계 양띠 총수 신동빈·담철곤·김호연·윤홍근 정미년 키...",
-          "desc": "BBQ는 AI와 데이터를 기반으로 매장 운영, 고객 서비스, 물류, 품질관리 등을 연계하는 경영체계를 구축할 계획이다. 푸드테크와 로봇 기술을 접목한 스마트 매장과 자동화 조리 시스템 도입도 단계적으로 추진한다. 이를...",
-          "src": "소비자가만드는신문",
+          "title": "HD현대중공업 노사, AI·로봇 시대 산업전환 공동 대응 … 고용안정 협력",
+          "desc": "신기술 도입을 우선 추진하고 안전·보건 분야 투자를 확대한다. 노조는 자동화와 첨단기술 적용이 필요한 공정을 발굴해 회사에 제안하고, 안전 점검과 산업재해 예방 활동에도 참여하기로 했다. AI와 디지털 기술을 활용...",
+          "src": "worktoday",
           "date": "12/30",
-          "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771541",
-          "img": "https://www.consumernews.co.kr/news/thumbnail/202612/771541_323361_3951_v150.jpg"
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94640",
+          "img": "http://www.worktoday.co.kr/news/thumbnail/202612/94640_136242_4115_v150.jpg"
         },
         {
-          "title": "'정보보호·포용금융·AX'…4대 금융지주 조직개편으로 본 2027년 경영 전...",
-          "desc": "금융당국의 포용금융 정책에 대응하는 한편 AI를 활용한 업무 혁신과 서비스 고도화를 추진했다. 해킹... 솔루션 도입과 전문인력 채용에 집중적으로 투자할 계획이다. 화이트해커를 활용해 능동방어기술의 성능과...",
-          "src": "뉴스1",
+          "title": "정몽규<HDC그룹 회장> “AX 더해진 항만 물류 인프라 가능성 확인”",
+          "desc": "해양 프로젝트 화물과 한국GM 트랙스 자동차 등의 수출 거점으로 활용되고 있다. 부산신항에 위치한... 등을 도입해 항만 운영의 효율성을 높이고 있다. 정 회장은 “AX와 스마트 기술이 더해질 현장의 모습까지...",
+          "src": "헤럴드경제",
           "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/421/0009371541?sid=101",
-          "img": "https://i3n.news1.kr/system/photos/2026/12/29/8286384/high.jpg"
+          "url": "https://n.news.naver.com/mnews/article/016/0002743369?sid=101",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261229.7ff82f3616d14288a5a60a7d3644c063_P1.jpg"
         },
         {
-          "title": "신약개발 기간 늘고 성공률 하락···제약바이오 'AI 대전환' 속도",
-          "desc": "이에 글로벌 제약기업들은 기술 도입과 인수합병(M&A)을 통해 외부 혁신 기술을 확보하는 한편 제품... 엔비디아의 바이오네모(BioNeMo) 등 AI 기반 물질 설계 기술을 활용한 사례에서는 후보물질의 다양성이 5배...",
-          "src": "monews",
+          "title": "HD현대중공업, AI 전환 속 고용 안정 추진…노조와 특별 협약",
+          "desc": "노조 역시 신기술 도입이 필요한 공정과 적용 기술을 선제적으로 제안하고, 안전 점검 및 재해예방 활동에 적극 동참키로 했다. 노사 협의를 통해 AI 등 디지털 기술을 활용한 교통안전 관리 체계 개선에도 나선다. 이를...",
+          "src": "ZDNet코리아",
           "date": "12/30",
-          "url": "https://www.monews.co.kr/news/articleView.html?idxno=416612",
-          "img": "https://cdn.monews.co.kr/news/photo/202612/416612_220874_422.jpg"
+          "url": "https://n.news.naver.com/mnews/article/092/0002451410?sid=105",
+          "img": "https://image.zdnet.co.kr/2026/12/30/e66d9883d4c397182dac5b5644173957.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "10년 쓰는 냉장고·TV… AI 시대, 수리만큼 중요해진 ‘보안 AS’",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018287?sid=105",
-      "img": "https://www.chosun.com/resizer/v2/VSYMIXFEAVCA7CWJ4PRZ2TAPHE.png?auth=9e03537619f8367e845ae71c209edc88631c128f4cd0cdbcfb3dcbf7da2f1c51&width=1200&height=630&smart=true"
+      "title": "[굿모닝! 30일 유통가 소식] 신세계·롯데하이마트·배달의민족·한샘·...",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294973",
+      "img": "https://cdn.goodkyung.com/news/thumbnail/202612/294973_270659_3334_v150.jpg"
     },
     {
-      "title": "[2027 K-자동차, 성장의 해법] (完) AI 촉발 車원가 상승...현대차그룹 ...",
-      "url": "https://www.newspim.com/news/view/20261228000820",
-      "img": "https://img.newspim.com/news/2026/12/28/2612281528561160_t1.jpg"
+      "title": "“솜이불과 겨울 패드 같이 빨아도 될까?”…이불은 한 장씩 세탁",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=433608",
+      "img": "https://www.vegannews.co.kr/data/photos/20261253/art_17985969885288.jpg"
     },
     {
-      "title": "청소기·밥솥 구독료가 '0원'…롯데하이마트, 새해 첫 가전 할인전",
-      "url": "https://n.news.naver.com/mnews/article/003/0014413711?sid=101",
-      "img": "https://img1.newsis.com/2026/12/29/NISI20261229_0002335607_web.jpg"
+      "title": "롯데하이마트, 1월 새해 할인 행사…갤럭시Z폴드8 107만원",
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2433372",
+      "img": "https://cdn.webeconomy.co.kr/news/photo/202612/2433372_1245723_4052.jpg"
     },
     {
-      "title": "[창립 59주년] 현대차, 포니에서 세계 3위까지",
-      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670643",
-      "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670643_143843_5430_v150.jpg"
+      "title": "유니켐, 로봇 촉각센서 사업 기대감에 '급등'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005371285?sid=101",
+      "img": "https://img.hankyung.com/photo/202612/0D.46022857.1.jpg"
     },
     {
       "title": "[알짜뉴스·창립 59주년] 현대차, 포니에서 세계 3위까지",
@@ -282,9 +282,9 @@ window.NEWS_DATA = {
       "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670801_143986_3417_v150.jpg"
     },
     {
-      "title": "[생산적금융 1년]은행도 반도체에 곳간 열었다…어디에 돈 댔나",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451621",
-      "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451621_366327_114_v150.jpg"
+      "title": "[창립 59주년] 현대차, 포니에서 세계 3위까지",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670643",
+      "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670643_143843_5430_v150.jpg"
     }
   ]
 };
