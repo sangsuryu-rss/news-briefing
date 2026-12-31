@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.31 (목) 04:36",
+  "updatedAt": "2026.12.31 (목) 10:04",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "61조 원 향하는 인도 대형가전 시장…샤오미 가세 채비에 삼성은 절전·...",
-          "desc": "한 매장에서 맞붙는 가전업체…삼성전자는 구입 뒤 전기료에 주목 한국 업체가 만든 부품을 다른 회사도 쓸 수 있게 되면 매장에서 소비자에게 설명할 차이는 완제품을 어떻게 설계하고 관리하느냐에 달려 있다....",
-          "src": "g-enews",
+          "title": "[2026년 10대 뉴스] IT·전자·통신_반도체 초호황부터 AI 커닝까지…기...",
+          "desc": "글로벌 빅테크의 AI 인프라 투자 경쟁이 반도체 슈퍼사이클을 이끌면서 삼성전자와 SK하이닉스는 나란히... 연말에는 가전·모바일 사업을 담당하는 DX부문 내 OPI 지급 기준 통합 논의까지 이어졌다. 핵심 인력 유출...",
+          "src": "ezyeconomy",
           "date": "12/31",
-          "url": "https://www.g-enews.com/view.php?ud=202612301921228132fbbec65dfb_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026123019251405102fbbec65dfb211211153121.jpg"
+          "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243408",
+          "img": "https://cdn.ezyeconomy.com/news/thumbnail/202612/243408_145367_138_v150.jpg"
         },
         {
-          "title": "[전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수...",
-          "desc": "삼성전자와 SK하이닉스 등 메모리 제조기업에는 로봇 내부의 AI 추론용 저전력 메모리가 새로운 수요처가... 현대모비스는 12월 3일 내년 1월 열리는 세계 최대 정보기술·가전 전시회 CES 2027에서 관절 구동장치뿐...",
-          "src": "g-enews",
+          "title": "[CES 2027] 자동차 '두뇌' 경쟁…SDV 넘어 AI로 주행·편의기능 통합",
+          "desc": "LG전자(대표 류재철)에 따르면 회사는 2027년 1월 6~9일 미국 라스베이거스에서 열리는 세계 최대 가전... 삼성전자(대표 전영현·노태문)의 전장 자회사 하만은 디지털 콕핏 사업에 주행보조 기술을 결합하고 있다....",
+          "src": "4th",
           "date": "12/31",
-          "url": "https://www.g-enews.com/view.php?ud=2026123018134960562bd56fbc3c_1",
-          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261230182635013622bd56fbc3c21121419978.jpg"
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2125283",
+          "img": "https://cdn.4th.kr/news/thumbnail/202612/2125283_229776_3133_v150.jpg"
         },
         {
-          "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
-          "desc": "LG전자는 '트롬 오브제 워시타워(세탁기 25㎏·건조기 20㎏)'를 330만원대에, '오브제 컬렉션 칸 1시리즈(18형)' 에어컨을 220만원대에 판매한다. 삼성전자는 '키친핏 Max 4도어(640ℓ)' 냉장고를 240만원대에, '프리스탠딩...",
-          "src": "뉴스웍스",
-          "date": "12/30",
-          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908683",
-          "img": "https://cdn.newsworks.co.kr/news/photo/202612/908683_912653_4745.jpg"
+          "title": "12월 4주차 국내 ESG 핫클립",
+          "desc": "로봇청소기부터 클라우드까지… 정부, 공급자 보안 책임 강화 정부가 로봇청소기·스마트냉장고·가정용... 삼성·SK 中 공장 장비 반입 허가 연말 분수령… 美 대중 규제 변수 삼성전자와 SK하이닉스가 중국 공장에...",
+          "src": "impacton",
+          "date": "12/31",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31293",
+          "img": "https://cdn.impacton.net/news/photo/202612/31293_41514_277.png"
         },
         {
-          "title": "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화",
-          "desc": "260만원, 로봇 청소기도 10만원 지원 -지표 괜찮은데 체감경기 한파…美 덮친 ‘바이브세션’ -“인간 너무... 6종…삼성전자, CES서 공개 -SK하닉 9.3조원 투자…DUV 노광장비 도입 -가전·車에서 AI·로봇으로…CES 주역...",
-          "src": "이데일리",
-          "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/018/0006433039?sid=101",
-          "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
+          "title": "[더벨][트럼프 신패권주의] '뒷마당' 멕시코서 복잡해진 삼성·LG 가전 생...",
+          "desc": "삼성전자와 LG전자의 북미 가전 생산 전략에 변화가 감지된다. 미국이 생활가전에 대한 관세 장벽을 높인... 냉장고와 세탁기, 건조기 등을 생산하는 케레타로 공장의 연간 생산량은 2024년 기준 400만대를 넘어섰다. 전체...",
+          "src": "더벨",
+          "date": "12/31",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612292204396160106384",
+          "img": ""
         }
       ]
     },
@@ -85,12 +85,12 @@ window.NEWS_DATA = {
           "img": "https://img.hankyung.com/photo/202612/0D.46022857.1.jpg"
         },
         {
-          "title": "[창립 59주년] 현대차, 포니에서 세계 3위까지",
-          "desc": "국내 자동차시장이 급격히 위축되고 자동차업계의 구조조정이 진행되는 가운데 현대차는 1998년 기아자동차를 인수했다. 2000년 현대그룹에서 계열 분리한 현대차는 기아와 함께 자동차 전문그룹으로 재편됐다. 양사의...",
+          "title": "[알짜뉴스·창립 59주년] 현대차, 포니에서 세계 3위까지",
+          "desc": "외환위기 당시인 1998년 기아자동차를 인수한 현대차는 정몽구 명예회장 체제에서 품질경영과 해외 생산기지 확대를 통해 글로벌 시장에서 입지를 넓혔다. 2015년 고급차 브랜드 제네시스를 출범시켰으며 2022년에는...",
           "src": "kfenews",
           "date": "12/29",
-          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670643",
-          "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670643_143843_5430_v150.jpg"
+          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670801",
+          "img": "https://cdn.kfenews.co.kr/news/thumbnail/202612/670801_143986_3417_v150.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "12월 4주차 국내 ESG 핫클립",
+          "desc": "국가핵심기술 보유기업과 주요 협력사를 대상으로 반도체·디스플레이·이차전지·자동차 등... 삼성·SK 中 공장 장비 반입 허가 연말 분수령… 美 대중 규제 변수 삼성전자와 SK하이닉스가 중국 공장에 미국산...",
+          "src": "impacton",
+          "date": "12/31",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31293",
+          "img": "https://cdn.impacton.net/news/photo/202612/31293_41514_277.png"
+        },
+        {
+          "title": "[2027 신년기획] (2) 'AI 고점론' 뚫는 승부수…로보틱스·에너지·방산...",
+          "desc": "이상수 iM증권 연구원은 \"삼성전자는 스마트폰 공급망과 정밀 로봇 손에서 출발하고 있다\"며 \"손가락 관절용 초소형 감속기와 관절 기구를 공급할 2·3차 하위 협력사 기반은 아직 비어 있어 신규 부품사의 진입...",
+          "src": "financialpost",
+          "date": "12/31",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309701",
+          "img": "https://cdn.financialpost.co.kr/news/photo/202612/309701_420871_5924.png"
+        },
+        {
+          "title": "경북 앵커기업 2곳, 협력사 15곳 AI 전환 이끈다",
+          "desc": "경일산업은 삼성전자 세탁기 부품 수주 가능성을 확보하는 등 납품 경쟁력 강화의 기반을 마련했다. 본사업은 앵커기업별로 특화된 플랫폼을 구축한다. 현대성우캐스팅 포항공장은 협력사 8곳과 ‘AI 기반 공동물류...",
+          "src": "아주경제",
+          "date": "12/31",
+          "url": "https://www.ajunews.com/view/20261231065658714",
+          "img": "https://image.ajunews.com/content/image/2026/12/31/20261231070249242730.jpg"
+        },
+        {
           "title": "제조업 AI 대전환 가속…경북도, 29개 기관·기업 상생협력",
           "desc": "특히 참여기업은 지역대학 졸업 청년 5명을 추가 채용했으며, 경일산업은 삼성전자 세탁기 부품 수주를 통해 납품 경쟁력 향상 가능성을 보여줬다. 현대성우캐스팅 포항공장은 협력사 8개사와 AI 기반 공동물류...",
           "src": "gukjenews",
           "date": "12/30",
           "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797182",
           "img": "https://cdn.gukjenews.com/news/photo/202612/3797182_3986768_202.jpg"
-        },
-        {
-          "title": "경북도, 제조기업 'AI 전환' 박차",
-          "desc": "경일산업은 삼성전자 세탁기 부품 수주 가능성을 확보하는 성과도 거뒀다. 이번 본사업에서는 기업별 특성에 맞춘 AI 플랫폼을 구축한다. 현대성우캐스팅 포항공장은 협력사 8곳과 'AI 기반 공동물류 통합관리 플랫폼'을...",
-          "src": "idaegu",
-          "date": "12/30",
-          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570042",
-          "img": "https://cdn.idaegu.co.kr/news/photo/202612/570042_265715_1818.jpeg"
-        },
-        {
-          "title": "경북도, 대·중소기업 ‘AI 동반성장’으로 제조현장 혁신 본격화",
-          "desc": "앵커기업과 협력사가 함께 성장하는 경북형 제조혁신 모델을 본격 가동한다. 경북도는 30일 오후 도청... 시범사업 참여기업들은 지역 대학 출신 청년 5명을 신규 채용했으며 경일산업은 삼성전자 세탁기 부품을 수주하는...",
-          "src": "tk",
-          "date": "12/30",
-          "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050413.html",
-          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/30/2026123050413_0.jpg?u=20261230211129"
-        },
-        {
-          "title": "중소기업 AI 문턱, 대기업과 손잡고 넘는다\"… 경북도, 'K-AI 경북형 동반...",
-          "desc": "경상북도가 자금과 인력 부족으로 인공지능(AI) 도입에 엄두를 못 내던 중소 협력사를 위해 든든한... 이 과정에서 지역 대학 출신 청년 5명이 새로 일자리를 얻었으며, 참여사인 경일산업은 삼성전자 세탁기 부품을...",
-          "src": "아이뉴스24",
-          "date": "12/30",
-          "url": "https://n.news.naver.com/mnews/article/031/0001088422?sid=102",
-          "img": "https://image.inews24.com/v1/79408f4a92e449.jpg"
         }
       ]
     },
@@ -221,60 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "가덕도 신공항, ‘AI 스마트공항’ 24개 과제 추진",
-          "desc": "분석 기술과 로봇 등이 투입된다. AI 기반 폐쇄회로(CC)TV 영상분석 시스템은 영상 속 움직임을 파악해 위험 상황을 식별하고, 사고가 발생하면 관련 영상을 분석해 원인 추적을 지원한다. 자율주행 로봇을 활용해 공항...",
-          "src": "동아일보",
+          "title": "[신년사] 정기선 HD현대 회장",
+          "desc": "실제로 막대한 자본력과 생산능력을 앞세워 기술력을 빠르게 끌어올린 중국 조선사들은 이제 고부가가치... 에이전트를 도입, 소요 기간을 평균 63% 단축하는 성과를 거뒀습니다. 이렇듯 전사적으로 AI 활용이 일상화되고...",
+          "src": "뉴스웍스",
           "date": "12/31",
-          "url": "https://n.news.naver.com/mnews/article/020/0003773667?sid=102",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135295092.1.jpg"
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908721",
+          "img": "https://cdn.newsworks.co.kr/news/photo/202612/908721_912706_339.jpg"
         },
         {
-          "title": "AI 서비스 속도 높이고 운영 안정성 키우고… 고려사이버대학교, AI 플랫...",
-          "desc": "어떤 문제에 AI를 적용할지 판단하는 역량과 함께 도입 이후 성능과 운영 여건까지 검토하는 역량을 갖추면 현장의 경험을 구체적인 기술 연구 주제로 발전시킬 수 있다. ● 고려대 협력·자체 제작 강의로 직장인 학업...",
-          "src": "동아일보",
+          "title": "[CEO 직썰] 정기선 HD현대 회장 \"새로운 시장을 만들고 그 기준을 제시하...",
+          "desc": "특히 중국 조선사들이 자본력과 생산능력을 바탕으로 기술 격차를 좁히면서 고부가가치 친환경 선박... 그룹 전반의 생산성 향상을 위해서는 모든 임직원이 AI를 일상 업무에 활용하는 'AI 네이티브'가 돼야 한다고...",
+          "src": "ziksir",
           "date": "12/31",
-          "url": "https://n.news.naver.com/mnews/article/020/0003773628?sid=102",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135284744.3.png"
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=159179",
+          "img": "https://cdn.ziksir.com/news/thumbnail/202612/159179_178091_237_v150.jpg"
         },
         {
-          "title": "간호학과 취업률 전국 4위·경찰행정학과 5위… “학생에게 투자한 만큼...",
-          "desc": "농산림을 중심으로 기계·바이오·전기반도체컴퓨터 기술을 AI로 잇는 ‘AI-AgroForeNics’가 핵심 교육... 체육, AI 융합 등 본인의 희망 진로와 적성에 맞는 학과를 먼저 정하고, 입학처 사전 상담을 활용해 자신에게 유리한...",
-          "src": "동아일보",
+          "title": "HD현대 정기선 회장 \"변화의 흐름 먼저 읽고 새로운 기회 만들어야\"",
+          "desc": "HD현대삼호는 AI 기반 용접로봇을 활용해 생산 효율을 20% 높이고 선박 블록 생산 기간을 단축했다. HD현대로보틱스는 미국 팔란티어와 협력해 문제 해결 과정에 AI 에이전트를 도입하면서 소요 기간을 평균 63% 줄였다....",
+          "src": "smartbizn",
           "date": "12/31",
-          "url": "https://n.news.naver.com/mnews/article/020/0003773627?sid=102",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135284626.3.jpg"
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=164000",
+          "img": "https://cdn.smartbizn.com/news/photo/202612/164000_272873_5610.png"
         },
         {
-          "title": "여성 교육 120년 잇는 미래 혁신… AI 교육-첨단 연구 혁신 이끄는 숙명...",
-          "desc": "총 234개 교과목에 AI를 접목해 전공 지식과 AI 활용 역량을 결합하고 있다. 다른 전공의 교수들이 하나의 교과목을 공동 운영하는 융합 교육으로 AI를 기술적·인문학적 관점에서 탐구한다. 올해 도입한 교내 생성형 AI...",
-          "src": "동아일보",
+          "title": "[신년사] 정기선 HD현대 회장, 中 추격에 경계감..신시장 선점으로 미래...",
+          "desc": "중국 조선업계의 기술력 향상에 경계감을 드러내는 한편 미래사업 육성과 인공지능(AI) 기반 업무 혁신을... 정 회장은 계열사별 AI 도입 성과도 소개했다. HD현대삼호는 AI 기반 용접로봇을 활용해 생산 효율을 20% 높이고...",
+          "src": "kpenews",
           "date": "12/31",
-          "url": "https://n.news.naver.com/mnews/article/020/0003773630?sid=102",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135284736.3.jpg"
+          "url": "https://kpenews.com/View.aspx?No=4381265",
+          "img": "https://cdn.coenworks.com/Files/4/News/202612/8821_20261231095820863.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "61조 원 향하는 인도 대형가전 시장…샤오미 가세 채비에 삼성은 절전·...",
-      "url": "https://www.g-enews.com/view.php?ud=202612301921228132fbbec65dfb_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026123019251405102fbbec65dfb211211153121.jpg"
+      "title": "[2026년 10대 뉴스] IT·전자·통신_반도체 초호황부터 AI 커닝까지…기...",
+      "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243408",
+      "img": "https://cdn.ezyeconomy.com/news/thumbnail/202612/243408_145367_138_v150.jpg"
     },
     {
-      "title": "[전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수...",
-      "url": "https://www.g-enews.com/view.php?ud=2026123018134960562bd56fbc3c_1",
-      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261230182635013622bd56fbc3c21121419978.jpg"
+      "title": "[CES 2027] 자동차 '두뇌' 경쟁…SDV 넘어 AI로 주행·편의기능 통합",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2125283",
+      "img": "https://cdn.4th.kr/news/thumbnail/202612/2125283_229776_3133_v150.jpg"
     },
     {
-      "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908683",
-      "img": "https://cdn.newsworks.co.kr/news/photo/202612/908683_912653_4745.jpg"
-    },
-    {
-      "title": "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화",
-      "url": "https://n.news.naver.com/mnews/article/018/0006433039?sid=101",
-      "img": "https://image.edaily.co.kr/images/content/defaultimg.jpg"
+      "title": "12월 4주차 국내 ESG 핫클립",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31293",
+      "img": "https://cdn.impacton.net/news/photo/202612/31293_41514_277.png"
     },
     {
       "title": "[2026 산업결산上] 친환경차로 버틴 자동차·통합 시대 연 항공...달라진...",
@@ -285,6 +280,11 @@ window.NEWS_DATA = {
       "title": "\"엔진 결함 알고도 수년간 방치\"…현대·기아차, 美서 1065억원 물게 된...",
       "url": "https://n.news.naver.com/mnews/article/119/0003172295?sid=104",
       "img": "https://cdnimage.dailian.co.kr/news/202612/news_1798602451345_1733794_m_1.jpg"
+    },
+    {
+      "title": "유니켐, 로봇 촉각센서 사업 기대감에 '급등'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005371285?sid=101",
+      "img": "https://img.hankyung.com/photo/202612/0D.46022857.1.jpg"
     }
   ]
 };
