@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2027.01.01 (금) 02:55",
+  "updatedAt": "2027.01.01 (금) 08:39",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "코스피200 ETF 5종 10.7조원 거래…39.1% 감소",
-          "desc": "◇삼성전자·SK하이닉스 단일종목 ETF 거래 축소 삼성전자와 SK하이닉스를 기초자산으로 하는... 이달 미국에서 열리는 세계 최대 가전·정보기술(IT) 전시회 CES 2027을 앞두고 피지컬 AI 관련 산업에 대한...",
-          "src": "kjdaily",
+          "title": "中 선전, 6000위안 넘는 스마트폰만 지원…삼성 갤럭시 할인 셈법 바뀐...",
+          "desc": "중국 선전에서 새해부터 삼성전자 갤럭시 스마트폰을 살 때 판매점이 가격을 더 깎아줘도 소비자가 내는... 중국 정부는 2026년 에너지나 물 사용 효율이 1등급인 냉장고와 세탁기, TV, 에어컨, 온수기, 컴퓨터에...",
+          "src": "g-enews",
           "date": "01/01",
-          "url": "https://www.kjdaily.com/article.php?aid=1798735740696857276",
-          "img": "https://kjdaily.com/upimages/gisaimg/202701/01_696857.jpg"
+          "url": "https://www.g-enews.com/view.php?ud=202612311757184847fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026122114512703159139bf6e4b2115951671.jpg"
         },
         {
-          "title": "K제조 현장이 로봇훈련소… 눈-촉각-관절 ‘올인원 생태계’로 승부",
-          "desc": "삼성전자는 6일(현지 시간) 미국 라스베이거스에서 개막하는 ‘CES 2027’에서 ‘갤럭시Z 폴드’ 시리즈를... LG전자는 지난해 9월부터 미국 테네시주 세탁기 공장 생산라인에 바퀴형 로봇 ‘클로이드’를 투입해 기술...",
-          "src": "동아일보",
+          "title": "[신년특집] 반도체·자동차 그다음은 로봇...삼성·현대차의 미래 승부...",
+          "desc": "삼성전자와 현대차그룹이 반도체와 자동차를 넘어 로봇으로 사업 영역을 넓힌다. 삼성전자는 조직개편과... 지난해 1월 미국 라스베이거스에서 열린 세계 최대 가전·정보기술 전시회 'CES 2026'에서는 차세대 전동식...",
+          "src": "getnews",
           "date": "01/01",
-          "url": "https://n.news.naver.com/mnews/article/020/0003773911?sid=105",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301085.1.jpg"
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892567",
+          "img": "https://cdn.getnews.co.kr/news/photo/202612/892567_552679_4833.png"
+        },
+        {
+          "title": "CES 2027 앞둔 삼성·LG전자…AI 가전·차세대 디스플레이 기술 경쟁",
+          "desc": "삼성전자가 오는 4일(현지시간) 미국 라스베이거스 윈 호텔에서 개최하는 '더 퍼스트룩 2027' 초청장.... 세탁건조기 '비스포크 AI 콤보' 신제품을 공개한다. 또 북미 시장을 겨냥한 프렌치도어 냉장고와 인덕션...",
+          "src": "straightnews",
+          "date": "01/01",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319021",
+          "img": "https://cdn.straightnews.co.kr/news/thumbnail/202612/319021_233525_2614_v150.jpg"
         },
         {
           "title": "[어제의 상식, 오늘의 선택] ④ 혼수는 꼭 새것이어야 할까…중고거래에...",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "01/01",
           "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322630",
           "img": "https://cdn.wolyo.co.kr/news/photo/202612/322630_233159_3952.jpg"
-        },
-        {
-          "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
-          "desc": "행사 대상 제품을 두 개 이상 구매하면 품목 수에 따라 삼성전자 포인트 등 최대 700만 원 상당의 혜택을 받을 수 있다. 대상 제품은 TV, 냉장고, 식기세척기, 세탁건조기, 에어컨, 청소기, 스마트폰, 태블릿, PC 등이다....",
-          "src": "ggilbo",
-          "date": "12/31",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201840",
-          "img": "https://cdn.ggilbo.com/news/photo/202612/1201840_1055598_08.png"
         }
       ]
     },
@@ -141,6 +141,22 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "'삼전닉스 직원들 7억씩 받는다는데'…속 타는 사장님들 [이광식의 칩코...",
+          "desc": "꼭 삼성전자와 SK하이닉스만의 이야기는 아니다. 이들 기업만큼은 아니지만, 반도체 소재·부품·장비... 삼전닉스 협력사도 속속 성과급 지급 1일 반도체업계에 따르면 메모리 모듈용 인쇄회로기판(PCB)과 반도체...",
+          "src": "한국경제",
+          "date": "01/01",
+          "url": "https://n.news.naver.com/mnews/article/015/0005372121?sid=101",
+          "img": "https://img.hankyung.com/photo/202612/01.44360009.1.jpg"
+        },
+        {
+          "title": "잠들지 않는 K반도체… \"3년전 '적자 악몽' 생각나, 작년 호황만 같길\"",
+          "desc": "삼성전자는 올해 가동 목표인 P5 팹1의 장비 반입 시점을 당초 올 7, 8월에서 두세 달 앞당기는 방안을 협력사들과 논의한 것으로 알려졌다. P5 팹2도 착공을 앞당겨 가동 목표를 2029년으로 잡았다. P5에서도 Y1처럼...",
+          "src": "한국일보",
+          "date": "01/01",
+          "url": "https://n.news.naver.com/mnews/article/469/0000974910?sid=105",
+          "img": "https://newsimg.hankookilbo.com/2026/12/30/6b2e09fe-0643-473e-b415-6dfc228804f8.jpg"
+        },
+        {
           "title": "'협력사 해킹에 공장 셧다운까지'…전자업계, 공급망 보안 강화 과제",
           "desc": "삼성전자는 최근 디바이스솔루션(DS)부문 외부 협력사 해킹 여파로 임직원 등의 개인정보 1600여건이... 제조업 특성상 부품·장비 공급사부터 IT 서비스 업체까지 다양한 협력사가 기업 내부 시스템과 연결돼 있다....",
           "src": "아주경제",
@@ -155,22 +171,6 @@ window.NEWS_DATA = {
           "date": "12/31",
           "url": "https://n.news.naver.com/mnews/article/277/0005863177?sid=102",
           "img": "https://cphoto.asiae.co.kr/listimglink/1/2026123117132664467_1798704805.jpg"
-        },
-        {
-          "title": "AI 반도체 국산화 속도 내는 중국…한미반도체·원익IPS 영향은?",
-          "desc": "명단에서 빠지면 이러한 부담이 일부 완화되고 해외 협력사와의 거래 불확실성도 줄어들 가능성이 있다.... 이번 사안은 국내 증시에서 삼성전자와 SK하이닉스 등 메모리 반도체 대형주에 직접적인 영향을 줄 수 있는...",
-          "src": "핀포인트뉴스",
-          "date": "12/31",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519721",
-          "img": "https://cdn.pinpointnews.co.kr/news/photo/202612/519721_503423_2236.jpg"
-        },
-        {
-          "title": "'반도체 착시' 갇힌 새, 韓 제조업 위기 골 더 깊어져 … '차이나 웨이브...",
-          "desc": "삼성전자 역시 내년 상반기 HBM4E 양산을 추진하는 등 차세대 AI 메모리 시장을 둘러싼 경쟁이 본격화하고... 그러나 국내에 배정될 신차 생산 물량이 줄고 부품 협력사까지 해외로 동반 진출할 경우 국내 제조업...",
-          "src": "biz",
-          "date": "12/31",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150055.html",
-          "img": "https://image.newdaily.co.kr/site/data/img/2026/12/31/2026123150055_0.jpg?u=20261231150718"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "농림축산식품부 장관 송미령 신년사",
-          "desc": "특히 지난해에는 정부 출범 이후 새롭게 도입하거나 개선해 온 정책과 제도들이 본격적으로 시행되면서 농업... 자동화하는 기술에 이르기까지 우리 농산업 분야에서 AI의 활용 가능성은 무궁무진합니다. ‘모두의 AI’에...",
-          "src": "newsam",
+          "title": "[전문] 이재명 대통령 2027년 신년사",
+          "desc": "지역별·산업별 안전 취약 요인을 철저히 점검하고, 첨단기술을 적극 활용하여 재난 대응 역량을 획기적으로... 자력 방위 역량을 더 강화하여 조속하게 전작권을 환수하고, 핵잠수함 도입을 위한 한미 핵연료 협상 등을...",
+          "src": "ZDNet코리아",
           "date": "01/01",
-          "url": "https://www.newsam.co.kr/news/article.html?no=44819",
-          "img": "https://www.newsam.co.kr/data/photos/20261253/art_17986924120084_b495d9.jpg"
+          "url": "https://n.news.naver.com/mnews/article/092/0002451561?sid=105",
+          "img": "https://image.zdnet.co.kr/2027/01/01/9fb86e858f1d38f6df6e2216d42d03e1.jpg"
         },
         {
-          "title": "<신년사> 전문학 대전서구청장",
-          "desc": "공직자의 AI 활용 역량을 높이고 반복적인 행정업무는 자동화하는 등 실질적인... 아울러 디지털 기술의 발전이 또 다른 소외로 이어지지 않도록 디지털 서비스...",
-          "src": "breaknews",
+          "title": "[신년사] 임택 동구청장, “AI 경제도시 대전환으로 원도심 경쟁력 높이...",
+          "desc": "AI 관련 기업 육성과 기술 개발을 지원할 예정이다. 특히 주민 동의를 기반으로 의료·건강 데이터를 활용한... 광주 동구랑페이는 80억원 규모로 발행하고 모바일 QR 결제와 NFC 실물카드도 도입한다. 문화관광 분야에서는...",
+          "src": "서울경제TV",
           "date": "01/01",
-          "url": "http://www.breaknews.com/1266169",
-          "img": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/202612311729674.png"
+          "url": "https://www.sentv.co.kr/article/view/sentv202612310161",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2025/12/31/sentv20251231000074.jpeg"
         },
         {
-          "title": "[신년사] 허태정 대전시장 \"지역의 성장이 시민의 풍요로 이어져야\"",
-          "desc": "온통대전 2.0의 안정적인 운영과 대전형 양육기본수당 도입, 대전의료원 연내 착공 등을 추진하는 한편, 이전... 정부의 공공기관 이전 계획 발표(2026.12.23.)에 따라 한국벤처투자, 한국과학기술연구원 등 19개 기관이...",
-          "src": "goodmorningcc",
+          "title": "[신년사] 박성현 광양시장 “2027년, 민선 9기 핵심 공약 실현 원년으로...",
+          "desc": "보장제'도 도입할 계획이다. 청년 170가구에는 매월 20만 원의 월세를 지원하고, 인공지능을 활용한 산업현장 혁신과 행정서비스 개선에도 나선다. 'AI 광양 톡'을 통해 24시간 행정정보를 제공하고 시민 8,300명을 대상으로...",
+          "src": "서울경제TV",
           "date": "01/01",
-          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458721",
-          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202701/458721_477093_1332_v150.jpg"
+          "url": "https://www.sentv.co.kr/article/view/sentv202612310141",
+          "img": "https://www.sentv.co.kr/data/sentv/image/2026/12/31/sentv20261231000134.jpg"
         },
         {
-          "title": "[신년사] 전문학 서구청장 \"경청에서 시작하는 구민주권 행정\"",
-          "desc": "AI 활용 역량을 높이고 반복적인 행정업무는 자동화하는 등 실질적인 업무 혁신을 이끌겠습니다. 이를 통해 구민의 불편을 해결하고 새로운 정책을 고민하는 데 더 많은 시간과 역량을 쏟겠습니다. 아울러 디지털 기술의...",
-          "src": "goodmorningcc",
+          "title": "2027년 달라지는 소비생활...국민연금 부담 늘고 AI 책임 강화·GMO 표시...",
+          "desc": "정부가 AI 서비스 이용자 보호를 강화하기 위해 AI기본법 개정을 추진한다. 과학기술정보통신부는 지난... AI 제품·서비스 제공사업자에게는 이용자 보호 대책 마련 의무를 부과하고 채용·대출 심사 등에 AI를 활용하는...",
+          "src": "소비자가만드는신문",
           "date": "01/01",
-          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458686",
-          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202612/458686_477033_1419_v150.jpg"
+          "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771649",
+          "img": "https://www.consumernews.co.kr/news/thumbnail/202612/771649_323447_2118_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "코스피200 ETF 5종 10.7조원 거래…39.1% 감소",
-      "url": "https://www.kjdaily.com/article.php?aid=1798735740696857276",
-      "img": "https://kjdaily.com/upimages/gisaimg/202701/01_696857.jpg"
+      "title": "中 선전, 6000위안 넘는 스마트폰만 지원…삼성 갤럭시 할인 셈법 바뀐...",
+      "url": "https://www.g-enews.com/view.php?ud=202612311757184847fbbec65dfb_1",
+      "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026122114512703159139bf6e4b2115951671.jpg"
     },
     {
-      "title": "K제조 현장이 로봇훈련소… 눈-촉각-관절 ‘올인원 생태계’로 승부",
-      "url": "https://n.news.naver.com/mnews/article/020/0003773911?sid=105",
-      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301085.1.jpg"
+      "title": "[신년특집] 반도체·자동차 그다음은 로봇...삼성·현대차의 미래 승부...",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892567",
+      "img": "https://cdn.getnews.co.kr/news/photo/202612/892567_552679_4833.png"
+    },
+    {
+      "title": "CES 2027 앞둔 삼성·LG전자…AI 가전·차세대 디스플레이 기술 경쟁",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319021",
+      "img": "https://cdn.straightnews.co.kr/news/thumbnail/202612/319021_233525_2614_v150.jpg"
     },
     {
       "title": "[어제의 상식, 오늘의 선택] ④ 혼수는 꼭 새것이어야 할까…중고거래에...",
       "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322630",
       "img": "https://cdn.wolyo.co.kr/news/photo/202612/322630_233159_3952.jpg"
-    },
-    {
-      "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201840",
-      "img": "https://cdn.ggilbo.com/news/photo/202612/1201840_1055598_08.png"
     },
     {
       "title": "SK하이닉스도 저평가 분석…반도체株 새해 반등할까",
