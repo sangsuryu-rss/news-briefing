@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2026.12.31 (목) 18:29",
+  "updatedAt": "2027.01.01 (금) 02:55",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,36 +21,36 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "전구 갈아 끼우는 삼성, 두 발로 걷는 LG… ‘로봇 대전’ 열린다",
-          "desc": "삼성전자는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 자체 개발한 휴머노이드(인간형 로봇)를 처음 공개하고 이 같은 동작을 시연할 것으로 알려졌다. 오는 6일(현지시간) 미국 라스베이거스에서 ‘미래는...",
-          "src": "kmib",
-          "date": "12/31",
-          "url": "https://n.news.naver.com/mnews/article/005/0001894605?sid=101",
-          "img": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/31/.cache/512/20261231500174.jpg"
+          "title": "코스피200 ETF 5종 10.7조원 거래…39.1% 감소",
+          "desc": "◇삼성전자·SK하이닉스 단일종목 ETF 거래 축소 삼성전자와 SK하이닉스를 기초자산으로 하는... 이달 미국에서 열리는 세계 최대 가전·정보기술(IT) 전시회 CES 2027을 앞두고 피지컬 AI 관련 산업에 대한...",
+          "src": "kjdaily",
+          "date": "01/01",
+          "url": "https://www.kjdaily.com/article.php?aid=1798735740696857276",
+          "img": "https://kjdaily.com/upimages/gisaimg/202701/01_696857.jpg"
         },
         {
-          "title": "[CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라'",
-          "desc": "삼성전자는 내달 4일 열리는 '더 퍼스트 룩 2027'에서 제조 현장용 휴머노이드 'HR'과 연구용 'HE'를 처음... 미국 테네시주 세탁기 생산공장에서 클로이드가 작업하는 모습을 담은 영상도 CES 기간 공개할 것으로...",
-          "src": "아이뉴스24",
-          "date": "12/31",
-          "url": "https://n.news.naver.com/mnews/article/031/0001088695?sid=101",
-          "img": "https://static.inews24.com/v1/0855672aa889a8.jpg"
+          "title": "K제조 현장이 로봇훈련소… 눈-촉각-관절 ‘올인원 생태계’로 승부",
+          "desc": "삼성전자는 6일(현지 시간) 미국 라스베이거스에서 개막하는 ‘CES 2027’에서 ‘갤럭시Z 폴드’ 시리즈를... LG전자는 지난해 9월부터 미국 테네시주 세탁기 공장 생산라인에 바퀴형 로봇 ‘클로이드’를 투입해 기술...",
+          "src": "동아일보",
+          "date": "01/01",
+          "url": "https://n.news.naver.com/mnews/article/020/0003773911?sid=105",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301085.1.jpg"
         },
         {
-          "title": "[단독] 삼성전자, 해외 에어드레서 판매 공백 장기화... 수익성 개선 집...",
-          "desc": "세탁기, 건조기, 식기세척기 등 생활가전 8종을 공급한다. 메리티지 홈즈는 미국 12개 주에서 사업을 전개하는 주택건설사로 2025년에만 약 1만5000채의 신규 주택을 공급했다. 삼성전자는 냉난방공조(HVAC) 사업...",
-          "src": "meconomynews",
-          "date": "12/31",
-          "url": "https://www.meconomynews.com/news/articleView.html?idxno=205377",
-          "img": "https://cdn.meconomynews.com/news/photo/202612/205377_211036_1214.png"
+          "title": "[어제의 상식, 오늘의 선택] ④ 혼수는 꼭 새것이어야 할까…중고거래에...",
+          "desc": "소비 삼성·LG전자, 초기 목돈 부담 낮춘 가전 구독 공략 #. 결혼을 생각하고 있는 20대 직장인 A씨. 신혼집에... LG전자 역시 스타일러와 식기세척기, 로봇청소기 등 가사 노동 부담을 줄이는 품목을 중심으로 월 납입 방식과...",
+          "src": "wolyo",
+          "date": "01/01",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322630",
+          "img": "https://cdn.wolyo.co.kr/news/photo/202612/322630_233159_3952.jpg"
         },
         {
-          "title": "삼성·LG전자, 中 공세 속 할인 혜택 강화",
-          "desc": "사진=삼성전자 제공  중국 기업이 우리나라에서 로봇청소기에 이어 냉장고, 공기청정기 점유율 확대에 힘을 싣는 가운데 삼성전자와 LG전자가 마케팅을 강화하고 있다. 31일 업계에 따르면 중국 가전업체 TCL은 최근...",
-          "src": "daily",
+          "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
+          "desc": "행사 대상 제품을 두 개 이상 구매하면 품목 수에 따라 삼성전자 포인트 등 최대 700만 원 상당의 혜택을 받을 수 있다. 대상 제품은 TV, 냉장고, 식기세척기, 세탁건조기, 에어컨, 청소기, 스마트폰, 태블릿, PC 등이다....",
+          "src": "ggilbo",
           "date": "12/31",
-          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440552",
-          "img": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1440552_1617548_4611_v150.jpg"
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201840",
+          "img": "https://cdn.ggilbo.com/news/photo/202612/1201840_1055598_08.png"
         }
       ]
     },
@@ -205,12 +205,12 @@ window.NEWS_DATA = {
           "img": "https://www.theguru.co.kr/data/photos/20260938/art_17895261082506_c3e6c1.jpg"
         },
         {
-          "title": "[한국단자 줌인]① 車 넘어 휴머노이드…글로벌 공급망 확대 승부수는",
-          "desc": "자동차 전장부품 제조사 한국단자공업이 글로벌 휴머노이드 개발사로 로봇 부품 공급처를 확대하는데 집중하고 있다. 기존 산업용 로봇에 공급하던 전원 연결용 커넥터와 와이어링 하네스에 이어 휴머노이드의 관절...",
-          "src": "블로터",
-          "date": "12/21",
-          "url": "https://n.news.naver.com/mnews/article/293/0000095127?sid=101",
-          "img": "https://cdn.bloter.net/news/thumbnail/202612/681924_297832_92_v150.jpg"
+          "title": "[단독] 발칸 4국 화물 봉쇄 예고 … 현대차, 물류 리스크에 유럽 공급망...",
+          "desc": "특히 와이어링 하네스는 차량 내 각종 전장부품에 전원과 신호를 전달하는 핵심 부품으로 차종과 사양에 맞춰 개별 생산되기 때문에 대체가 어렵다. 코로나19 확산 당시 중국 내 협력사 공장 가동 중단과 물류 차질로...",
+          "src": "biz",
+          "date": "09/14",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/09/14/2026091400134.html",
+          "img": "https://image.newdaily.co.kr/site/data/img/2026/09/14/2026091400134_0.png?u=20261015151043"
         }
       ]
     },
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "전남광주시, 3급 이상 고위직 11명 승진 인사 단행…“2027년 실질적 통...",
-          "desc": "공익수당 도입 등 농정 현안 해결에 힘썼다. 박혜미 AI행정담당관은 행정고시... 직원 주도 AI 활용 문화를 확산시켜 행정안전부 ‘AI정부실험실 활용 우수...",
+          "title": "농림축산식품부 장관 송미령 신년사",
+          "desc": "특히 지난해에는 정부 출범 이후 새롭게 도입하거나 개선해 온 정책과 제도들이 본격적으로 시행되면서 농업... 자동화하는 기술에 이르기까지 우리 농산업 분야에서 AI의 활용 가능성은 무궁무진합니다. ‘모두의 AI’에...",
+          "src": "newsam",
+          "date": "01/01",
+          "url": "https://www.newsam.co.kr/news/article.html?no=44819",
+          "img": "https://www.newsam.co.kr/data/photos/20261253/art_17986924120084_b495d9.jpg"
+        },
+        {
+          "title": "<신년사> 전문학 대전서구청장",
+          "desc": "공직자의 AI 활용 역량을 높이고 반복적인 행정업무는 자동화하는 등 실질적인... 아울러 디지털 기술의 발전이 또 다른 소외로 이어지지 않도록 디지털 서비스...",
           "src": "breaknews",
-          "date": "12/31",
-          "url": "http://www.breaknews.com/1266040",
-          "img": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/2026123157425633.jpg"
+          "date": "01/01",
+          "url": "http://www.breaknews.com/1266169",
+          "img": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/202612311729674.png"
         },
         {
-          "title": "[2027 신년특집] 기관장에게 듣는다 - ① 한국로봇산업진흥원 조영훈 원...",
-          "desc": "로봇 보급 및 확산'은 809억원, '로봇활용 제조혁신지원'은 500억원 규모입니다. 제조혁신지원 사업을 통해 중소·중견기업 191개사의 로봇 도입을 지원하고, AI 기술을 활용하는 과제 비중을 20%까지 높이는 것이 목표입니다.",
-          "src": "irobotnews",
-          "date": "12/31",
-          "url": "https://www.irobotnews.com/news/articleView.html?idxno=50375",
-          "img": "https://cdn.irobotnews.com/news/photo/202612/50375_106987_4316.png"
+          "title": "[신년사] 허태정 대전시장 \"지역의 성장이 시민의 풍요로 이어져야\"",
+          "desc": "온통대전 2.0의 안정적인 운영과 대전형 양육기본수당 도입, 대전의료원 연내 착공 등을 추진하는 한편, 이전... 정부의 공공기관 이전 계획 발표(2026.12.23.)에 따라 한국벤처투자, 한국과학기술연구원 등 19개 기관이...",
+          "src": "goodmorningcc",
+          "date": "01/01",
+          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458721",
+          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202701/458721_477093_1332_v150.jpg"
         },
         {
-          "title": "조영훈 로봇산업진흥원장, \"2027년 로봇 실증 넘어 실제 구매·매출로 이...",
-          "desc": "로봇활용 제조혁신지원 사업을 통해 중소·중견기업 191개사의 로봇 도입을 지원하고, AI 기술을 활용하는 과제 비중을 20%까지 높인다는 정량적 목표도 제시했다. 제조 분야에서는 기존의 정형화된 반복공정 중심의 로봇...",
-          "src": "irobotnews",
-          "date": "12/31",
-          "url": "https://www.irobotnews.com/news/articleView.html?idxno=50376",
-          "img": "https://cdn.irobotnews.com/news/photo/202612/50376_106989_4754.png"
-        },
-        {
-          "title": "수출 넘어 설계·현지화로…HD현대重, K-해양방산 확장 승부수",
-          "desc": "최근 글로벌 해양방산 시장에서는 발주국이 무기 체계 도입과 함께 자국 내 생산, 기술 이전, 공급망 참여... HD현대중공업은 축적된 설계·건조 역량과 글로벌 생산 인프라, AI 등 미래 기술을 결합해 함정 공급부터...",
-          "src": "ntoday",
-          "date": "12/31",
-          "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=132112",
-          "img": "https://cdn.ntoday.co.kr/news/thumbnail/202612/132112_120686_5811_v150.jpg"
+          "title": "[신년사] 전문학 서구청장 \"경청에서 시작하는 구민주권 행정\"",
+          "desc": "AI 활용 역량을 높이고 반복적인 행정업무는 자동화하는 등 실질적인 업무 혁신을 이끌겠습니다. 이를 통해 구민의 불편을 해결하고 새로운 정책을 고민하는 데 더 많은 시간과 역량을 쏟겠습니다. 아울러 디지털 기술의...",
+          "src": "goodmorningcc",
+          "date": "01/01",
+          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458686",
+          "img": "https://cdn.goodmorningcc.com/news/thumbnail/202612/458686_477033_1419_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "전구 갈아 끼우는 삼성, 두 발로 걷는 LG… ‘로봇 대전’ 열린다",
-      "url": "https://n.news.naver.com/mnews/article/005/0001894605?sid=101",
-      "img": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/31/.cache/512/20261231500174.jpg"
+      "title": "코스피200 ETF 5종 10.7조원 거래…39.1% 감소",
+      "url": "https://www.kjdaily.com/article.php?aid=1798735740696857276",
+      "img": "https://kjdaily.com/upimages/gisaimg/202701/01_696857.jpg"
     },
     {
-      "title": "[CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라'",
-      "url": "https://n.news.naver.com/mnews/article/031/0001088695?sid=101",
-      "img": "https://static.inews24.com/v1/0855672aa889a8.jpg"
+      "title": "K제조 현장이 로봇훈련소… 눈-촉각-관절 ‘올인원 생태계’로 승부",
+      "url": "https://n.news.naver.com/mnews/article/020/0003773911?sid=105",
+      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301085.1.jpg"
     },
     {
-      "title": "[단독] 삼성전자, 해외 에어드레서 판매 공백 장기화... 수익성 개선 집...",
-      "url": "https://www.meconomynews.com/news/articleView.html?idxno=205377",
-      "img": "https://cdn.meconomynews.com/news/photo/202612/205377_211036_1214.png"
+      "title": "[어제의 상식, 오늘의 선택] ④ 혼수는 꼭 새것이어야 할까…중고거래에...",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322630",
+      "img": "https://cdn.wolyo.co.kr/news/photo/202612/322630_233159_3952.jpg"
     },
     {
-      "title": "삼성·LG전자, 中 공세 속 할인 혜택 강화",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440552",
-      "img": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1440552_1617548_4611_v150.jpg"
+      "title": "삼성전자 세일 페스타 일정은?... 휴대폰·냉장고 등 라인업 확대",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201840",
+      "img": "https://cdn.ggilbo.com/news/photo/202612/1201840_1055598_08.png"
     },
     {
       "title": "SK하이닉스도 저평가 분석…반도체株 새해 반등할까",
