@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2027.01.02 (토) 01:44",
+  "updatedAt": "2027.01.02 (토) 08:43",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
-          "desc": "◇ 노태문 삼성전자 대표, 전자산업진흥회장 취임…AI 협력 맡는다 노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장에 1일 취임했다. 노 회장은 취임 메시지에서 가전과 모바일, 반도체...",
-          "src": "issuenbiz",
+          "title": "[청년독립만세] 첫 자취 살림, 살까 빌릴까…가격표보다 '총비용' 살펴봐...",
+          "desc": "긴요 가전 렌털 위약금 최대 30%…풀옵션은 수리 특약도 챙겨야 처음 독립을 준비하는 청년들에게 집을... 하지만 조사 당시 삼성전자·LG전자·코웨이·쿠쿠홈시스 등 4개사는 해지 시점이나 품목에 따라 10~30%를...",
+          "src": "유스경제",
           "date": "01/02",
-          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
-          "img": "https://cdn.issuenbiz.com/news/thumbnail/202701/83243_83957_124_v150.jpg"
+          "url": "https://www.youthdaily.co.kr/news/article.html?no=231860",
+          "img": "https://www.youthdaily.co.kr/data/photos/20261253/art_17986966523129_9dfd97.jpg"
         },
         {
-          "title": "[사설]다음은 K휴머노이드… ‘제조 한국’ 역량으로 美中 판 뒤집자",
-          "desc": "글로벌 스마트폰 1위 삼성전자는 폴더블폰이 반으로 접히는 ‘힌지’(경첩) 기술을 로봇 손에 적용해 정교한... 가전업계 강자 LG전자의 로봇에도 세탁기 소음을 줄이고 정밀한 제어를 가능하게 한 ‘DD 모터’가...",
-          "src": "동아일보",
-          "date": "01/01",
-          "url": "https://n.news.naver.com/mnews/article/020/0003774038?sid=110",
-          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135304632.1.jpg"
+          "title": "집안일 넘어 공장으로…삼성·LG가 휴머노이드에 꽂힌 이유",
+          "desc": "뷰어스 김태현 기­자 ted359@viewers.co.kr 삼성전자와 LG전자가 휴머노이드 로봇 상용화에 속도를 내고 있다.... LG전자는 미국 테네시주 세탁기 공장에서 휴머노이드의 활용 가능성을 검증하고 있다. 테네시 공장은...",
+          "src": "더뷰어스",
+          "date": "01/02",
+          "url": "https://theviewers.co.kr/View.aspx?No=4381428",
+          "img": "https://cdn.coenworks.com/Files/30/News/202612/7122_20261231111921432.jpg"
+        },
+        {
+          "title": "AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③]",
+          "desc": "삼성전자는 CES 개막 이틀 전인 4일(현지시간) 라스베이거스 윈 호텔에서 '더 퍼스트 룩(The First Look) 2027'을... TCL은 이번 CES에서 '일상 속 AI(AI for Real)'를 주제로 에어컨과 냉장고, 세탁건조기 등 AI 기술을 적용한...",
+          "src": "뉴시스",
+          "date": "01/02",
+          "url": "https://n.news.naver.com/mnews/article/003/0014419873?sid=101",
+          "img": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322260_web.jpg"
         },
         {
           "title": "中 장악한 '로봇청소기' 시장…로보락 독주 삼성·LG 추격전",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "01/01",
           "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900518",
           "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202701/900518_928410_313_v150.jpg"
-        },
-        {
-          "title": "삼성전자 세일페스타 삼세페 개막… 트레이더스 블랙원데이·삼성스토어...",
-          "desc": "제7회 삼성전자 세일페스타(삼세페), 트레이더스 블랙원데이가 열리는 이마트 트레이더스 구월점. 사진... 세탁건조기, 의류청정기, 에어컨, 공기청정기, 청소기입니다. PC와 태블릿, 정수기, 사이니지까지 4개 품목은...",
-          "src": "newsclaim",
-          "date": "01/01",
-          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089598",
-          "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202701/3089598_132506_56_v150.jpg"
         }
       ]
     },
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
           "src": "한국경제",
           "date": "12/30",
           "url": "https://n.news.naver.com/mnews/article/015/0005371285?sid=101",
-          "img": ""
+          "img": "https://img.hankyung.com/photo/202612/0D.46022857.1.jpg"
         }
       ]
     },
@@ -141,36 +141,36 @@ window.NEWS_DATA = {
       "color": "#7b3fe4",
       "items": [
         {
+          "title": "[2027 주목할 인물] SK 반도체 전략의 새 중심⋯차선용 SK하이닉스 사장",
+          "desc": "자체 기술 개발은 물론 고객사와 파운드리(반도체 위탁생산), 소재·부품·장비 기업 등 다양한 협력사와의... 자체 파운드리를 보유한 삼성전자와 달리 외부 협력사와 기술 개발 일정, 설계 및 공정 최적화 등을...",
+          "src": "아이뉴스24",
+          "date": "01/02",
+          "url": "https://n.news.naver.com/mnews/article/031/0001088849?sid=101",
+          "img": "https://static.inews24.com/v1/97cb7686c7d718.jpg"
+        },
+        {
+          "title": "[IMF 30년]③사라진 평생직장, 빈자리 채운 비정규직 867만명",
+          "desc": "주요 조선사의 직영·사내협력사 인력은 2014년 20만 3000명 안팎에서 2021년 9만 3000명으로 줄었다. 글로벌 선박... 삼성전자는 베트남을 주요 스마트폰 생산기지로 육성했다. 최근에는 반도체와 배터리 등 첨단산업에서도...",
+          "src": "뉴스1",
+          "date": "01/02",
+          "url": "https://n.news.naver.com/mnews/article/421/0009377232?sid=101",
+          "img": "https://i3n.news1.kr/system/photos/2026/11/9/8204027/high.jpg"
+        },
+        {
+          "title": "[2027 세계 경제안보 질서 대전환⑥] 미국과 중국, 서로 등 돌릴수록 한...",
+          "desc": "삼성전자와 SK하이닉스는 AI 서버에 들어가는 고대역폭메모리(HBM) 공급을 늘릴 기회를 맞고 있다. 동시에... 다만 미국 조선소가 생산 능력을 키우고 부품까지 현지에서 조달하기 시작하면 한국 협력사에 돌아오는...",
+          "src": "g-enews",
+          "date": "01/02",
+          "url": "https://www.g-enews.com/view.php?ud=202701011627589764fbbec65dfb_1",
+          "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2027010117451401739fbbec65dfb211211153121.jpg"
+        },
+        {
           "title": "[새해 다시 뛰는 IT] 귀해진 반도체, 비싸진 완제품",
           "desc": "이들의 협력사인 전자부품업계에서도 비슷한 흐름이 나타날 전망이다. 삼성전기 등은 AI 서버 등에 들어가는 고부가가치 부품의 판매 비중을 높이는 작업을 진행 중이며, 디스플레이업계는 프리미엄 스마트폰·IT기기...",
           "src": "newsdream",
           "date": "01/01",
           "url": "http://www.newsdream.kr/news/articleView.html?idxno=125422",
           "img": "https://cdn.newsdream.kr/news/thumbnail/202612/125422_98587_5912_v150.jpg"
-        },
-        {
-          "title": "수출 1조 달러 절반이 반도체…메모리값 꺾이는데 '다음 먹거리'는",
-          "desc": "이 연구원은 삼성전자의 매출 증가율이 올해 30.6%에서 내년 6.9%로, SK하이닉스의 매출 증가율은 49.7%에서 10.... 강 실장은 \"편중으로 생긴 이익이 기업에 귀속되고 협력사로 이어지지 않은 점은 다소 아쉽다\"며 \"정부가...",
-          "src": "뉴스1",
-          "date": "01/01",
-          "url": "https://n.news.naver.com/mnews/article/421/0009376536?sid=101",
-          "img": "https://i3n.news1.kr/system/photos/2026/12/30/8287123/high.jpg"
-        },
-        {
-          "title": "[신년 사설] 2027년 韓 경제, '온기 확산'에 명운 달렸다",
-          "desc": "삼성전자가 3분기에만 반도체 부문에서 106조 원이 넘는 영업이익을 거두는 사이, 같은 회사의 완제품... 이를 통해 국내 설비와 지역 산업단지, 소재·부품·장비 협력사들이 활기를 띨 수 있다. 아울러 한계 상황에 몰린...",
-          "src": "greenpostkorea",
-          "date": "01/01",
-          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308542",
-          "img": "https://cdn.greenpostkorea.co.kr/news/photo/202701/308542_312596_335.jpg"
-        },
-        {
-          "title": "'삼전닉스 직원들 7억씩 받는다는데'…속 타는 사장님들 [이광식의 칩코...",
-          "desc": "꼭 삼성전자와 SK하이닉스만의 이야기는 아니다. 이들 기업만큼은 아니지만, 반도체 소재·부품·장비... 삼전닉스 협력사도 속속 성과급 지급 1일 반도체업계에 따르면 메모리 모듈용 인쇄회로기판(PCB)과 반도체...",
-          "src": "한국경제",
-          "date": "01/01",
-          "url": "https://n.news.naver.com/mnews/article/015/0005372121?sid=101",
-          "img": ""
         }
       ]
     },
@@ -186,7 +186,7 @@ window.NEWS_DATA = {
           "src": "전자신문",
           "date": "12/18",
           "url": "https://n.news.naver.com/mnews/article/030/0003498525?sid=102",
-          "img": ""
+          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.845fea31184545a683b77fe70aa7841c_P1.png"
         },
         {
           "title": "[K-배터리쇼 2026] “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
-          "desc": "전자소재와 반도체 부문은 생산시설 확충을 계획하고 있다며 차별화된 기술과 제품을 주문했다. 지난해... 올해 AI를 활용해 업무 방식과 사업 구조를 바꾸겠다고 1일 밝혔다. 김 사장은 신년사에서 지난해 쌓은 AI...",
-          "src": "issuenbiz",
+          "title": "[신년기획] 불법 의료광고, ‘초저수가’에 가려진 은밀한 덫",
+          "desc": "시스템 도입을 제안하고 있다. 박정연 교수는 앞서 살펴본 논문에서 “플랫폼 의료광고 모니터링을 통해... 아울러 플랫폼 사업자가 AI와 빅데이터 기술을 활용해 불법 의심 광고를 자체 감지하고, 경고조치를 취할 경우...",
+          "src": "dentalnews",
           "date": "01/02",
-          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
-          "img": "https://cdn.issuenbiz.com/news/thumbnail/202701/83243_83957_124_v150.jpg"
+          "url": "https://www.dentalnews.or.kr/news/article.html?no=49198",
+          "img": "https://www.dentalnews.or.kr/data/photos/20261253/art_1798529372678_5e4070.jpg"
         },
         {
-          "title": "\"영하 13도 한파 녹인 2만8000발 불꽃\"… 롯데월드타워 2027년 열었다",
-          "desc": "올해 처음 도입된 '스카이 레이저'는 타워 상공을 향해 수직으로 뻗으며 장관을 연출했다. 온라인 생중계에서는 가상 그래픽을 합성하는 확장현실(XR) 기술을 활용해 현장을 찾지 못한 시청자들에게도 색다른 볼거리를...",
-          "src": "businesskorea",
+          "title": "비트코인 30% 폭락시킨 양자컴퓨터 공포…실제 위협 수준은?",
+          "desc": "인공지능(AI) 기업들의 암호화 기술 관련 연구 성과를 근거로 양자내성암호(Post-Quantum Cryptography·PQC)... List)를 활용할 수 있지만 검색 결과에 주소가 나타나지 않는다고 해서 완전한 안전이 보장되는 것은...",
+          "src": "coinreaders",
           "date": "01/02",
-          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285121",
-          "img": "https://www.businesskorea.co.kr/news/thumbnail/202701/285121_293452_2142_v150.jpg"
+          "url": "http://coinreaders.com/282556",
+          "img": "https://www.coinreaders.com/data/coinreaders_com/mainimages/202701/700_394_1200_675_2026120956131695.png"
         },
         {
-          "title": "[신년사] 정기선 \"부유식DC·자율운항 등 미래 시장 질서는 HD현대가\"",
-          "desc": "HD현대삼호는 AI 기반 용접로봇을 활용해 생산 효율을 20% 높이고 블록 생산 기간을 단축했으며, HD현대로보틱스는 팔란티어와 협업해 문제 해결 과정에 AI 에이전트를 도입한 결과 소요 기간을 평균 63% 줄였다. 정 회장은...",
-          "src": "apnews",
+          "title": "[2027 달라지는 산업] 車세금부터 최저임금까지…정미년에 새롭게 바뀌...",
+          "desc": "올해부터 국가전략기술의 기존 '수소' 분야가 '미래형 에너지' 분야로 확대 개편된다. 수소뿐 아니라... 증가율, AI 평가 모델 등을 활용한 성장잠재력 확인체계를 도입한다. 중소기업의 성장 단계에 맞춰 지원하는 도약...",
+          "src": "wolyo",
           "date": "01/02",
-          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054833",
-          "img": "https://cdn.apnews.kr/news/thumbnail/202701/3054833_89883_101_v150.jpg"
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
+          "img": "https://cdn.wolyo.co.kr/news/photo/202701/323086_233690_132.jpg"
         },
         {
-          "title": "신수정 북구청장, AI·반도체 산업 육성…5대 주권도시 추진",
-          "desc": "시범 도입도 계획하고 있다. 문화 분야에서는 5·18 민주주의 역사와 무등산, 과학기술 인프라를 활용해... AI와 첨단기술을 활용한 재난 대응체계도 구축해 주민 안전을 강화할 방침이다. 북구는 2026년 12월까지 각종...",
-          "src": "m-i",
+          "title": "인도 아다니그룹, 1,000억 달러 투입해 AI 산업 패권 도전…원자력 발전...",
+          "desc": "아다니 회장은 그룹 내부의 경영 방식에도 인공지능 기술을 적극적으로 도입할 것을 주문했다. 항만과 공항, 전력망, 제조시설 등 주요 사업장에서 자율형 인공지능 에이전트를 활용해 업무 계획과 의사결정, 운영...",
+          "src": "jemin",
           "date": "01/02",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2037449",
-          "img": "https://cdn.m-i.kr/news/photo/202612/2037449_2038871_1335.jpg"
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856844",
+          "img": "https://cdn.jemin.com/news/thumbnail/202701/856844_445093_1345_v150.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
-      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
-      "img": "https://cdn.issuenbiz.com/news/thumbnail/202701/83243_83957_124_v150.jpg"
+      "title": "[청년독립만세] 첫 자취 살림, 살까 빌릴까…가격표보다 '총비용' 살펴봐...",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231860",
+      "img": "https://www.youthdaily.co.kr/data/photos/20261253/art_17986966523129_9dfd97.jpg"
     },
     {
-      "title": "[사설]다음은 K휴머노이드… ‘제조 한국’ 역량으로 美中 판 뒤집자",
-      "url": "https://n.news.naver.com/mnews/article/020/0003774038?sid=110",
-      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135304632.1.jpg"
+      "title": "집안일 넘어 공장으로…삼성·LG가 휴머노이드에 꽂힌 이유",
+      "url": "https://theviewers.co.kr/View.aspx?No=4381428",
+      "img": "https://cdn.coenworks.com/Files/30/News/202612/7122_20261231111921432.jpg"
+    },
+    {
+      "title": "AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014419873?sid=101",
+      "img": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322260_web.jpg"
     },
     {
       "title": "中 장악한 '로봇청소기' 시장…로보락 독주 삼성·LG 추격전",
       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900518",
       "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202701/900518_928410_313_v150.jpg"
-    },
-    {
-      "title": "삼성전자 세일페스타 삼세페 개막… 트레이더스 블랙원데이·삼성스토어...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089598",
-      "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202701/3089598_132506_56_v150.jpg"
     },
     {
       "title": "SK하이닉스도 저평가 분석…반도체株 새해 반등할까",
