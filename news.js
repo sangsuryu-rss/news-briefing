@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2027.01.01 (금) 16:00",
+  "updatedAt": "2027.01.02 (토) 01:44",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,20 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "새해 ETF 뭐 담을까?…작년 1월에만 40% 가까이 급등, 증권가 주목하는 ...",
-          "desc": "오는 6~9일(현지시간) 열리는 세계 최대 가전·정보기술(IT) 박람회인 ‘CES 2027’에서 지난해에 이어 올해도... 장치영 하나증권 연구원은 “CES 2027에서도 휴머노이드 로봇이 핵심 테마로, 특히 삼성전자·LG전자 공개...",
-          "src": "헤럴드경제",
-          "date": "01/01",
-          "url": "https://n.news.naver.com/mnews/article/016/0002744228?sid=101",
-          "img": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20261217.41b075ef54454afab387483742e51b64_P1.png"
+          "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
+          "desc": "◇ 노태문 삼성전자 대표, 전자산업진흥회장 취임…AI 협력 맡는다 노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장에 1일 취임했다. 노 회장은 취임 메시지에서 가전과 모바일, 반도체...",
+          "src": "issuenbiz",
+          "date": "01/02",
+          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
+          "img": "https://cdn.issuenbiz.com/news/thumbnail/202701/83243_83957_124_v150.jpg"
         },
         {
-          "title": "삼성·LG, 에어컨 없는 인도 가구 85% 공략…K가전 새 전성기 채비",
-          "desc": "삼성전자와 LG전자가 인도에서 K가전의 새 전성기를 노린다. 소득 수준이 높아지고 폭염이 잦아지면서 2035년... 에어컨을 시작으로 냉장고와 세탁기까지 자사 제품을 구매하도록 유도할 수 있다는 점에서 장기적인 고객...",
-          "src": "블로터",
+          "title": "[사설]다음은 K휴머노이드… ‘제조 한국’ 역량으로 美中 판 뒤집자",
+          "desc": "글로벌 스마트폰 1위 삼성전자는 폴더블폰이 반으로 접히는 ‘힌지’(경첩) 기술을 로봇 손에 적용해 정교한... 가전업계 강자 LG전자의 로봇에도 세탁기 소음을 줄이고 정밀한 제어를 가능하게 한 ‘DD 모터’가...",
+          "src": "동아일보",
           "date": "01/01",
-          "url": "https://n.news.naver.com/mnews/article/293/0000095712?sid=101",
-          "img": "https://cdn.bloter.net/news/thumbnail/202701/683013_299145_4954_v150.jpg"
+          "url": "https://n.news.naver.com/mnews/article/020/0003774038?sid=110",
+          "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135304632.1.jpg"
+        },
+        {
+          "title": "中 장악한 '로봇청소기' 시장…로보락 독주 삼성·LG 추격전",
+          "desc": "삼성전자와 LG전자도 지난해 각각 '비스포크 AI 스팀'과 '홈봇 AI 오브제컬렉션 로니'를 출시하며 로봇청소기 시장 공략을 강화했다. 전국적인 사후서비스(AS)망과 보안 역량, 기존 가전과의 연결성을 앞세워 중국...",
+          "src": "한스경제",
+          "date": "01/01",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900518",
+          "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202701/900518_928410_313_v150.jpg"
         },
         {
           "title": "삼성전자 세일페스타 삼세페 개막… 트레이더스 블랙원데이·삼성스토어...",
@@ -43,14 +51,6 @@ window.NEWS_DATA = {
           "date": "01/01",
           "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089598",
           "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202701/3089598_132506_56_v150.jpg"
-        },
-        {
-          "title": "[어제의 상식, 오늘의 선택] ④ 혼수는 꼭 새것이어야 할까…중고거래에...",
-          "desc": "소비 삼성·LG전자, 초기 목돈 부담 낮춘 가전 구독 공략 #. 결혼을 생각하고 있는 20대 직장인 A씨. 신혼집에... LG전자 역시 스타일러와 식기세척기, 로봇청소기 등 가사 노동 부담을 줄이는 품목을 중심으로 월 납입 방식과...",
-          "src": "wolyo",
-          "date": "01/01",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322630",
-          "img": "https://cdn.wolyo.co.kr/news/photo/202612/322630_233159_3952.jpg"
         }
       ]
     },
@@ -90,7 +90,7 @@ window.NEWS_DATA = {
           "src": "한국경제",
           "date": "12/30",
           "url": "https://n.news.naver.com/mnews/article/015/0005371285?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/0D.46022857.1.jpg"
+          "img": ""
         }
       ]
     },
@@ -154,7 +154,7 @@ window.NEWS_DATA = {
           "src": "뉴스1",
           "date": "01/01",
           "url": "https://n.news.naver.com/mnews/article/421/0009376536?sid=101",
-          "img": ""
+          "img": "https://i3n.news1.kr/system/photos/2026/12/30/8287123/high.jpg"
         },
         {
           "title": "[신년 사설] 2027년 韓 경제, '온기 확산'에 명운 달렸다",
@@ -170,7 +170,7 @@ window.NEWS_DATA = {
           "src": "한국경제",
           "date": "01/01",
           "url": "https://n.news.naver.com/mnews/article/015/0005372121?sid=101",
-          "img": "https://img.hankyung.com/photo/202612/01.44360009.1.jpg"
+          "img": ""
         }
       ]
     },
@@ -186,7 +186,7 @@ window.NEWS_DATA = {
           "src": "전자신문",
           "date": "12/18",
           "url": "https://n.news.naver.com/mnews/article/030/0003498525?sid=102",
-          "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.845fea31184545a683b77fe70aa7841c_P1.png"
+          "img": ""
         },
         {
           "title": "[K-배터리쇼 2026] “원천 칩부터 하네스까지 수직계열화”…래트론, 고...",
@@ -221,60 +221,60 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "‘이제 축구선수도 없어지나…’ 3년 만에 돌아온 테슬라 로봇",
-          "desc": "공을 몰던 로봇은 상대 로봇이 앞을 가로막자 두 다리 사이로 공을 차 넣는 이른바 ‘알까기’ 기술까지... 로봇에 내장된 카메라와 인공지능(AI) 연산 장치, 센서 등을 활용해 주변 환경을 인식하고 스스로 움직였다는...",
-          "src": "kmib",
-          "date": "01/01",
-          "url": "https://n.news.naver.com/mnews/article/005/0001894768?sid=104",
-          "img": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2027/01/01/.cache/512/20270101500234.gif"
+          "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
+          "desc": "전자소재와 반도체 부문은 생산시설 확충을 계획하고 있다며 차별화된 기술과 제품을 주문했다. 지난해... 올해 AI를 활용해 업무 방식과 사업 구조를 바꾸겠다고 1일 밝혔다. 김 사장은 신년사에서 지난해 쌓은 AI...",
+          "src": "issuenbiz",
+          "date": "01/02",
+          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
+          "img": "https://cdn.issuenbiz.com/news/thumbnail/202701/83243_83957_124_v150.jpg"
         },
         {
-          "title": "배경훈 부총리 신년사 \"AI 강국으로\"…프론티어 AI 착수·피지컬 AI 1강",
-          "desc": "해킹 사고가 잇따르는 만큼 \"AI 활용이 확산될수록 커지는 보안 위협에 선제적으로 대응\"해 우리 기술로... 투자형 연구개발(R&D)을 도입하고, 과기정통부 산하 14개 기관의 지방 이전도 올해 하반기부터 착수한다. 배...",
-          "src": "고코리아",
-          "date": "01/01",
-          "url": "https://www.gokorea.kr/news/articleView.html?idxno=891227",
-          "img": "https://cdn.gokorea.kr/news/thumbnail/202701/891227_169200_3633_v150.jpg"
+          "title": "\"영하 13도 한파 녹인 2만8000발 불꽃\"… 롯데월드타워 2027년 열었다",
+          "desc": "올해 처음 도입된 '스카이 레이저'는 타워 상공을 향해 수직으로 뻗으며 장관을 연출했다. 온라인 생중계에서는 가상 그래픽을 합성하는 확장현실(XR) 기술을 활용해 현장을 찾지 못한 시청자들에게도 색다른 볼거리를...",
+          "src": "businesskorea",
+          "date": "01/02",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285121",
+          "img": "https://www.businesskorea.co.kr/news/thumbnail/202701/285121_293452_2142_v150.jpg"
         },
         {
-          "title": "대구 공공배달앱 ‘대구로’→‘땡겨요’…3월엔 교통비 환급 ‘D-패스...",
-          "desc": "대구시는 인공지능(AI)을 활용한 청년 기술창업 지원사업을 추진한다. 청년 예비창업자와 창업자를... 오는 3월 도입 예정인 대구형 대중교통비 환급제 'D-패스'가 대표적이다. 19세 이상 대구시민이 월 4만5천원 이상...",
-          "src": "yeongnam",
-          "date": "01/01",
-          "url": "https://www.yeongnam.com/web/view.php?key=20270101026530137",
-          "img": "https://www.yeongnam.com/mnt/file/202701/news-p.v1.20270101.8be23a508d37483794c152bbbe2f42f6_R.png"
+          "title": "[신년사] 정기선 \"부유식DC·자율운항 등 미래 시장 질서는 HD현대가\"",
+          "desc": "HD현대삼호는 AI 기반 용접로봇을 활용해 생산 효율을 20% 높이고 블록 생산 기간을 단축했으며, HD현대로보틱스는 팔란티어와 협업해 문제 해결 과정에 AI 에이전트를 도입한 결과 소요 기간을 평균 63% 줄였다. 정 회장은...",
+          "src": "apnews",
+          "date": "01/02",
+          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054833",
+          "img": "https://cdn.apnews.kr/news/thumbnail/202701/3054833_89883_101_v150.jpg"
         },
         {
-          "title": "[신년사]배경훈 부총리 \"프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전...",
-          "desc": "피지컬 AI 분야에서는 핵심기술 국산화와 산업 현장 실증을 본격화한다. AI 활용 확대에 따른 보안 위협에... 정부가 기업과 함께 기술개발에 투자하고 성과를 공유하는 투자형 R&D도 도입한다. 지역균형발전을 위해...",
+          "title": "신수정 북구청장, AI·반도체 산업 육성…5대 주권도시 추진",
+          "desc": "시범 도입도 계획하고 있다. 문화 분야에서는 5·18 민주주의 역사와 무등산, 과학기술 인프라를 활용해... AI와 첨단기술을 활용한 재난 대응체계도 구축해 주민 안전을 강화할 방침이다. 북구는 2026년 12월까지 각종...",
           "src": "m-i",
-          "date": "01/01",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2037532",
-          "img": "https://cdn.m-i.kr/news/photo/202701/2037532_2038977_3229.jpg"
+          "date": "01/02",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2037449",
+          "img": "https://cdn.m-i.kr/news/photo/202612/2037449_2038871_1335.jpg"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "새해 ETF 뭐 담을까?…작년 1월에만 40% 가까이 급등, 증권가 주목하는 ...",
-      "url": "https://n.news.naver.com/mnews/article/016/0002744228?sid=101",
-      "img": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20261217.41b075ef54454afab387483742e51b64_P1.png"
+      "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
+      "img": "https://cdn.issuenbiz.com/news/thumbnail/202701/83243_83957_124_v150.jpg"
     },
     {
-      "title": "삼성·LG, 에어컨 없는 인도 가구 85% 공략…K가전 새 전성기 채비",
-      "url": "https://n.news.naver.com/mnews/article/293/0000095712?sid=101",
-      "img": "https://cdn.bloter.net/news/thumbnail/202701/683013_299145_4954_v150.jpg"
+      "title": "[사설]다음은 K휴머노이드… ‘제조 한국’ 역량으로 美中 판 뒤집자",
+      "url": "https://n.news.naver.com/mnews/article/020/0003774038?sid=110",
+      "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135304632.1.jpg"
+    },
+    {
+      "title": "中 장악한 '로봇청소기' 시장…로보락 독주 삼성·LG 추격전",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900518",
+      "img": "https://cdn.hansbiz.co.kr/news/thumbnail/202701/900518_928410_313_v150.jpg"
     },
     {
       "title": "삼성전자 세일페스타 삼세페 개막… 트레이더스 블랙원데이·삼성스토어...",
       "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089598",
       "img": "https://cdn.newsclaim.co.kr/news/thumbnail/202701/3089598_132506_56_v150.jpg"
-    },
-    {
-      "title": "[어제의 상식, 오늘의 선택] ④ 혼수는 꼭 새것이어야 할까…중고거래에...",
-      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322630",
-      "img": "https://cdn.wolyo.co.kr/news/photo/202612/322630_233159_3952.jpg"
     },
     {
       "title": "SK하이닉스도 저평가 분석…반도체株 새해 반등할까",
