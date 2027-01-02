@@ -1,6 +1,6 @@
 /* collect.py 가 자동 생성 — 직접 수정하지 마세요 */
 window.NEWS_DATA = {
-  "updatedAt": "2027.01.02 (토) 15:30",
+  "updatedAt": "2027.01.03 (일) 00:22",
   "banner": {
     "show": true,
     "icon": "🔗",
@@ -21,28 +21,28 @@ window.NEWS_DATA = {
       "color": "#1428a0",
       "items": [
         {
-          "title": "이거 몰라서 강제로 집 앞 빨래방 다녀온 나.... [자막뉴스]",
-          "desc": "일부 세탁기의 경우 급수와 배수를 반복하며 물을 순환시키는 '결빙 방지 기능'을 이용할 수 있습니다. [김윤철 / 삼성전자 서비스 프로 : 급수가 진행이 되고 배수도 같이 동시에 계속되면서 주기적으로 계속 이 동작을...",
-          "src": "ytn",
-          "date": "01/02",
-          "url": "https://n.news.naver.com/mnews/article/052/0002455189?sid=101",
-          "img": "https://image.ytn.co.kr/general/jpg/2027/0102/202701021454118528_t.jpg"
+          "title": "브로드컴, 3,000W급 차세대 AI 반도체 개발…액체 냉각 기술로 발열 잡는...",
+          "desc": "삼성전자와 SK하이닉스, 마이크론에도 고성능 제품의 발열 관리와 에너지 효율 개선이 중요한 기술적 과제가 될 전망이다. 프로어시스템스는 오는 6일부터 9일까지 미국 라스베이거스에서 열리는 세계 최대 가전...",
+          "src": "jemin",
+          "date": "01/03",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856969",
+          "img": "https://cdn.jemin.com/news/thumbnail/202701/856969_445235_583_v150.jpg"
         },
         {
-          "title": "다음주 韓·美·中 휴머노이드 격돌…정의선·젠슨황·리사수 총집결 [C...",
-          "desc": "콘텐츠·화질·음향모드 TV가 알아서…AI 안경 시장도 개화 CES의 기존 주력 전시품인 AI TV와 가전 경쟁도 한층 격화했다. 삼성전자는 4일(현지 시간) 사전 미디어 행사 ‘더 퍼스트 룩 2027’을 개최하고 2027년형 AI TV를...",
-          "src": "서울경제",
+          "title": "뜨거운 롤러로 옷감 물기 짜면 건조 빨라질까",
+          "desc": "삼성전자가 특정 세탁기 제품에서 건조 전 강한 탈수를 제시하면서도 울·니트·기능성·방수 의류 등에는... 옷의 취급표시와 세탁기 설명서에 맞춰 탈수한 뒤, 건조기 사용 가능 여부도 의류 표시에서 확인하는 편이...",
+          "src": "vegannews",
           "date": "01/02",
-          "url": "https://n.news.naver.com/mnews/article/011/0004698830?sid=101",
-          "img": "https://wimg.sedaily.com/news/cms/2026/12/31/news-p.v1.20261231.a008a77db2b04fc9a60e2d9fdffeac5e_P1.jpg"
+          "url": "https://www.vegannews.co.kr/news/article.html?no=435730",
+          "img": "https://www.vegannews.co.kr/data/photos/20270153/art_17988728881741.jpg"
         },
         {
-          "title": "AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③]",
-          "desc": "삼성전자는 CES 개막 이틀 전인 4일(현지시간) 라스베이거스 윈 호텔에서 '더 퍼스트 룩(The First Look) 2027'을... TCL은 이번 CES에서 '일상 속 AI(AI for Real)'를 주제로 에어컨과 냉장고, 세탁건조기 등 AI 기술을 적용한...",
-          "src": "뉴시스",
+          "title": "[신년기획 / 붉은 양의 승부사들 ⑤] AI에 사활 건 67년생 CEO, 숫자로 답...",
+          "desc": "그때 LG전자의 대표 제품이 냉장고와 세탁기를 넘어 데이터센터 냉각장비로 확대되고, SK에코플랜트가 반도체산업의 핵심 공급기업으로 자리 잡으며, 삼성전자의 TV가 콘텐츠와 AI 서비스를 제공하는 플랫폼으로...",
+          "src": "seoulfn",
           "date": "01/02",
-          "url": "https://n.news.naver.com/mnews/article/003/0014419873?sid=101",
-          "img": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322260_web.jpg"
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=647471",
+          "img": "https://cdn.seoulfn.com/news/photo/202701/647471_453239_3453.jpg"
         },
         {
           "title": "中 장악한 '로봇청소기' 시장…로보락 독주 삼성·LG 추격전",
@@ -221,55 +221,55 @@ window.NEWS_DATA = {
       "color": "#00a86b",
       "items": [
         {
-          "title": "세종시설공단, AI로 공공시설 정보 지도 개발",
-          "desc": "세종특별자치시시설관리공단이 생성형 인공지능(AI) 기술을 활용해 공공시설 정보를 직관적으로 파악할 수... “앞으로도 AI를 비롯한 신기술을 행정에 적극 도입해 시민 체감도가 높은 스마트 공공서비스를 확대해...",
-          "src": "브릿지경제",
-          "date": "01/02",
-          "url": "https://www.viva100.com/article/20270102500194",
-          "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2027/01/02/.cache/512/20270102500192.png?v=20270102153034"
+          "title": "['27 도약] 기회를 성과로…K-조선·방산, 글로벌 주도권 시험대",
+          "desc": "현대로템도 쉴드AI 등과 자율운용 기술 협력을 진행하고 국내 기업들과 국방 소버린 AI 개발에 나섰다. 실제 작전환경에서 성능·신뢰성을 검증해 군 도입과 수출로 연결하는 것이 과제다. 산업 재편 가능성도 변수다....",
+          "src": "더팩트",
+          "date": "01/03",
+          "url": "https://n.news.naver.com/mnews/article/629/0000567335?sid=101",
+          "img": "https://img.tf.co.kr/article/home/2026/12/31/202629691798703460.jpg"
         },
         {
-          "title": "서울성모병원, 의료기관 생성형 AI 활용 가이드라인 마련…데이터 보안...",
-          "desc": "의료기관의 생성형 AI 활용이 확대될수록 기술 도입 못지않게 데이터 관리와 책임 소재를 명확히 하는 일이 중요해진다. 특히 병원별 정보보호 체계와 업무 환경에 맞는 기준을 마련하고 이를 실제 현장에서 일관되게...",
-          "src": "thefirstmedia",
+          "title": "이동석 충주시장 신년사 밝혀",
+          "desc": "장소로 활용하고, 계절별 특화 프로그램, 야간 경관을 도입하는 등 시민들이 즐겨 찾고 머무는 복합문화... 필요하다\"며, \"AI와 스마트제조, 첨단소재 등 미래산업 적극 육성하고, 우수기업 유치와 첨단기술 연구 기반 강화를...",
+          "src": "ccreview",
           "date": "01/02",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217803",
-          "img": "http://www.thefirstmedia.net/news/thumbnail/202701/217803_201767_107_v150.jpg"
+          "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=366476",
+          "img": "https://cdn.ccreview.co.kr/news/photo/202701/366476_201265_5244.jpg"
         },
         {
-          "title": "엔키화이트햇, 새해 'AI 보안·사이버 방산·글로벌 확장' 본격화",
-          "desc": "이성권 엔키화이트햇 대표는 2일 신년사를 통해 \"AI를 활용한 사이버 공격이 고도화·자동화되는 환경에서... 금융권 도입 사례를 확보했다. 엔키화이트햇은 올해 화이트해커의 공격 기술을 사이버 방산과 AI-SOC로...",
-          "src": "newsprime",
+          "title": "농어촌 현장에 인공지능 본격 투입… 농어촌공사, 2027년 AX 성과 창출 나...",
+          "desc": "인공지능을 안전하게 활용하기 위한 제도적·기술적 기반도 강화한다. 인공지능 서비스가 국민에게 미칠 영향을 사전에 평가하는 인공지능 영향평가제도 도입을 검토하고, 정보 인프라 개선과 사이버보안 강화도 추진...",
+          "src": "youngnong",
           "date": "01/02",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=761510",
-          "img": "https://www.newsprime.co.kr/data/photos/cdn/20270153/art_761510_1798856108.jpg"
+          "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73307",
+          "img": "https://cdn.youngnong.co.kr/news/photo/202701/73307_63598_3431.jpg"
         },
         {
-          "title": "[2027 AI분업 원년(1)] AI가 일터를 지배해도 인간의 4가지 역할은 부상...",
-          "desc": "가령 AI 도입으로 10명의 직원이 수행하던 업무를 7명이 처리할 수 있게 된 기업은 3명을 감축하는 대신 이들에게 AI를 활용한 신상품 개발, AI 에이전트 지휘·감독, AI 훈련 및 오류 검증 등의 새로운 업무를 맡길 수...",
-          "src": "news2day",
+          "title": "NIA \"2027년 AI 에이전트 확산, 신뢰와 통제가 경쟁력 좌우\"",
+          "desc": "NIA는 지난달 31일 2026년 AI·디지털 기술 변화와 산업·사회적 영향을 진단하고 이를 토대로 2027년 주요... 먼저 AI 도입의 기준이 투자 규모에서 실질적인 활용 성과로 이동하고, AI가 기업과 공공기관의 업무 동료로...",
+          "src": "kbsm",
           "date": "01/02",
-          "url": "https://www.news2day.co.kr/article/20270102500005",
-          "img": "https://cdn.news2day.co.kr/data2/content/image/2027/01/02/.cache/512/20270102500006.png"
+          "url": "https://www.kbsm.net/news/view.php?idx=548384",
+          "img": "https://www.kbsm.net/data/newsThumb/1798892295ADD_thumb780.png"
         }
       ]
     }
   ],
   "ranking": [
     {
-      "title": "이거 몰라서 강제로 집 앞 빨래방 다녀온 나.... [자막뉴스]",
-      "url": "https://n.news.naver.com/mnews/article/052/0002455189?sid=101",
-      "img": "https://image.ytn.co.kr/general/jpg/2027/0102/202701021454118528_t.jpg"
+      "title": "브로드컴, 3,000W급 차세대 AI 반도체 개발…액체 냉각 기술로 발열 잡는...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856969",
+      "img": "https://cdn.jemin.com/news/thumbnail/202701/856969_445235_583_v150.jpg"
     },
     {
-      "title": "다음주 韓·美·中 휴머노이드 격돌…정의선·젠슨황·리사수 총집결 [C...",
-      "url": "https://n.news.naver.com/mnews/article/011/0004698830?sid=101",
-      "img": "https://wimg.sedaily.com/news/cms/2026/12/31/news-p.v1.20261231.a008a77db2b04fc9a60e2d9fdffeac5e_P1.jpg"
+      "title": "뜨거운 롤러로 옷감 물기 짜면 건조 빨라질까",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=435730",
+      "img": "https://www.vegannews.co.kr/data/photos/20270153/art_17988728881741.jpg"
     },
     {
-      "title": "AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014419873?sid=101",
-      "img": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322260_web.jpg"
+      "title": "[신년기획 / 붉은 양의 승부사들 ⑤] AI에 사활 건 67년생 CEO, 숫자로 답...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647471",
+      "img": "https://cdn.seoulfn.com/news/photo/202701/647471_453239_3453.jpg"
     },
     {
       "title": "中 장악한 '로봇청소기' 시장…로보락 독주 삼성·LG 추격전",
